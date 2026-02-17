@@ -1,0 +1,108 @@
+\contentsline {chapter}{پیش‌گفتار}{ح}{chapter*.4}%
+\contentsline {chapter}{\numberline {1}مبانی نظری شکل‌گیری دولت}{2}{chapter.1}%
+\contentsline {section}{\numberline {1.1}مفهوم‌شناسی: دولت، ملت و قومیت}{2}{section.1.1}%
+\contentsline {subsection}{\numberline {1.1.1}دولت (\lr {State})}{2}{subsection.1.1.1}%
+\contentsline {subsection}{\numberline {1.1.2}ملت (\lr {Nation})}{2}{subsection.1.1.2}%
+\contentsline {subsection}{\numberline {1.1.3}قومیت (\lr {Ethnicity})}{3}{subsection.1.1.3}%
+\contentsline {section}{\numberline {1.2}نظریه‌های شکل‌گیری دولت}{3}{section.1.2}%
+\contentsline {subsection}{\numberline {1.2.1}رویکردهای کلاسیک}{4}{subsection.1.2.1}%
+\contentsline {subsection}{\numberline {1.2.2}نظریه‌ی چارلز تیلی: «جنگ دولت می‌سازد»}{4}{subsection.1.2.2}%
+\contentsline {subsection}{\numberline {1.2.3}مسیرهای مختلف دولت‌سازی در جهان}{5}{subsection.1.2.3}%
+\contentsline {section}{\numberline {1.3}شکل‌گیری دولت‌ها در حوزه‌های جغرافیایی مختلف}{5}{section.1.3}%
+\contentsline {subsection}{\numberline {1.3.1}اروپا: از فئودالیسم تا دولت وستفالیایی}{5}{subsection.1.3.1}%
+\contentsline {subsection}{\numberline {1.3.2}خاورمیانه: دولت‌سازی مصنوعی}{5}{subsection.1.3.2}%
+\contentsline {subsection}{\numberline {1.3.3}آفریقا: میراث استعمار و دولت‌های ضعیف}{5}{subsection.1.3.3}%
+\contentsline {subsection}{\numberline {1.3.4}آسیا: تنوع در مسیرهای دولت‌سازی}{6}{subsection.1.3.4}%
+\contentsline {section}{\numberline {1.4}سرفصل‌های مرتبط در نظریه‌ی سیاسی}{6}{section.1.4}%
+\contentsline {chapter}{\numberline {2}الگوهای رابطه‌ی دولت، ملت و قومیت}{7}{chapter.2}%
+\contentsline {section}{\numberline {2.1}طیف الگوهای مدیریت تنوع}{7}{section.2.1}%
+\contentsline {section}{\numberline {2.2}الگوهای اصلی و نظریه‌پردازان آن}{7}{section.2.2}%
+\contentsline {subsection}{\numberline {2.2.1}همسان‌سازی (\lr {Assimilation})}{8}{subsection.2.2.1}%
+\contentsline {subsection}{\numberline {2.2.2}ادغام (\lr {Integration})}{8}{subsection.2.2.2}%
+\contentsline {subsection}{\numberline {2.2.3}چندفرهنگ‌گرایی (\lr {Multiculturalism})}{8}{subsection.2.2.3}%
+\contentsline {subsection}{\numberline {2.2.4}سیاست تفاوت و نظریه‌ی آرنت لیپهارت}{8}{subsection.2.2.4}%
+\contentsline {section}{\numberline {2.3}ارزیابی تطبیقی الگوها}{8}{section.2.3}%
+\contentsline {section}{\numberline {2.4}معیارهای موفقیت و شکست: اجماع اندیشمندان}{8}{section.2.4}%
+\contentsline {subsection}{\numberline {2.4.1}معیارهای توسعه‌ی پایدار و دموکراتیک}{10}{subsection.2.4.1}%
+\contentsline {subsection}{\numberline {2.4.2}یافته‌های مشترک پژوهشی}{10}{subsection.2.4.2}%
+\contentsline {section}{\numberline {2.5}الگوی مفهومی جامع: از تنوع تا ثبات}{11}{section.2.5}%
+\contentsline {chapter}{\numberline {3}طیف رژیم‌های سیاسی: از تمرکز مطلق تا کنفدراسیون}{13}{chapter.3}%
+\contentsline {section}{\numberline {3.1}طیف کلّی توزیع قدرت}{13}{section.3.1}%
+\contentsline {section}{\numberline {3.2}نوع اول: دولت یکپارچه‌ی متمرکز}{13}{section.3.2}%
+\contentsline {subsection}{\numberline {3.2.1}ویژگی‌ها}{13}{subsection.3.2.1}%
+\contentsline {subsection}{\numberline {3.2.2}نمونه‌ها}{14}{subsection.3.2.2}%
+\contentsline {section}{\numberline {3.3}نوع دوم: دولت یکپارچه‌ی غیرمتمرکز}{14}{section.3.3}%
+\contentsline {subsection}{\numberline {3.3.1}ویژگی‌ها}{14}{subsection.3.3.1}%
+\contentsline {subsection}{\numberline {3.3.2}نمونه‌ها}{14}{subsection.3.3.2}%
+\contentsline {section}{\numberline {3.4}نوع سوم: دولت منطقه‌ای‌شده (\lr {Regionalized State})}{15}{section.3.4}%
+\contentsline {subsection}{\numberline {3.4.1}ویژگی‌ها}{15}{subsection.3.4.1}%
+\contentsline {section}{\numberline {3.5}نوع چهارم: فدراسیون}{15}{section.3.5}%
+\contentsline {subsection}{\numberline {3.5.1}تعریف و اصول}{15}{subsection.3.5.1}%
+\contentsline {subsection}{\numberline {3.5.2}انواع فدرالیسم}{15}{subsection.3.5.2}%
+\contentsline {subsection}{\numberline {3.5.3}جدول تطبیقی فدراسیون‌های جهان}{15}{subsection.3.5.3}%
+\contentsline {section}{\numberline {3.6}نوع پنجم: کنفدراسیون و اتحادیه}{15}{section.3.6}%
+\contentsline {subsection}{\numberline {3.6.1}تعریف}{17}{subsection.3.6.1}%
+\contentsline {subsection}{\numberline {3.6.2}نمونه‌های تاریخی و معاصر}{17}{subsection.3.6.2}%
+\contentsline {section}{\numberline {3.7}مقایسه‌ی تحلیلی کلّی}{17}{section.3.7}%
+\contentsline {chapter}{\numberline {4}مطالعات تطبیقی: هند، بریتانیا و آموزه‌ها}{20}{chapter.4}%
+\contentsline {section}{\numberline {4.1}هندوستان: آزمایشگاه بزرگ مدیریت تنوع}{20}{section.4.1}%
+\contentsline {subsection}{\numberline {4.1.1}زمینه}{20}{subsection.4.1.1}%
+\contentsline {subsection}{\numberline {4.1.2}طراحی نهادی}{20}{subsection.4.1.2}%
+\contentsline {subsection}{\numberline {4.1.3}ابزارهای کلیدی مدیریت تنوع در هند}{20}{subsection.4.1.3}%
+\contentsline {subsection}{\numberline {4.1.4}ارزیابی و چالش‌ها}{22}{subsection.4.1.4}%
+\contentsline {section}{\numberline {4.2}بریتانیا: واگذاری قدرت (\lr {Devolution})}{22}{section.4.2}%
+\contentsline {subsection}{\numberline {4.2.1}زمینه}{22}{subsection.4.2.1}%
+\contentsline {subsection}{\numberline {4.2.2}ساختار واگذاری قدرت}{22}{subsection.4.2.2}%
+\contentsline {subsection}{\numberline {4.2.3}آموزه‌های کلیدی از تجربه‌ی بریتانیا}{22}{subsection.4.2.3}%
+\contentsline {section}{\numberline {4.3}نمونه‌های تکمیلی}{23}{section.4.3}%
+\contentsline {subsection}{\numberline {4.3.1}سوئیس: الگوی موفق چندزبانگی و فدرالیسم}{23}{subsection.4.3.1}%
+\contentsline {subsection}{\numberline {4.3.2}بلژیک: فدرالیسم بحران‌زده اما پابرجا}{24}{subsection.4.3.2}%
+\contentsline {subsection}{\numberline {4.3.3}عراق: فدرالیسم ناتمام}{24}{subsection.4.3.3}%
+\contentsline {subsection}{\numberline {4.3.4}اتیوپی: فدرالیسم قومی و خطر فروپاشی}{24}{subsection.4.3.4}%
+\contentsline {section}{\numberline {4.4}جدول جامع: آموزه‌ها برای ایران}{24}{section.4.4}%
+\contentsline {chapter}{\numberline {5}ایران: تحلیل ساختار قومی–ملّی}{27}{chapter.5}%
+\contentsline {section}{\numberline {5.1}ترکیب قومی–زبانی ایران}{27}{section.5.1}%
+\contentsline {subsection}{\numberline {5.1.1}نقشه‌ی تنوع}{27}{subsection.5.1.1}%
+\contentsline {subsection}{\numberline {5.1.2}ترکیب جمعیتی تقریبی}{27}{subsection.5.1.2}%
+\contentsline {section}{\numberline {5.2}آیا ایران یک کشور چندملیتی است؟}{27}{section.5.2}%
+\contentsline {subsection}{\numberline {5.2.1}دیدگاه‌های مختلف}{27}{subsection.5.2.1}%
+\contentsline {subsection}{\numberline {5.2.2}تحلیل انتقادی هر دیدگاه}{27}{subsection.5.2.2}%
+\contentsline {section}{\numberline {5.3}تاریخچه‌ی سیاست‌های هویتی در ایران}{27}{section.5.3}%
+\contentsline {subsection}{\numberline {5.3.1}دوره‌ی پهلوی: ملت‌سازی به شیوه‌ی فرانسوی}{27}{subsection.5.3.1}%
+\contentsline {subsection}{\numberline {5.3.2}جمهوری اسلامی: هویت اسلامی به‌جای هویت قومی}{30}{subsection.5.3.2}%
+\contentsline {section}{\numberline {5.4}مزایا و چالش‌های چندملیتی بودن}{30}{section.5.4}%
+\contentsline {section}{\numberline {5.5}شاخص‌های نابرابری منطقه‌ای در ایران}{30}{section.5.5}%
+\contentsline {section}{\numberline {5.6}بررسی اصول قانون اساسی مرتبط}{30}{section.5.6}%
+\contentsline {section}{\numberline {5.7}دیدگاه‌های نظری درباره‌ی آینده‌ی ایران}{32}{section.5.7}%
+\contentsline {subsection}{\numberline {5.7.1}سناریوهای ممکن}{32}{subsection.5.7.1}%
+\contentsline {chapter}{\numberline {6}نقشه‌ی راه: طراحی نهادی برای ایران}{33}{chapter.6}%
+\contentsline {section}{\numberline {6.1}اصول راهنما}{33}{section.6.1}%
+\contentsline {section}{\numberline {6.2}مرحله‌ی اول: اصلاحات فوری (کوتاه‌مدت: ۱–۳ سال)}{34}{section.6.2}%
+\contentsline {section}{\numberline {6.3}مرحله‌ی دوم: تمرکززدایی ساختاری (میان‌مدت: ۳–۷ سال)}{34}{section.6.3}%
+\contentsline {section}{\numberline {6.4}مرحله‌ی سوم: نهادسازی فدرال (بلندمدت: ۷–۱۵ سال)}{34}{section.6.4}%
+\contentsline {section}{\numberline {6.5}ساختار نهادی پیشنهادی}{34}{section.6.5}%
+\contentsline {section}{\numberline {6.6}تقسیم صلاحیت‌ها}{34}{section.6.6}%
+\contentsline {section}{\numberline {6.7}فدرالیسم مالی: مدل پیشنهادی}{34}{section.6.7}%
+\contentsline {section}{\numberline {6.8}سیاست زبانی پیشنهادی}{38}{section.6.8}%
+\contentsline {subsection}{\numberline {6.8.1}مدل سه‌لایه‌ای زبانی (الهام از هند و سوئیس)}{38}{subsection.6.8.1}%
+\contentsline {subsection}{\numberline {6.8.2}مقایسه با مدل‌های موجود}{38}{subsection.6.8.2}%
+\contentsline {section}{\numberline {6.9}نظام نمایندگی و مشارکت سیاسی}{38}{section.6.9}%
+\contentsline {subsection}{\numberline {6.9.1}مجلس دوم: مجلس مناطق}{39}{subsection.6.9.1}%
+\contentsline {subsection}{\numberline {6.9.2}تضمین نمایندگی اقلیت‌ها}{39}{subsection.6.9.2}%
+\contentsline {section}{\numberline {6.10}واحدبندی پیشنهادی: اصول و ملاحظات}{39}{section.6.10}%
+\contentsline {subsection}{\numberline {6.10.1}پیشنهاد اولیه: ۸ تا ۱۲ واحد فدرال}{39}{subsection.6.10.1}%
+\contentsline {section}{\numberline {6.11}مدیریت گذار: چارچوب فرایندی}{41}{section.6.11}%
+\contentsline {section}{\numberline {6.12}پیش‌نیازهای موفقیت}{41}{section.6.12}%
+\contentsline {section}{\numberline {6.13}ریسک‌ها و راه‌های مهار آن‌ها}{41}{section.6.13}%
+\contentsline {section}{\numberline {6.14}مطالعات موردی: اقدامات عملی}{41}{section.6.14}%
+\contentsline {subsection}{\numberline {6.14.1}اقدام نمونه ۱: طرح زبان مادری در مدارس}{44}{subsection.6.14.1}%
+\contentsline {subsection}{\numberline {6.14.2}اقدام نمونه ۲: صندوق تعدیل منطقه‌ای}{44}{subsection.6.14.2}%
+\contentsline {section}{\numberline {6.15}شاخص‌های پایش و ارزیابی}{44}{section.6.15}%
+\contentsline {section}{\numberline {6.16}جمع‌بندی: دَه فرمان اصلاحات ساختاری}{44}{section.6.16}%
+\contentsline {chapter}{پیوست‌ها}{47}{appendix*.52}%
+\contentsline {section}{پیوست الف: واژه‌نامه‌ی تخصصی}{47}{section*.53}%
+\contentsline {section}{پیوست ب: نقشه‌ی مفهومی جامع کتاب}{48}{table..7}%
+\contentsline {section}{پیوست ج: منابع پیشنهادی}{48}{figure.caption.54}%
+\contentsline {section}{پیوست د: جدول خلاصه‌ی مقایسه‌ی نظام‌ها}{49}{Item.53}%
+\contentsline {section}{پیوست ه: چک‌لیست اجرایی}{49}{table.caption.55}%
+\contentsfinish 
