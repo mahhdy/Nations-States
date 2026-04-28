@@ -1,0 +1,476 @@
+% chapter8.tex
+% ============================================================
+% فصل ۸: نقشه‌ی راه اجرایی و مدیریت گذار
+% ============================================================
+
+\chapter{\rl{نقشه‌ی راه اجرایی و مدیریت گذار}}
+
+\begin{keybox}[خلاصه‌ی فصل]
+این فصل، معماری نهادی پیشنهادی را به یک برنامه‌ی اجرایی مرحله‌بندی‌شده تبدیل می‌کند. مسئله‌ی اصلی این فصل،
+نه صرفاً «چه باید کرد»، بلکه \keyword{«به چه ترتیب، با چه ابزارهایی، توسط چه نهادهایی، و با چه سازوکار ارزیابی»}
+است. منطق فصل بر \concept{گذار تدریجی}، \concept{مدیریت ریسک}، \concept{پایش مستمر} و
+\concept{اجماع‌سازی ملی} استوار است.
+\end{keybox}
+
+% ============================================================
+\section{منطق اجرایی: چرا توالی اصلاحات اهمیت دارد؟}
+% ============================================================
+
+در اصلاحات نهادی، ترتیب اجرا به‌اندازه‌ی خودِ محتوا اهمیت دارد. اقدام درست، اگر در زمان نامناسب یا بدون پیش‌نیاز لازم اجرا شود،
+می‌تواند نتیجه‌ی معکوس بدهد. به همین دلیل، این فصل بر \keyword{توالی اصلاحات} تأکید می‌کند.
+
+\begin{itemize}
+  \item ابتدا باید \keyword{اعتمادسازی} و \keyword{رفع تبعیض‌های فوری} انجام شود.
+  \item سپس باید \keyword{تمرکززدایی اداری، مالی و نمایندگی} پیش رود.
+  \item تنها در مرحله‌ی سوم، اگر زمینه‌ی اجتماعی و نهادی کافی فراهم شده باشد، می‌توان به \keyword{بازطراحی قانون اساسی} اندیشید.
+\end{itemize}
+
+% ============================================================
+\section{مرحله‌ی اول: اصلاحات فوری و اعتمادساز (۱ تا ۳ سال)}
+% ============================================================
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[
+  node distance=0.6cm,
+  action/.style={
+    draw=PrimaryMid, fill=BgLightBlue, rounded corners=6pt,
+    minimum width=12cm, minimum height=1.2cm, align=right,
+    font=\small, text=TextDark,
+    text width=11.5cm
+  },
+  phase/.style={
+    fill=#1, text=white, rounded corners=4pt,
+    minimum width=13cm, minimum height=1cm,
+    font=\bfseries\large, align=center
+  }
+]
+  \node[phase=WarningOrange] (ph1) {مرحله‌ی اول: اصلاحات فوری و اعتمادساز (۱ تا ۳ سال)};
+  \node[action, below=0.4cm of ph1] (a1)
+    {\textcolor{PrimaryDark}{\bfseries ۱.۱.}
+     اجرای کامل آموزش زبان‌های محلی/منطقه‌ای در چارچوب قانون و آغاز طرح‌های آزمایشی دوزبانه};
+  \node[action, below=0.15cm of a1] (a2)
+    {\textcolor{PrimaryDark}{\bfseries ۱.۲.}
+     تصویب قانون جامع منع تبعیض قومی، زبانی، منطقه‌ای و مذهبی};
+  \node[action, below=0.15cm of a2] (a3)
+    {\textcolor{PrimaryDark}{\bfseries ۱.۳.}
+     توسعه‌ی رسانه‌های عمومی منطقه‌ای با اختیارات و بودجه‌ی واقعی};
+  \node[action, below=0.15cm of a3] (a4)
+    {\textcolor{PrimaryDark}{\bfseries ۱.۴.}
+     آغاز بسته‌ی توسعه‌ی اضطراری در مناطق دارای محرومیت انباشته};
+  \node[action, below=0.15cm of a4] (a5)
+    {\textcolor{PrimaryDark}{\bfseries ۱.۵.}
+     تقویت شوراهای شهر و روستا و افزایش اختیار حکومت محلی};
+  \node[action, below=0.15cm of a5] (a6)
+    {\textcolor{PrimaryDark}{\bfseries ۱.۶.}
+     تشکیل «کمیسیون ملی گفت‌وگوی تنوع و هم‌بستگی»};
+\end{tikzpicture}
+\caption{اقدامات مرحله‌ی اول}
+\label{fig:phase1-ch8}
+\end{figure}
+
+\subsection{هدف این مرحله}
+این مرحله قرار نیست ساختار کلان کشور را فوراً دگرگون کند. هدف آن:
+\begin{itemize}
+  \item کاهش بی‌اعتمادی؛
+  \item ارسال سیگنال سیاسیِ به‌رسمیت‌شناسی؛
+  \item ایجاد داده، تجربه و ظرفیت اجرایی؛
+  \item و آماده‌سازی بستر اجتماعی برای اصلاحات بزرگ‌تر است.
+\end{itemize}
+
+% ============================================================
+\section{مرحله‌ی دوم: تمرکززدایی ساختاری (۳ تا ۷ سال)}
+% ============================================================
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[
+  node distance=0.6cm,
+  action/.style={
+    draw=AccentGold, fill=BgLightGold, rounded corners=6pt,
+    minimum width=12cm, minimum height=1.2cm, align=right,
+    font=\small, text=TextDark,
+    text width=11.5cm
+  },
+  phase/.style={
+    fill=#1, text=white, rounded corners=4pt,
+    minimum width=13cm, minimum height=1cm,
+    font=\bfseries\large, align=center
+  }
+]
+  \node[phase=AccentGold] (ph2) {مرحله‌ی دوم: تمرکززدایی ساختاری (۳ تا ۷ سال)};
+  \node[action, below=0.4cm of ph2] (b1)
+    {\textcolor{PrimaryDark}{\bfseries ۲.۱.}
+     تشکیل مجالس منطقه‌ای منتخب با صلاحیت‌های مشخص در آموزش، فرهنگ، بهداشت و زیرساخت محلی};
+  \node[action, below=0.15cm of b1] (b2)
+    {\textcolor{PrimaryDark}{\bfseries ۲.۲.}
+     انتخابی‌شدن مدیران عالی منطقه‌ای و کاهش انتصاب از مرکز};
+  \node[action, below=0.15cm of b2] (b3)
+    {\textcolor{PrimaryDark}{\bfseries ۲.۳.}
+     طراحی و اجرای فرمول توزیع عادلانه‌ی بودجه‌ی ملی};
+  \node[action, below=0.15cm of b3] (b4)
+    {\textcolor{PrimaryDark}{\bfseries ۲.۴.}
+     استقرار نظام مالی دوسطحی و افزایش درآمدهای منطقه‌ای};
+  \node[action, below=0.15cm of b4] (b5)
+    {\textcolor{PrimaryDark}{\bfseries ۲.۵.}
+     تأسیس مجلس مناطق و سازوکار رسمی مشارکت مناطق در قانون‌گذاری ملی};
+  \node[action, below=0.15cm of b5] (b6)
+    {\textcolor{PrimaryDark}{\bfseries ۲.۶.}
+     ایجاد دادگاه قانون اساسی و کمیسیون حل اختلاف مرکز--مناطق};
+\end{tikzpicture}
+\caption{اقدامات مرحله‌ی دوم}
+\label{fig:phase2-ch8}
+\end{figure}
+
+\subsection{شرط عبور به مرحله‌ی دوم}
+عبور از مرحله‌ی اول به دوم باید مشروط به ارزیابی روشن باشد، از جمله:
+\begin{itemize}
+  \item کاهش تنش‌های هویتی؛
+  \item موفقیت نسبی در اجرای سیاست زبانی؛
+  \item بهبود شاخص‌های توسعه‌ای مناطق اولویت‌دار؛
+  \item و وجود توافق سیاسی حداقلی در سطح ملی.
+\end{itemize}
+
+% ============================================================
+\section{مرحله‌ی سوم: نهادسازی قانون اساسی (۷ تا ۱۵ سال)}
+% ============================================================
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[
+  node distance=0.6cm,
+  action/.style={
+    draw=SuccessGreen, fill=green!4, rounded corners=6pt,
+    minimum width=12cm, minimum height=1.2cm, align=right,
+    font=\small, text=TextDark,
+    text width=11.5cm
+  },
+  phase/.style={
+    fill=#1, text=white, rounded corners=4pt,
+    minimum width=13cm, minimum height=1cm,
+    font=\bfseries\large, align=center
+  }
+]
+  \node[phase=SuccessGreen] (ph3) {مرحله‌ی سوم: نهادسازی قانون اساسی (۷ تا ۱۵ سال)};
+  \node[action, below=0.4cm of ph3] (c1)
+    {\textcolor{PrimaryDark}{\bfseries ۳.۱.}
+     تشکیل مجلس مؤسسان یا سازوکار بازنگری بنیادین قانون اساسی};
+  \node[action, below=0.15cm of c1] (c2)
+    {\textcolor{PrimaryDark}{\bfseries ۳.۲.}
+     تعیین واحدهای منطقه‌ای/فدرال بر اساس معیارهای جغرافیایی، اقتصادی، تاریخی و فرهنگی};
+  \node[action, below=0.15cm of c2] (c3)
+    {\textcolor{PrimaryDark}{\bfseries ۳.۳.}
+     نهایی‌سازی تقسیم صلاحیت‌ها، نظام مالی، و جایگاه مجلس مناطق};
+  \node[action, below=0.15cm of c3] (c4)
+    {\textcolor{PrimaryDark}{\bfseries ۳.۴.}
+     تضمین صریح حقوق بنیادین، منع تبعیض و جایگاه زبان‌های منطقه‌ای در قانون اساسی};
+  \node[action, below=0.15cm of c4] (c5)
+    {\textcolor{PrimaryDark}{\bfseries ۳.۵.}
+     تصویب ترتیبات جدید از طریق همه‌پرسی ملی و سازوکارهای تأییدی لازم};
+  \node[action, below=0.15cm of c5] (c6)
+    {\textcolor{PrimaryDark}{\bfseries ۳.۶.}
+     استقرار نهایی نهادهای جدید و بازآرایی نظام اداری کشور};
+\end{tikzpicture}
+\caption{اقدامات مرحله‌ی سوم}
+\label{fig:phase3-ch8}
+\end{figure}
+
+% ============================================================
+\section{نقشه‌ی زمانی گذار}
+% ============================================================
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[
+  scale=0.82, transform shape,
+  step/.style={
+    draw=PrimaryMid, fill=BgLightBlue, rounded corners=8pt,
+    minimum width=2.8cm, minimum height=2.2cm, align=center,
+    font=\footnotesize\bfseries, text=PrimaryDark,
+    drop shadow={opacity=0.1}
+  },
+  timeline/.style={-{Stealth[length=6pt]}, line width=2.5pt, PrimaryMid!40},
+  con/.style={-{Stealth[length=4pt]}, thick, AccentGold}
+]
+  \draw[timeline] (-1,-1) -- (16,-1);
+
+  \foreach \x/\yr in {0/سال ۱, 3/سال ۳, 6/سال ۵, 9/سال ۷, 12/سال ۱۰, 15/سال ۱۵}{
+    \fill[AccentGold] (\x,-1) circle (3pt);
+    \node[below, font=\scriptsize\color{TextMid}] at (\x,-1.4) {\yr};
+  }
+
+  \node[step, fill=WarningOrange!10, draw=WarningOrange] (s1) at (0,1.5)
+    {اعتمادسازی\\و رفع تبعیض};
+  \node[step, fill=AccentGold!10, draw=AccentGold] (s2) at (3,1.5)
+    {اصلاحات\\زبانی و\\محلی};
+  \node[step] (s3) at (6,1.5)
+    {تمرکززدایی\\اداری و\\مالی};
+  \node[step] (s4) at (9,1.5)
+    {نمایندگی\\منطقه‌ای و\\داوری};
+  \node[step, fill=SuccessGreen!10, draw=SuccessGreen] (s5) at (12,1.5)
+    {بازنگری\\قانون اساسی};
+  \node[step, fill=PrimaryDark!10, draw=PrimaryDark] (s6) at (15,1.5)
+    {تثبیت و\\اصلاح مستمر};
+
+  \draw[con] (s1) -- (s2);
+  \draw[con] (s2) -- (s3);
+  \draw[con] (s3) -- (s4);
+  \draw[con] (s4) -- (s5);
+  \draw[con] (s5) -- (s6);
+
+  \draw[DangerRed, dashed, thick, -{Stealth[length=4pt]}]
+    (s6.south) -- ++(0,-1.5) -| (s1.south)
+    node[pos=0.25, below, font=\scriptsize\color{DangerRed}] {بازخورد و اصلاح};
+
+  \node[draw=SuccessGreen, fill=green!5, rounded corners=4pt,
+        minimum width=15cm, minimum height=0.8cm, align=center,
+        font=\footnotesize\bfseries, text=SuccessGreen]
+    at (7.5,4) {خط موازی: توسعه‌ی اقتصادی مناطق محروم};
+
+  \node[draw=PrimaryMid, fill=BgLightBlue, rounded corners=4pt,
+        minimum width=15cm, minimum height=0.8cm, align=center,
+        font=\footnotesize\bfseries, text=PrimaryMid]
+    at (7.5,5) {خط موازی: آموزش شهروندی، رسانه و فرهنگ گفت‌وگو};
+\end{tikzpicture}
+\caption{نقشه‌ی زمانی گذار}
+\label{fig:transition-timeline-ch8}
+\end{figure}
+
+% ============================================================
+\section{تحلیل ذی‌نفعان}
+% ============================================================
+
+هر اصلاح ساختاری در میدان واقعیِ قدرت اجرا می‌شود. بنابراین باید دانست چه بازیگرانی حامی، مردد یا مخالف خواهند بود.
+
+\begin{table}[htbp]
+\centering
+\caption{تحلیل ذی‌نفعان اصلی}
+\label{tab:stakeholders}
+\rowcolors{2}{BgLightBlue!30}{white}
+\begin{tabularx}{\textwidth}{
+>{\bfseries\color{PrimaryDark}}r
+c
+c
+>{\raggedright\arraybackslash}X
+}
+\toprule
+\rowcolor{PrimaryDark}
+\textcolor{white}{ذی‌نفع} &
+\textcolor{white}{نفوذ} &
+\textcolor{white}{موضع محتمل} &
+\textcolor{white}{راهبرد تعامل} \\
+\midrule
+دولت مرکزی &
+بالا &
+مردد/مقاوم &
+اطمینان‌بخشی درباره‌ی وحدت ملی و کارآمدی \\
+بوروکراسی ملی &
+بالا &
+مقاوم &
+اجرای تدریجی، مشوق اداری، آموزش نهادی \\
+نخبگان مناطق &
+متوسط تا بالا &
+حامی مشروط &
+مشارکت در طراحی و تضمین حقوق منطقه‌ای \\
+جامعه‌ی مدنی &
+متوسط &
+عمدتاً حامی &
+گفت‌وگوی عمومی و شفافیت \\
+گروه‌های رادیکال &
+متغیر &
+مخالف یا سوءاستفاده‌گر &
+بی‌اثرکردن از طریق اصلاح واقعی و شمول سیاسی \\
+بازیگران خارجی &
+متغیر &
+فرصت‌طلب &
+دیپلماسی فعال و امنیت مرزی \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+% ============================================================
+\section{ریسک‌ها و راهبردهای مهار}
+% ============================================================
+
+\begin{sidewaystable}
+\centering
+\caption{ماتریس ریسک و راهکارهای مهار}
+\label{tab:risk-matrix-ch8}
+\small
+\rowcolors{2}{BgLightGold!40}{white}
+\begin{tabularx}{\linewidth}{
+  >{\bfseries\color{PrimaryDark}\raggedright\arraybackslash}p{3cm}
+  c c
+  >{\raggedright\arraybackslash}X
+  >{\raggedright\arraybackslash}X
+}
+\toprule
+\rowcolor{PrimaryDark}
+\textcolor{white}{ریسک} &
+\textcolor{white}{احتمال} &
+\textcolor{white}{شدت} &
+\textcolor{white}{شرح} &
+\textcolor{white}{راهکار مهار} \\
+\midrule
+تشدید واگرایی &
+متوسط &
+بالا &
+برداشت غلط از خودگردانی به‌مثابه گام تجزیه &
+تأکید بر قانون اساسی، هویت مشترک و عدالت اقتصادی \\
+مداخله‌ی خارجی &
+متوسط &
+بالا &
+بهره‌برداری بیرونی از شکاف‌های داخلی &
+دیپلماسی فعال، امنیت مرزی، ارتش حرفه‌ای \\
+مقاومت نخبگان متمرکز &
+بالا &
+متوسط &
+منافع تثبیت‌شده در برابر توزیع قدرت &
+اصلاح تدریجی، ائتلاف‌سازی، فشار افکار عمومی \\
+فلج بوروکراتیک &
+متوسط &
+متوسط &
+تعدد نهادها و ابهام صلاحیت‌ها &
+تقسیم صلاحیت روشن، دولت الکترونیک، آموزش اداری \\
+نابرابری میان واحدها &
+بالا &
+متوسط &
+پیشی‌گرفتن مناطق برخوردار &
+صندوق تعدیل و فرمول عادلانه‌ی توزیع \\
+ضعف ظرفیت محلی &
+متوسط &
+متوسط &
+کمبود نیروی انسانی و تجربه‌ی اجرایی &
+انتقال تدریجی وظایف و سرمایه‌گذاری در ظرفیت‌سازی \\
+\bottomrule
+\end{tabularx}
+\end{sidewaystable}
+
+% ============================================================
+\section{نمونه‌های اجرایی}
+% ============================================================
+
+\subsection{نمونه‌ی اجرایی اول: طرح آموزش دوزبانه}
+\begin{casebox}[طرح پایلوت آموزش دوزبانه]
+\begin{description}[style=nextline, leftmargin=1.5cm]
+  \item[\textcolor{PrimaryDark}{هدف}] کاهش افت تحصیلی، تقویت منزلت زبانی و افزایش مشارکت آموزشی
+  \item[\textcolor{PrimaryDark}{دامنه}] ۵ تا ۱۰ استان، ۲ تا ۳ سال، ۱۰۰+ مدرسه
+  \item[\textcolor{PrimaryDark}{الزامات}] تربیت معلم، محتوای درسی، ارزیابی مستقل
+  \item[\textcolor{PrimaryDark}{شاخص‌ها}] سواد پایه، ترک تحصیل، رضایت خانواده، یادگیری فارسی
+\end{description}
+\end{casebox}
+
+\subsection{نمونه‌ی اجرایی دوم: صندوق تعدیل منطقه‌ای}
+\begin{casebox}[صندوق تعدیل منطقه‌ای]
+\begin{description}[style=nextline, leftmargin=1.5cm]
+  \item[\textcolor{PrimaryDark}{هدف}] کاهش شکاف توسعه‌ای و جلوگیری از نابرابری فدرالی
+  \item[\textcolor{PrimaryDark}{منبع}] سهمی از درآمدهای ملی + مکانیسم تکمیلی
+  \item[\textcolor{PrimaryDark}{اولویت}] مناطق دارای محرومیت تاریخی و زیرساختی
+  \item[\textcolor{PrimaryDark}{نظارت}] حسابرسی عمومی، شفافیت برخط، گزارش سالانه
+\end{description}
+\end{casebox}
+
+% ============================================================
+\section{شاخص‌های پایش و ارزیابی}
+% ============================================================
+
+\begin{table}[htbp]
+\centering
+\caption{شاخص‌های کلیدی عملکرد برای پایش گذار}
+\label{tab:kpis-ch8}
+\rowcolors{2}{BgLightBlue!30}{white}
+\begin{tabularx}{\textwidth}{
+>{\bfseries\color{PrimaryDark}}r
+>{\raggedright\arraybackslash}X
+c
+c
+}
+\toprule
+\rowcolor{PrimaryDark}
+\textcolor{white}{شاخص} &
+\textcolor{white}{تعریف} &
+\textcolor{white}{هدف ۵ ساله} &
+\textcolor{white}{هدف ۱۵ ساله} \\
+\midrule
+کاهش شکاف توسعه‌ای &
+فاصله‌ی شاخص توسعه میان مناطق &
+کاهش محسوس &
+هم‌گرایی پایدار \\
+دسترسی به آموزش دوزبانه &
+درصد پوشش دانش‌آموزان واجد شرایط &
+۵۰\% &
+۹۰\%+ \\
+رضایت از عدالت منطقه‌ای &
+پیمایش‌های ملی و منطقه‌ای &
+> ۶ از ۱۰ &
+> ۸ از ۱۰ \\
+نمایندگی مناطق &
+سهم مناطق در مجالس و مناصب کلیدی &
+افزایش محسوس &
+تناسب ساختاری \\
+شفافیت مالی منطقه‌ای &
+امتیاز انتشار و حسابرسی بودجه &
+> ۶۰ &
+> ۸۵ \\
+کاهش تعارضات ناشی از تبعیض &
+شاخص تنش‌های اجتماعی مرتبط &
+روند نزولی &
+تثبیت پایین \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+% ============================================================
+\section{جمع‌بندی راهبردی: ده فرمان اجرای اصلاحات}
+% ============================================================
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[
+  commandment/.style={
+    draw=AccentGold, fill=BgLightGold, rounded corners=6pt,
+    minimum width=6cm, minimum height=0.9cm, align=right,
+    font=\small, text=TextDark, text width=5.5cm
+  },
+  number/.style={
+    circle, fill=PrimaryDark, text=white, minimum size=0.7cm,
+    font=\bfseries\small, inner sep=0pt
+  }
+]
+  \foreach \i/\txt [count=\n] in {
+    {اصلاحات را از رفع تبعیض آغاز کن، نه از بازآرایی نهایی مرزها},
+    {اعتمادسازی را مقدم بر مهندسی نهادی بدان},
+    {اختیار را بدون منبع مالی واگذار نکن},
+    {زبان مادری را به مسئله‌ای امنیتی تقلیل نده},
+    {مرکز و منطقه را در قالب همکاری ببین، نه رقابت صفر و یک},
+    {قواعد حل اختلاف را پیش از بروز اختلاف طراحی کن},
+    {از واحدبندی صرفاً قومی پرهیز کن},
+    {گذار را با داده، پایش و ارزیابی همراه کن},
+    {توسعه‌ی مناطق محروم را به خط موازی دائمی تبدیل کن},
+    {مشروعیت اصلاحات را از گفت‌وگوی ملی و رضایت عمومی بگیر}
+  }{
+    \pgfmathsetmacro{\ypos}{5.5 - (\n-1)*1.1}
+    \node[number] at (-4, \ypos) {\n};
+    \node[commandment] at (0, \ypos) {\txt};
+  }
+
+  \draw[AccentGold, thick, rounded corners=12pt]
+    (-5.5, -5.8) rectangle (3.5, 6.5);
+  \node[above, font=\large\bfseries\color{PrimaryDark}] at (-1, 6.5)
+    {ده فرمان اجرای اصلاحات};
+\end{tikzpicture}
+\caption{ده فرمان اجرای اصلاحات ساختاری}
+\label{fig:ten-commandments-ch8}
+\end{figure}
+
+\simplesep
+
+\begin{lessonbox}[جمع‌بندی فصل هشتم]
+\begin{itemize}
+  \item موفقیت اصلاحات، بیش از هر چیز به \keyword{توالی درست مراحل} وابسته است.
+  \item مرحله‌ی اول باید اعتمادساز، ضدتبعیض و توسعه‌محور باشد.
+  \item مرحله‌ی دوم بر تمرکززدایی اداری، مالی و نمایندگی نهادی استوار است.
+  \item مرحله‌ی سوم فقط در صورت موفقیت دو مرحله‌ی قبل باید به بازنگری قانون اساسی منتهی شود.
+  \item مدیریت ریسک، تحلیل ذی‌نفعان، و پایش مستمر، جزء لاینفک هر گذار موفق‌اند.
+\end{itemize}
+\end{lessonbox}

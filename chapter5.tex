@@ -1,544 +1,705 @@
 ﻿% chapter5.tex
 % ============================================================
-%  فصل ۵: ایران — دولتِ چندملیتی؟
+% فصل ۵: فدرالیسم‌های موفق و نسبتاً پایدار در جوامع متنوع
+% هند، سوئیس و کانادا
 % ============================================================
 
-\chapter{ایران: تحلیل ساختار قومی–ملّی}
+\chapter{\rl{فدرالیسم‌های موفق و نسبتاً پایدار در جوامع متنوع: هند، سوئیس و کانادا}}
 
 \begin{keybox}[خلاصه‌ی فصل]
-آیا ایران یک کشور \keyword{چندملیتی} (\en{Multinational State}) است؟
-در این فصل ترکیب جمعیتی ایران، تاریخچه‌ی سیاست‌های هویتی، دیدگاه‌های مختلف
-و مزایا و چالش‌های چندملیتی بودن بررسی می‌شود.
+این فصل سه تجربه‌ی مهم و نسبتاً موفق در مدیریت نهادیِ تنوع را بررسی می‌کند:
+\keyword{هند}، \keyword{سوئیس} و \keyword{کانادا}. هر سه کشور با درجات مختلفی از
+تنوع زبانی، قومی، ملی، دینی یا منطقه‌ای روبه‌رو بوده‌اند، اما توانسته‌اند از طریق
+\concept{فدرالیسم}، \concept{نامتقارنی هوشمند}، \concept{سیاست زبانی منعطف}، و
+\concept{سازوکارهای میانجی‌گر}، از تبدیل تکثر به فروپاشی سیاسی جلوگیری کنند.
+تمرکز فصل نه فقط بر ساختار رسمی نهادها، بلکه بر \keyword{زمینه‌ی تاریخی}، \keyword{بحران‌های محرک}،
+\keyword{منطق تصمیم‌گیری}، \keyword{اصلاحات بعدی} و \keyword{نتایج عملی} است.
 \end{keybox}
 
 % ============================================================
-\section{ترکیب قومی–زبانی ایران}
+\section{مقدمه: چرا این سه مورد کنار هم قرار می‌گیرند؟}
 % ============================================================
 
-\subsection{نقشه‌ی تنوع}
+انتخاب هند، سوئیس و کانادا تصادفی نیست. این سه کشور، اگرچه از حیث اندازه، تاریخ، فرهنگ سیاسی و مسیر دولت‌سازی
+تفاوت‌های چشمگیر دارند، اما در یک نکته‌ی اساسی مشترک‌اند: هر سه، ناگزیر بوده‌اند مسئله‌ی
+\keyword{تنوع پایدار و غیرقابل‌حذف} را درون یک چارچوب سیاسی مشترک مدیریت کنند
+\cite{stepan2011crafting, watts2008comparing, elazar1987exploring, kymlicka2001vernacular}.
+
+این سه مورد به ما امکان می‌دهند که سه گونه‌ی متفاوت از فدرالیسم نسبتاً موفق را از نزدیک ببینیم:
+
+\begin{itemize}
+  \item \keyword{هند}: فدرالیسم توده‌ای، متکثر، زبانی و نامتقارن در بستر دولت‌سازی پساآزادی
+  \item \keyword{سوئیس}: فدرالیسم تاریخی، توافقی، چندزبانه و اجماع‌محور
+  \item \keyword{کانادا}: فدرالیسم لیبرال-چندملیتی با محوریت مسئله‌ی کبک و دوزبانگی
+\end{itemize}
 
 \begin{figure}[htbp]
 \centering
-\begin{tikzpicture}[scale=0.8, transform shape]
-  % Simplified map outline of Iran (schematic)
-  \draw[PrimaryDark, line width=1.5pt, rounded corners=8pt]
-    (0,0) -- (3,1) -- (5,2.5) -- (7,3) -- (8,2) -- (9,3.5)
-    -- (10,4) -- (11,3) -- (11.5,1) -- (11,-1) -- (10,-2.5)
-    -- (8,-3) -- (6,-3.5) -- (4,-3) -- (2,-2) -- (0.5,-1) -- cycle;
+\begin{tikzpicture}[
+  casebox/.style={
+    draw=#1, fill=#1!10, rounded corners=8pt,
+    minimum width=4cm, minimum height=2cm, align=center,
+    font=\small\bfseries, text=TextDark,
+    drop shadow={opacity=0.1}
+  }
+]
+  \node[casebox=PrimaryMid] (india) at (0,0) {هند\\[4pt]\footnotesize فدرالیسم زبانی--نامتقارن\\دموکراسی توده‌ای};
+  \node[casebox=SuccessGreen] (swiss) at (5.2,0) {سوئیس\\[4pt]\footnotesize فدرالیسم تاریخی\\اجماع و دموکراسی مستقیم};
+  \node[casebox=AccentGold] (canada) at (10.4,0) {کانادا\\[4pt]\footnotesize فدرالیسم چندملیتی\\دوزبانگی و کبک};
 
-  % Ethnic regions (approximate schematic)
-  \node[fill=PrimaryMid!20, rounded corners=4pt, minimum width=2cm,
-        minimum height=1cm, font=\footnotesize\bfseries, text=PrimaryDark]
-    at (5.5,0) {فارس‌ها};
-
-  \node[fill=SuccessGreen!20, rounded corners=4pt, minimum width=1.8cm,
-        minimum height=0.8cm, font=\footnotesize\bfseries, text=SuccessGreen!80!black]
-    at (2.5,2) {کُردها};
-
-  \node[fill=DangerRed!15, rounded corners=4pt, minimum width=2cm,
-        minimum height=0.8cm, font=\footnotesize\bfseries, text=DangerRed!80!black]
-    at (8,3) {آذری‌ها};
-
-  \node[fill=AccentGold!25, rounded corners=4pt, minimum width=1.5cm,
-        minimum height=0.8cm, font=\footnotesize\bfseries, text=AccentGold!80!black]
-    at (3,-2) {عرب‌ها};
-
-  \node[fill=WarningOrange!20, rounded corners=4pt, minimum width=1.8cm,
-        minimum height=0.8cm, font=\footnotesize\bfseries, text=WarningOrange!80!black]
-    at (9,-1.5) {بلوچ‌ها};
-
-  \node[fill=PrimaryLight!20, rounded corners=4pt, minimum width=1.5cm,
-        minimum height=0.8cm, font=\footnotesize\bfseries, text=PrimaryLight!80!black]
-    at (8.5,0.5) {لُرها};
-
-  \node[fill=AccentCopper!15, rounded corners=4pt, minimum width=1.5cm,
-        minimum height=0.8cm, font=\footnotesize\bfseries, text=AccentCopper!80!black]
-    at (10,1.5) {ترکمن‌ها};
-
-  \node[fill=BorderLight, rounded corners=4pt, minimum width=1.5cm,
-        minimum height=0.8cm, font=\footnotesize\bfseries, text=TextDark]
-    at (7,-2) {گیلک و\\مازنی};
-
-  % Title
-  \node[above, font=\small\bfseries\color{PrimaryDark}] at (5.5,4.5)
-    {نقشه‌ی شماتیک پراکندگی قومی–زبانی ایران};
+  \draw[PrimaryDark, dashed, rounded corners=8pt] (-2,-1.6) rectangle (12.4,1.6);
+  \node[above right, font=\small\bfseries\color{PrimaryDark}] at (-2,1.6)
+  {سه مسیر متفاوتِ فدرالیسمِ نسبتاً موفق};
 \end{tikzpicture}
-\caption{پراکندگی شماتیک گروه‌های قومی–زبانی اصلی ایران}
-\label{fig:iran-ethnic-map}
+\caption{سه مسیر متفاوتِ فدرالیسم در جوامع متنوع}
+\label{fig:three-federal-paths}
 \end{figure}
 
-\subsection{ترکیب جمعیتی تقریبی}
+\subsection{پرسش‌های راهنمای فصل}
+
+این فصل می‌کوشد به پنج پرسش پاسخ دهد:
+\begin{enumerate}
+  \item مسئله‌ی اصلی هر کشور در مدیریت تنوع چه بوده است؟
+  \item چه ایده‌ها و انتظارهایی طراحی نهادی را هدایت کرده‌اند؟
+  \item چه ترتیبات نهادی به‌کار گرفته شده و چگونه در گذر زمان تغییر کرده‌اند؟
+  \item نتایج عملی این ترتیبات چه بوده است؟
+  \item کدام عناصر این تجربه‌ها برای دیگر کشورها، به‌ویژه ایران، آموزنده‌اند؟
+\end{enumerate}
+
+% ============================================================
+\section{چارچوب مقایسه}
+% ============================================================
+
+برای اینکه تحلیل موارد، پراکنده و توصیفی نشود، هر مورد بر اساس یک قالب یکسان بررسی می‌شود:
 
 \begin{table}[htbp]
 \centering
-\caption{ترکیب تقریبی قومی–زبانی ایران}
-\label{tab:iran-ethnic}
+\caption{قالب مقایسه‌ای مطالعات موردی در این فصل}
+\label{tab:case-template}
 \rowcolors{2}{BgLightBlue!30}{white}
 \begin{tabularx}{\textwidth}{
-  >{\bfseries\color{PrimaryDark}}r
-  c
-  >{\raggedright\arraybackslash}X
-  c
+>{\bfseries\color{PrimaryDark}}r
+>{\raggedright\arraybackslash}X
 }
 \toprule
 \rowcolor{PrimaryDark}
-\textcolor{white}{گروه قومی–زبانی} &
-\textcolor{white}{درصد تقریبی} &
-\textcolor{white}{زبان اصلی} &
-\textcolor{white}{مذهب غالب} \\
+\textcolor{white}{بخش تحلیل} &
+\textcolor{white}{پرسش محوری} \\
 \midrule
-فارس &
-$\sim$۵۰–۵۵\% &
-فارسی &
-شیعه \\
-آذربایجانی (ترک آذری) &
-$\sim$۱۵–۲۰\% &
-ترکی آذربایجانی &
-شیعه \\
-کُرد &
-$\sim$۷–۱۰\% &
-کُردی (کُرمانجی/سورانی) &
-سنّی/شیعه \\
-لُر و بختیاری &
-$\sim$۶–۸\% &
-لُری/بختیاری &
-شیعه \\
-گیلکی و مازندرانی &
-$\sim$۵–۷\% &
-گیلکی/مازندرانی/تالشی &
-شیعه \\
-عرب &
-$\sim$۲–۳\% &
-عربی &
-شیعه/سنّی \\
-بلوچ &
-$\sim$۲–۳\% &
-بلوچی &
-سنّی \\
-ترکمن &
-$\sim$۱–۲\% &
-ترکمنی &
-سنّی \\
-سایر (قشقایی، تات، طالش، ارمنی و...) &
-$\sim$۳–۵\% &
-متنوع &
-متنوع \\
+بافتار تاریخی--جغرافیایی &
+تنوع چگونه شکل گرفته و دولت چگونه پدید آمده است؟ \\
+مسئله و بحران محرک &
+چه چیزی طراحان نهادها را به اصلاح یا مصالحه واداشت؟ \\
+ایده‌ها و انتظارات &
+چه نظریه‌ها، ترس‌ها یا امیدهایی پشت طراحی بوده است؟ \\
+ترتیبات نهادی &
+قدرت چگونه توزیع شد؟ زبان، مناطق و اقلیت‌ها چه جایگاهی یافتند؟ \\
+اصلاحات بعدی &
+چه چیزهایی در عمل تغییر کرد و چرا؟ \\
+نتایج و پیامدها &
+ثبات، دموکراسی، رضایت اقلیت‌ها و بن‌بست‌ها چگونه بوده است؟ \\
+درس نهادی &
+چه چیزی قابل‌انتقال و چه چیزی بافت‌وابسته است؟ \\
 \bottomrule
 \end{tabularx}
-\vspace{4pt}
-{\footnotesize\color{TextMid}
-توجه: آمار رسمی تفکیکی قومی در ایران منتشر نمی‌شود.
-این ارقام بر اساس برآوردهای مختلف پژوهشی است.}
 \end{table}
 
-\begin{figure}[htbp]
-\centering
-\begin{tikzpicture}
-\begin{axis}[
-  width=12cm, height=12cm,
-  ybar stacked,
-  title={\bfseries\color{PrimaryDark} ترکیب تقریبی قومی–زبانی ایران},
-  /pgf/number format/.cd, use comma, 1000 sep={},
-  pie chart,
-]
-\end{axis}
-% Use a pie chart via TikZ directly
-\def\angle{0}
-\def\radius{4.5}
-\def\innerradius{2}
-
-\foreach \percent/\name/\col in {
-  52/فارس/PrimaryMid,
-  17/آذری/DangerRed,
-  9/کُرد/SuccessGreen,
-  7/لُر و بختیاری/PrimaryLight,
-  6/گیلک و مازنی/AccentCopper,
-  3/عرب/AccentGold,
-  2.5/بلوچ/WarningOrange,
-  1.5/ترکمن/PrimaryDark,
-  2/سایر/BorderLight
-}{
-  \pgfmathsetmacro{\endangle}{\angle + \percent * 3.6}
-
-  \filldraw[\col!70, draw=white, line width=1.5pt]
-    (\angle:\innerradius) arc (\angle:\endangle:\innerradius)
-    -- (\endangle:\radius) arc (\endangle:\angle:\radius) -- cycle;
-
-  \pgfmathsetmacro{\midangle}{(\angle + \endangle) / 2}
-  \pgfmathsetmacro{\labelradius}{\radius + 0.8}
-
-  \ifdim \percent pt > 4pt
-    \node[font=\footnotesize\bfseries, text=\col!80!black]
-      at (\midangle:{\radius*0.72}) {\name};
-    \node[font=\scriptsize, text=TextMid]
-      at (\midangle:{\radius*0.55}) {\percent\%};
-  \else
-    \draw[\col, thin] (\midangle:\radius) -- (\midangle:\labelradius);
-    \node[font=\scriptsize\bfseries, text=\col!80!black, anchor={\midangle > 180 ? "east" : "west"}]
-      at (\midangle:{\labelradius + 0.3}) {\name\;\percent\%};
-  \fi
-
-  \global\let\angle\endangle
-}
-\end{tikzpicture}
-\caption{نمودار دایره‌ای ترکیب قومی–زبانی تقریبی ایران}
-\label{fig:iran-ethnic-pie}
-\end{figure}
-
 % ============================================================
-\section{آیا ایران یک کشور چندملیتی است؟}
+\section{هندوستان: فدرالیسم زبانی، دولت‌سازی پساآزادی و انعطاف نهادی}
 % ============================================================
 
-\subsection{دیدگاه‌های مختلف}
+% ------------------------------------------------------------
+\subsection{بافتار تاریخی--جغرافیایی}
+% ------------------------------------------------------------
+
+هند، از حیث جمعیت، مقیاس و تنوع، یکی از پیچیده‌ترین واحدهای سیاسی جهان است. در زمان استقلال، مسئله‌ی اصلی فقط
+استعمارزدایی نبود، بلکه \keyword{تبدیل یک شبه‌قاره‌ی متکثر به یک دولت-ملتِ دموکراتیکِ باثبات} نیز بود
+\cite{stepan2011crafting, brass1991ethnicity, metcalf2001concise}.
+
+ویژگی‌های زمینه‌ای هند عبارت بود از:
+\begin{itemize}
+  \item تنوع زبانی گسترده با ده‌ها زبان بزرگ و صدها زبان و گویش
+  \item تنوع دینی عمیق
+  \item ساختار اجتماعی سلسله‌مراتبی و میراث نظام کاستی
+  \item تفاوت‌های منطقه‌ای شدید در توسعه، تاریخ و هویت
+  \item تجربه‌ی استعمار بریتانیا و تقسیم خونین هند/پاکستان در ۱۹۴۷
+\end{itemize}
+
+\begin{challengebox}[مسئله‌ی بنیان‌گذار]
+برای رهبران هندِ پس از استقلال، مهم‌ترین هراس آن بود که شناسایی بیش از حدِ تفاوت‌ها، به
+\keyword{بالکانیزه‌شدن} شبه‌قاره بینجامد. در عین حال، انکار تفاوت‌ها نیز می‌توانست شورش‌های گسترده و واگرایی منطقه‌ای را تحریک کند.
+به همین دلیل، طراحی نهادی هند از ابتدا با تنش میان \keyword{وحدت} و \keyword{تکثر} شکل گرفت.
+\end{challengebox}
+
+% ------------------------------------------------------------
+\subsection{ایده‌ها و انتظارهای مؤسس}
+% ------------------------------------------------------------
+
+در اندیشه‌ی رهبران نسل استقلال، به‌ویژه نهرو، پاتل و آمبدکار، چند ایده‌ی کلیدی دیده می‌شد:
+\begin{itemize}
+  \item حفظ وحدت هند به‌عنوان اولویت استراتژیک
+  \item پذیرش این واقعیت که تکثر زبانی و اجتماعی قابل حذف نیست
+  \item ساختن یک دولت مرکزی نسبتاً نیرومند برای جلوگیری از فروپاشی
+  \item استفاده از فدرالیسم، اما نه به‌شکلی که مرکز را فلج کند
+\end{itemize}
+
+در نتیجه، قانون اساسی هند نه یک فدرالیسم کلاسیکِ کاملاً متوازن، بلکه نوعی \keyword{فدرالیسم با مرکز نیرومند}
+را پایه‌گذاری کرد \cite{austin1966constitution, stepan2011crafting}.
+
+% ------------------------------------------------------------
+\subsection{ترتیبات نهادی اولیه}
+% ------------------------------------------------------------
 
 \begin{figure}[htbp]
 \centering
 \begin{tikzpicture}[
-  view/.style={
-    draw=#1, fill=#1!8, rounded corners=8pt,
-    minimum width=4.8cm, minimum height=3.5cm, align=center,
-    font=\small, text=TextDark,
-    drop shadow={opacity=0.1}
+  node distance=0.8cm,
+  level/.style={
+    draw=PrimaryMid, fill=BgLightBlue, rounded corners=6pt,
+    minimum width=5cm, minimum height=1.4cm, align=center,
+    font=\small\bfseries, text=PrimaryDark
   },
-  title/.style={
-    font=\bfseries\color{#1}, above=2pt
-  }
+  sublevel/.style={
+    draw=AccentGold, fill=BgLightGold, rounded corners=4pt,
+    minimum width=4cm, minimum height=1cm, align=center,
+    font=\footnotesize, text=PrimaryDark
+  },
+  arr/.style={-{Stealth[length=5pt]}, thick, PrimaryMid}
 ]
-  % View 1
-  \node[view=DangerRed] (v1) at (-5.5,0) {
-    \textbf{\textcolor{DangerRed}{دیدگاه تک‌ملیتی}}\\[6pt]
-    ایران \underline{یک ملت} با\\
-    اقوام متعدد است.\\
-    فارسی زبان وحدت‌بخش\\
-    و هویت ایرانی فراقومی\\[4pt]
-    \footnotesize\textcolor{TextMid}{طرفداران: ملی‌گرایان\\
-    متمرکز، پهلوی‌خواهان}
-  };
+  \node[level] (fed) {حکومت اتحادی\\(دهلی نو)};
+  \node[level, below=1.5cm of fed] (state) {ایالت‌ها و قلمروهای اتحادی};
+  \node[level, below=1.5cm of state] (local) {حکومت‌های محلی\\(پنچایات و شهرداری‌ها)};
 
-  % View 2
-  \node[view=AccentGold] (v2) at (0,0) {
-    \textbf{\textcolor{AccentGold}{دیدگاه میانه}}\\[6pt]
-    ایران \underline{یک ملت سیاسی}\\
-    با \underline{چند خرده‌ملت فرهنگی}\\
-    (\en{sub-nations}) است.\\
-    نیاز به شناسایی و\\
-    خودمختاری فرهنگی\\[4pt]
-    \footnotesize\textcolor{TextMid}{طرفداران: اصلاح‌طلبان،\\
-    لیبرال‌ها}
-  };
+  \draw[arr] (fed) -- (state)
+    node[midway, right, font=\footnotesize\color{TextMid}] {فهرست اتحادی، ایالتی و مشترک};
+  \draw[arr] (state) -- (local)
+    node[midway, right, font=\footnotesize\color{TextMid}] {اصلاحیه‌های ۷۳ و ۷۴};
 
-  % View 3
-  \node[view=SuccessGreen] (v3) at (5.5,0) {
-    \textbf{\textcolor{SuccessGreen}{دیدگاه چندملیتی}}\\[6pt]
-    ایران \underline{چند ملت} را\\
-    در بر دارد: فارس، ترک،\\
-    کُرد، عرب، بلوچ و...\\
-    حق تعیین سرنوشت\\[4pt]
-    \footnotesize\textcolor{TextMid}{طرفداران: احزاب قومی،\\
-    برخی چپ‌ها}
-  };
+  \node[sublevel, right=2.7cm of fed] (supreme) {دادگاه عالی};
+  \node[sublevel, right=2.7cm of state] (comm) {کمیسیون‌های\\زبانی/اجتماعی};
+  \node[sublevel, left=2.7cm of state] (gov) {فرمانداران\\(منصوب مرکز)};
 
-  % Spectrum arrow
-  \draw[-{Stealth[length=6pt]}, thick, PrimaryMid!50]
-    (-8,-2.8) -- (8,-2.8);
-  \node[font=\footnotesize\color{DangerRed}] at (-8,-3.2) {تمرکزگرا};
-  \node[font=\footnotesize\color{SuccessGreen}] at (8,-3.2) {تنوع‌گرا};
+  \draw[AccentGold, thick, dashed] (fed) -- (supreme);
+  \draw[AccentGold, thick, dashed] (state) -- (comm);
+  \draw[AccentGold, thick, dashed] (state) -- (gov);
 \end{tikzpicture}
-\caption{سه دیدگاه اصلی درباره‌ی ماهیت ملّی ایران}
-\label{fig:iran-views}
+\caption{نمایی ساده‌شده از ساختار فدرال هند}
+\label{fig:india-federal}
 \end{figure}
 
-\subsection{تحلیل انتقادی هر دیدگاه}
+قانون اساسی ۱۹۵۰ هند، سازوکارهای مهمی برای مدیریت تنوع پیش‌بینی کرد:
+\begin{itemize}
+  \item تقسیم صلاحیت‌ها میان اتحادیه، ایالت‌ها و حوزه‌های مشترک
+  \item به‌رسمیت‌شناسی تکثر زبانی
+  \item سهمیه‌های اجتماعی برای گروه‌های محروم
+  \item ترتیبات ویژه برای برخی مناطق خاص
+  \item مرکز قدرتمند برای مهار تجزیه‌طلبی و بحران
+\end{itemize}
 
 \begin{table}[htbp]
 \centering
-\caption{تحلیل نقاط قوت و ضعف دیدگاه‌ها}
-\label{tab:iran-views-analysis}
+\caption{ابزارهای کلیدی مدیریت تنوع در هندوستان}
+\label{tab:india-tools}
 \rowcolors{2}{BgLightGold!40}{white}
-\begin{tabularx}{\textwidth}{
-  >{\bfseries\color{PrimaryDark}}r
-  >{\raggedright\arraybackslash}X
-  >{\raggedright\arraybackslash}X
-}
+\begin{tabularx}{\textwidth}{>{\bfseries\color{PrimaryDark}}r X l}
 \toprule
 \rowcolor{PrimaryDark}
-\textcolor{white}{دیدگاه} &
-\textcolor{white}{نقاط قوت} &
-\textcolor{white}{نقاط ضعف} \\
+\textcolor{white}{ابزار} &
+\textcolor{white}{شرح} &
+\textcolor{white}{دوره/تاریخ} \\
 \midrule
-تک‌ملیتی &
-تأکید بر هویت مشترک تاریخی، جلوگیری از تجزیه، ساده‌سازی اداری &
-نادیده‌گرفتن واقعیت تنوع، سرکوب مطالبات فرهنگی، ایجاد بیگانگی در اقلیت‌ها \\
-
-میانه (ملت سیاسی + خرده‌ملت‌های فرهنگی) &
-سازگاری با واقعیت تنوع و وحدت، انعطاف‌پذیری، حفظ یکپارچگی سرزمینی ضمن احترام به تفاوت‌ها &
-ابهام مفهومی (خرده‌ملت چیست؟)، دشواری اجرایی، مقاومت هر دو طرف افراطی \\
-
-چندملیتی &
-صراحت در شناسایی تنوع، مبنای حقوقی قوی برای حقوق گروهی &
-خطر تشدید مرزبندی‌های قومی، دشواری تعریف مرزهای ملت‌ها، خطر بالقوه‌ی تجزیه \\
+بازترسیم ایالت‌ها بر پایه‌ی زبان &
+پاسخ به مطالبات زبانی و کاهش تنش از طریق ایالت‌سازی زبانی &
+از ۱۹۵۶ به بعد \\
+ضمیمه‌ی هشتم قانون اساسی &
+به‌رسمیت‌شناسی رسمی ۲۲ زبان &
+از ۱۹۵۰ به بعد \\
+سهمیه‌بندی اجتماعی &
+حمایت از دالیت‌ها، قبایل و گروه‌های محروم در آموزش و استخدام &
+از ۱۹۵۰ \\
+ضمیمه‌ی ششم &
+خودمختاری نسبی برای مناطق قبیله‌ای شمال‌شرق &
+از ۱۹۵۰ \\
+ماده ۳۷۰ &
+ترتیب ویژه برای جامو و کشمیر تا لغو آن &
+۱۹۵۰--۲۰۱۹ \\
+اصلاحات حکومت محلی &
+تقویت پنچایات و شهرداری‌ها &
+دهه‌ی ۱۹۹۰ \\
 \bottomrule
 \end{tabularx}
 \end{table}
 
+% ------------------------------------------------------------
+\subsection{اصلاحات و تحولات بعدی}
+% ------------------------------------------------------------
+
+یکی از ویژگی‌های ممتاز تجربه‌ی هند، \keyword{انعطاف نهادی} آن است. هند با وجود آنکه در آغاز نسبت به
+ایالت‌سازی زبانی محتاط بود، خیلی زود دریافت که سرکوب مطالبات زبانی ممکن است هزینه‌بارتر از پذیرش آن‌ها باشد.
+در نتیجه، \keyword{کمیسیون فضل‌علی} و بازترسیم مرزهای ایالتی در ۱۹۵۶ نقطه‌ی عطفی شد
+\cite{austin1999working, brass1991ethnicity}.
+
+همچنین در طول زمان:
+\begin{itemize}
+  \item ایالت‌های جدید ایجاد شدند؛
+  \item ترتیبات ویژه‌ای برای برخی مناطق حفظ یا تغییر داده شد؛
+  \item اختیارات حکومت‌های محلی تقویت شد؛
+  \item اما در برخی حوزه‌ها، مرکز همچنان اقتدار بالایی حفظ کرد.
+\end{itemize}
+
+% ------------------------------------------------------------
+\subsection{نتایج عملی}
+% ------------------------------------------------------------
+
+\begin{lessonbox}[موفقیت‌های نهادی هند]
+\begin{itemize}
+  \item حفظ یکپارچگی هند با وجود تنوع عظیم
+  \item تبدیل بسیاری از مطالبات زبانی به مطالبات قابل‌مدیریت نهادی
+  \item تداوم دموکراسی انتخاباتی در مقیاس بزرگ
+  \item امکان بازنگری و اصلاح تدریجی در ساختار
+\end{itemize}
+\end{lessonbox}
+
+\begin{challengebox}[چالش‌های ماندگار]
+\begin{itemize}
+  \item کشمیر و بحران ماده‌ی ۳۷۰
+  \item شورش‌های منطقه‌ای و قبیله‌ای در شمال‌شرق
+  \item رشد ناسیونالیسم هندو و فشار بر سکولاریسم
+  \item نابرابری شدید منطقه‌ای و طبقاتی
+\end{itemize}
+\end{challengebox}
+
+% ------------------------------------------------------------
+\subsection{ارزیابی تحلیلی}
+% ------------------------------------------------------------
+
+تجربه‌ی هند نشان می‌دهد که:
+\begin{itemize}
+  \item فدرالیسم در جامعه‌ای بسیار متنوع، فقط وقتی پایدار می‌شود که \keyword{منعطف} باشد؛
+  \item ایالت‌سازی زبانی لزوماً به تجزیه نمی‌انجامد، بلکه می‌تواند فشار هویتی را کانالیزه کند؛
+  \item مرکز نیرومند می‌تواند هم ضامن وحدت باشد و هم، اگر افراط کند، منبع بی‌اعتمادی شود؛
+  \item عدالت اجتماعی و منطقه‌ای مکمل ضروریِ فدرالیسم‌اند.
+\end{itemize}
+
+\simplesep
+
 % ============================================================
-\section{تاریخچه‌ی سیاست‌های هویتی در ایران}
+\section{سوئیس: فدرالیسم تاریخی، چندزبانگی و فرهنگ اجماع}
 % ============================================================
+
+% ------------------------------------------------------------
+\subsection{بافتار تاریخی--جغرافیایی}
+% ------------------------------------------------------------
+
+سوئیس از بسیاری جهات موردی خاص است. این کشور نه با منطق دولت‌سازی متمرکز کلاسیک، بلکه از دل
+ائتلاف تاریخی کانتون‌های نسبتاً خودمختار و در بستر جغرافیای کوهستانی و پراکنده شکل گرفت
+\cite{church2004politics, linder2010swiss, watts2008comparing}.
+
+تنوع سوئیس عمدتاً در سه سطح مهم بوده است:
+\begin{itemize}
+  \item تنوع زبانی: آلمانی، فرانسوی، ایتالیایی و رومانش
+  \item تنوع مذهبی: کاتولیک و پروتستان
+  \item تنوع کانتونی و محلی
+\end{itemize}
+
+% ------------------------------------------------------------
+\subsection{مسئله و بحران محرک}
+% ------------------------------------------------------------
+
+سوئیس نیز به‌سادگی و بدون تعارض به وضع کنونی نرسید. جنگ زوندربوند در ۱۸۴۷ میان کانتون‌های محافظه‌کار کاتولیک
+و نیروهای لیبرال، بحرانی بود که سرانجام به شکل‌گیری قانون اساسی ۱۸۴۸ و گذار از کنفدراسیون سست به فدراسیون انجامید
+\cite{linder2010swiss}.
+
+بنابراین، فدرالیسم سوئیس نه صرفاً یک طراحی انتزاعی، بلکه نوعی \keyword{راه‌حل تاریخی برای جلوگیری از سلطه‌ی یک بخش بر بخش دیگر}
+بود.
+
+% ------------------------------------------------------------
+\subsection{ایده‌ها و انتظارهای مؤسس}
+% ------------------------------------------------------------
+
+در تجربه‌ی سوئیس، چند انتظار اصلی دیده می‌شود:
+\begin{itemize}
+  \item جلوگیری از سلطه‌ی یک زبان یا مذهب بر دیگری
+  \item حفظ خودمختاری محلی و کانتونی
+  \item ایجاد نهادهای مشترک حداقلی اما مؤثر
+  \item ترکیب وحدت ملی با تکثر تاریخی
+\end{itemize}
+
+سوئیس در این معنا، نمونه‌ی کلاسیک یک \keyword{ملت سیاسی برآمده از توافق} است، نه یک ملت ساخته‌شده بر پایه‌ی همگنی قومی
+\cite{keating2001plurinational, linder2010swiss}.
+
+% ------------------------------------------------------------
+\subsection{ترتیبات نهادی}
+% ------------------------------------------------------------
 
 \begin{figure}[htbp]
 \centering
 \begin{tikzpicture}[
-  node distance=0cm,
-  era/.style={
-    draw=PrimaryMid, fill=#1!10, rounded corners=4pt,
-    minimum width=2.8cm, minimum height=1.8cm, align=center,
-    font=\footnotesize\bfseries, text=TextDark
+  box/.style={
+    draw=#1, fill=#1!10, rounded corners=8pt,
+    minimum width=4cm, minimum height=1.5cm, align=center,
+    font=\small\bfseries, text=TextDark
   },
-  eraarrow/.style={-{Stealth[length=5pt]}, thick, PrimaryMid}
+  arr/.style={-{Stealth[length=5pt]}, thick, PrimaryMid}
 ]
-  % Timeline
-  \draw[PrimaryMid, line width=2.5pt] (0,0) -- (16,0);
+  \node[box=PrimaryDark] (federal) at (0,4) {فدراسیون سوئیس};
+  \node[box=PrimaryMid] (cantons) at (-4,1.5) {۲۶ کانتون\\خودمختاری بالا};
+  \node[box=AccentGold] (langs) at (0,1.5) {چهار زبان رسمی};
+  \node[box=SuccessGreen] (direct) at (4,1.5) {دموکراسی مستقیم\\و همه‌پرسی};
+  \node[box=AccentCopper] (consensus) at (0,-1) {فرهنگ اجماع، ائتلاف و سازش};
 
-  % Eras
-  \node[era=AccentGold] (e1) at (1.5,2) {قاجار\\[2pt]\scriptsize تنوع بدون\\مدیریت};
-  \node[era=DangerRed] (e2) at (4.5,2) {پهلوی اول\\[2pt]\scriptsize ملت‌سازی\\متمرکز};
-  \node[era=WarningOrange] (e3) at (7.5,2) {پهلوی دوم\\[2pt]\scriptsize تداوم تمرکز\\+ مدرن‌سازی};
-  \node[era=PrimaryDark] (e4) at (10.5,2) {ج.ا. (دهه ۶۰)\\[2pt]\scriptsize هویت اسلامی\\فراقومی};
-  \node[era=PrimaryMid] (e5) at (13.5,2) {ج.ا. (معاصر)\\[2pt]\scriptsize تنش بین\\تمرکز و مطالبات};
-
-  % Year markers
-  \foreach \x/\y in {1.5/1796, 4.5/1925, 7.5/1941, 10.5/1979, 13.5/2000}{
-    \fill[AccentGold] (\x,0) circle (3pt);
-    \node[below, font=\scriptsize\color{TextMid}] at (\x,-0.3) {\y};
-    \draw[PrimaryMid, thin] (\x,0.15) -- (\x,0.8);
-  }
-
-  \draw[thin, PrimaryMid] (1.5,0.8) -- (e1.south);
-  \draw[thin, PrimaryMid] (4.5,0.8) -- (e2.south);
-  \draw[thin, PrimaryMid] (7.5,0.8) -- (e3.south);
-  \draw[thin, PrimaryMid] (10.5,0.8) -- (e4.south);
-  \draw[thin, PrimaryMid] (13.5,0.8) -- (e5.south);
+  \draw[arr] (federal) -- (cantons);
+  \draw[arr] (federal) -- (langs);
+  \draw[arr] (federal) -- (direct);
+  \draw[arr] (cantons) -- (consensus);
+  \draw[arr] (langs) -- (consensus);
+  \draw[arr] (direct) -- (consensus);
 \end{tikzpicture}
-\caption{خط زمانی سیاست‌های هویتی در ایران}
-\label{fig:iran-identity-timeline}
+\caption{اجزای اصلی مدل سوئیسی}
+\label{fig:swiss-model}
 \end{figure}
 
-\subsection{دوره‌ی پهلوی: ملت‌سازی به شیوه‌ی فرانسوی}
-
+مدل سوئیسی بر چند ستون استوار است:
 \begin{itemize}
-  \item \keyword{رضاشاه:} ممنوعیت لباس‌های محلی، تحمیل زبان فارسی در آموزش، یکسان‌سازی اداری.
-  \item \keyword{محمدرضاشاه:} تداوم سیاست تمرکز اما با مدرن‌سازی اقتصادی.
-  \item \keyword{نتیجه:} ایجاد هویت ملّی فارسی‌محور اما همراه با حاشیه‌رانی اقلیت‌ها.
-  \item \keyword{واکنش‌ها:} جمهوری‌های کوتاه‌مدت مهاباد (کُرد، ۱۹۴۶) و آذربایجان (۱۹۴۵–۱۹۴۶).
+  \item خودمختاری گسترده‌ی کانتون‌ها
+  \item شناسایی چندزبانی در سطح فدرال
+  \item مجلس دوم (شورای ایالات) برای نمایندگی کانتون‌ها
+  \item دموکراسی مستقیم و همه‌پرسی‌های مکرر
+  \item فرهنگ سیاسی مبتنی بر سازش و ائتلاف
 \end{itemize}
 
-\subsection{جمهوری اسلامی: هویت اسلامی به‌جای هویت قومی}
+% ------------------------------------------------------------
+\subsection{تحولات و اصلاحات}
+% ------------------------------------------------------------
 
+سوئیس در گذر زمان، بدون دگرگونی انقلابی، به‌طور تدریجی سازوکارهای خود را تکمیل کرده است.
+اصلاحات قانون اساسی، گسترش حقوق سیاسی، و به‌روزرسانی مناسبات فدرال--کانتونی، همگی در چارچوب منطق اجماع انجام شده‌اند.
+
+نکته‌ی مهم آن است که در سوئیس، نهادها نه در خلأ، بلکه درون فرهنگی از \keyword{اعتماد نهادی}، \keyword{سازش بین‌نخبگانی}
+و \keyword{عادت به مذاکره} عمل می‌کنند. همین امر، انتقال مکانیکی مدل سوئیس به دیگر کشورها را دشوار می‌سازد.
+
+% ------------------------------------------------------------
+\subsection{نتایج عملی}
+% ------------------------------------------------------------
+
+\begin{lessonbox}[نقاط قوت الگوی سوئیس]
 \begin{itemize}
-  \item \keyword{قانون اساسی ۱۹۷۹:} اصول ۱۵ (حق آموزش به زبان مادری)
-    و ۱۹ (برابری اقوام) — اما اجرای ناقص.
-  \item هویت شیعی جایگزین هویت قومی شد اما اقلیت‌های سنّی (کُرد، بلوچ، ترکمن) احساس حاشیه‌رانی مضاعف کردند.
-  \item \keyword{اصل ۴۸:} ممنوعیت تبعیض منطقه‌ای — اما در عمل نابرابری فاحش توسعه‌ای وجود دارد.
+  \item ثبات سیاسی بسیار بالا
+  \item همزیستی موفق چندزبانگی
+  \item مشروعیت بالای نهادها
+  \item تلفیق نادرِ خودمختاری محلی و هم‌بستگی ملی
+\end{itemize}
+\end{lessonbox}
+
+\begin{challengebox}[محدودیت‌های انتقال‌پذیری]
+\begin{itemize}
+  \item اتکای شدید به فرهنگ سازش
+  \item نیاز به ظرفیت نهادی و اعتماد بسیار بالا
+  \item پیچیدگی و کندی نسبی فرایند تصمیم‌گیری
+\end{itemize}
+\end{challengebox}
+
+% ------------------------------------------------------------
+\subsection{ارزیابی تحلیلی}
+% ------------------------------------------------------------
+
+تجربه‌ی سوئیس به‌خوبی نشان می‌دهد که:
+\begin{itemize}
+  \item فدرالیسم وقتی با چندزبانگی رسمی و اجماع سیاسی ترکیب شود، می‌تواند بسیار پایدار باشد؛
+  \item تنوع لزوماً به رقابت ویرانگر نمی‌انجامد، اگر نهادها آن را در قالب همکاری کانالیزه کنند؛
+  \item اما موفقیت این الگو عمیقاً به \keyword{فرهنگ سیاسی} و \keyword{مسیر تاریخی} وابسته است.
 \end{itemize}
 
+\simplesep
+
 % ============================================================
-\section{مزایا و چالش‌های چندملیتی بودن}
+\section{کانادا: فدرالیسم لیبرال، دوزبانگی و مسئله‌ی کبک}
 % ============================================================
+
+% ------------------------------------------------------------
+\subsection{بافتار تاریخی--جغرافیایی}
+% ------------------------------------------------------------
+
+کانادا نمونه‌ای محوری برای فهم رابطه‌ی فدرالیسم، چندملیتی‌بودن و لیبرالیسم است.
+تنوع در کانادا فقط تنوع مهاجرتی نیست؛ بلکه مسئله‌ی \keyword{کبک به‌عنوان جامعه‌ای فرانسه‌زبان و دارای حافظه‌ی ملی متمایز}
+در مرکز آن قرار دارد \cite{kymlicka1998finding, mcroberts1997misconceiving, watts2008comparing}.
+
+در کنار این، باید به این سطوح از تنوع نیز توجه کرد:
+\begin{itemize}
+  \item دوگانگی تاریخی انگلیسی/فرانسوی
+  \item حقوق و مطالبات ملت‌های بومی
+  \item تنوع مهاجرتی و چندفرهنگی
+  \item تفاوت‌های منطقه‌ای و استانی
+\end{itemize}
+
+% ------------------------------------------------------------
+\subsection{مسئله و بحران محرک}
+% ------------------------------------------------------------
+
+مسئله‌ی اصلی کانادا آن بود که چگونه می‌توان وحدت کشور را حفظ کرد، بی‌آنکه کبک را در یک ملی‌گرایی آنگلوساکسون حل کرد.
+از دهه‌های میانی قرن بیستم به بعد، رشد ناسیونالیسم کبکی و سپس همه‌پرسی‌های ۱۹۸۰ و ۱۹۹۵ مسئله را به اوج رساند
+\cite{mcroberts1997misconceiving, keating2001plurinational}.
+
+% ------------------------------------------------------------
+\subsection{ایده‌ها و انتظارها}
+% ------------------------------------------------------------
+
+در کانادا، منطق سیاست‌پردازی به‌تدریج از یک تصور دو-ملیتیِ کلاسیک، به مدلی پیچیده‌تر حرکت کرد که عناصر زیر را ترکیب می‌کرد:
+\begin{itemize}
+  \item فدرالیسم استانی
+  \item دوزبانگی رسمی
+  \item چندفرهنگ‌گرایی لیبرال
+  \item پذیرش موقعیت ویژه‌ی کبک، هرچند نه همیشه به‌صورت قانون اساسیِ صریح
+\end{itemize}
+
+% ------------------------------------------------------------
+\subsection{ترتیبات نهادی}
+% ------------------------------------------------------------
 
 \begin{figure}[htbp]
 \centering
 \begin{tikzpicture}[
-  pro/.style={
-    draw=SuccessGreen, fill=SuccessGreen!8, rounded corners=6pt,
-    minimum width=6cm, minimum height=1cm, align=right,
-    font=\small, text=TextDark
+  box/.style={
+    draw=#1, fill=#1!10, rounded corners=8pt,
+    minimum width=4cm, minimum height=1.5cm, align=center,
+    font=\small\bfseries, text=TextDark
   },
-  con/.style={
-    draw=DangerRed, fill=DangerRed!6, rounded corners=6pt,
-    minimum width=6cm, minimum height=1cm, align=right,
-    font=\small, text=TextDark
-  },
-  header/.style={
-    fill=#1, text=white, rounded corners=4pt,
-    minimum width=6cm, minimum height=0.8cm,
-    font=\bfseries, align=center
-  }
+  arr/.style={-{Stealth[length=5pt]}, thick, PrimaryMid}
 ]
-  % Advantages
-  \node[header=SuccessGreen] (ph) at (-4,5) {مزایا};
-  \node[pro, below=0.3cm of ph] (p1) {غنای فرهنگی و خلاقیت اجتماعی};
-  \node[pro, below=0.15cm of p1] (p2) {پتانسیل دیپلماسی چندبُعدی};
-  \node[pro, below=0.15cm of p2] (p3) {انعطاف‌پذیری اقتصادی (تنوع بازار)};
-  \node[pro, below=0.15cm of p3] (p4) {نوآوری ناشی از تعامل فرهنگ‌ها};
-  \node[pro, below=0.15cm of p4] (p5) {گردشگری فرهنگی متنوع};
+  \node[box=PrimaryDark] (can) at (0,4) {فدراسیون کانادا};
+  \node[box=PrimaryMid] (prov) at (-4.5,1.4) {استان‌ها\\اختیارات قابل‌توجه};
+  \node[box=AccentGold] (lang) at (0,1.4) {دوزبانگی رسمی\\انگلیسی/فرانسوی};
+  \node[box=SuccessGreen] (multi) at (4.5,1.4) {چندفرهنگ‌گرایی\\در سطح ملی};
+  \node[box=AccentCopper] (quebec) at (0,-1.2) {کبک به‌عنوان\\جامعه‌ای متمایز};
 
-  % Challenges
-  \node[header=DangerRed] (ch) at (4,5) {چالش‌ها};
-  \node[con, below=0.3cm of ch] (c1) {خطر تنش‌های قومی و جدایی‌طلبی};
-  \node[con, below=0.15cm of c1] (c2) {دشواری ساختن هویت ملّی فراگیر};
-  \node[con, below=0.15cm of c2] (c3) {پیچیدگی اداری و هزینه‌ی مدیریت};
-  \node[con, below=0.15cm of c3] (c4) {نابرابری منطقه‌ای و احساس تبعیض};
-  \node[con, below=0.15cm of c4] (c5) {سوءاستفاده‌ی بازیگران خارجی};
+  \draw[arr] (can) -- (prov);
+  \draw[arr] (can) -- (lang);
+  \draw[arr] (can) -- (multi);
+  \draw[arr] (prov) -- (quebec);
+  \draw[arr] (lang) -- (quebec);
 \end{tikzpicture}
-\caption{مزایا و چالش‌های چندملیتی بودن}
-\label{fig:pros-cons-multinational}
+\caption{منطق کلیِ مدل کانادایی}
+\label{fig:canada-model}
 \end{figure}
 
+کانادا بر چند ابزار مهم تکیه کرده است:
+\begin{itemize}
+  \item تقسیم اختیارات میان فدرال و استان‌ها
+  \item دوزبانگی رسمی در سطح فدرال
+  \item اختیارات استانی در آموزش و فرهنگ
+  \item سیاست چندفرهنگ‌گرایی
+  \item استفاده از دادگاه‌ها و تفسیر حقوقی برای مدیریت منازعات
+\end{itemize}
+
+% ------------------------------------------------------------
+\subsection{تحولات و اصلاحات}
+% ------------------------------------------------------------
+
+کانادا یکی از پویاترین نمونه‌ها در بازتعریف تدریجی نظم خود است. برخی نقاط عطف مهم:
+\begin{itemize}
+  \item سیاست رسمی دوزبانگی
+  \item قانون چندفرهنگ‌گرایی
+  \item منشور حقوق و آزادی‌ها
+  \item همه‌پرسی‌های استقلال کبک
+  \item رأی دیوان عالی درباره‌ی جدایی و منطق مذاکره
+\end{itemize}
+
+نکته‌ی مهم این است که کانادا بحران کبک را نه فقط با سرکوب، بلکه از طریق \keyword{حقوق}، \keyword{مذاکره}،
+\keyword{امتیازدهی محدود} و \keyword{انعطاف فدرال} مدیریت کرده است.
+
+% ------------------------------------------------------------
+\subsection{نتایج عملی}
+% ------------------------------------------------------------
+
+\begin{lessonbox}[موفقیت‌های کانادا]
+\begin{itemize}
+  \item حفظ وحدت کشور با وجود ملی‌گرایی کبکی
+  \item تلفیق نسبتاً موفق دوزبانگی و چندفرهنگ‌گرایی
+  \item نقش مهم دادگاه‌ها در مهار بحران
+  \item مشروعیت نسبی بالای ساختار فدرال
+\end{itemize}
+\end{lessonbox}
+
+\begin{challengebox}[چالش‌های پایدار]
+\begin{itemize}
+  \item مسئله‌ی حل‌نشده‌ی موقعیت قانون اساسی کبک
+  \item مطالبات ملت‌های بومی
+  \item تنش میان چندفرهنگ‌گرایی و ملی‌گرایی کبکی
+  \item نابرابری‌ها و تفاوت‌های استانی
+\end{itemize}
+\end{challengebox}
+
+% ------------------------------------------------------------
+\subsection{ارزیابی تحلیلی}
+% ------------------------------------------------------------
+
+تجربه‌ی کانادا نشان می‌دهد که:
+\begin{itemize}
+  \item فدرالیسم می‌تواند با لیبرالیسم و چندفرهنگ‌گرایی ترکیب شود؛
+  \item مسئله‌ی ملیت‌های درون‌دولتی را نمی‌توان صرفاً با فردگرایی حقوقی حل کرد؛
+  \item نامتقارنی، دوزبانگی و میانجی‌گری قضایی می‌توانند در کنار هم ثبات تولید کنند؛
+  \item اما برخی تعارضات هویتی به‌جای «حل کامل»، فقط \keyword{قابل‌مدیریت} می‌شوند.
+\end{itemize}
+
 % ============================================================
-\section{شاخص‌های نابرابری منطقه‌ای در ایران}
+\section{مقایسه‌ی تطبیقی سه مورد}
 % ============================================================
+
+\begin{table}[htbp]
+\centering
+\caption{مقایسه‌ی تطبیقی هند، سوئیس و کانادا}
+\label{tab:compare-india-swiss-canada}
+\rowcolors{2}{BgLightBlue!30}{white}
+\begin{tabularx}{\textwidth}{
+>{\bfseries\color{PrimaryDark}}r
+>{\raggedright\arraybackslash}X
+>{\raggedright\arraybackslash}X
+>{\raggedright\arraybackslash}X
+}
+\toprule
+\rowcolor{PrimaryDark}
+\textcolor{white}{معیار} &
+\textcolor{white}{هند} &
+\textcolor{white}{سوئیس} &
+\textcolor{white}{کانادا} \\
+\midrule
+منشأ فدرالیسم &
+پساآزادی و دولت‌سازی &
+تحول تاریخی از کنفدراسیون به فدراسیون &
+سازش میان واحدها و مسئله‌ی دوگانگی زبانی \\
+نوع تنوع غالب &
+زبانی، دینی، منطقه‌ای، اجتماعی &
+زبانی، مذهبی، کانتونی &
+ملی، زبانی، مهاجرتی، بومی \\
+نوع فدرالیسم &
+نامتقارن با مرکز قوی &
+همکاری‌محور و اجماعی &
+نامتقارن و چندملیتی \\
+ابزار کلیدی &
+ایالت‌سازی زبانی &
+کانتون‌ها + دموکراسی مستقیم &
+دوزبانگی + کبک + چندفرهنگ‌گرایی \\
+عامل پشتیبان &
+انعطاف نهادی &
+فرهنگ اجماع &
+حقوق و مذاکره \\
+چالش اصلی &
+مرکزگرایی مقطعی و تنش‌های هویتی &
+انتقال‌ناپذیری کامل مدل &
+ملی‌گرایی کبکی و بومیان \\
+\bottomrule
+\end{tabularx}
+\end{table}
 
 \begin{figure}[htbp]
 \centering
 \begin{tikzpicture}
 \begin{axis}[
-  width=14cm, height=8cm,
+  width=14cm, height=9cm,
   ybar,
-  bar width=14pt,
-  title={\bfseries\color{PrimaryDark} مقایسه‌ی شاخص HDI استانی (تقریبی)},
-  ylabel={شاخص توسعه‌ی انسانی},
+  bar width=10pt,
+  ylabel={امتیاز تقریبی از ۱۰},
   symbolic x coords={
-    تهران, اصفهان, فارس, آذربایجان‌شرقی,
-    کُردستان, خوزستان, سیستان‌وبلوچستان,
-    کرمانشاه, گلستان
+    {ثبات},
+    {شناسایی تنوع},
+    {انعطاف نهادی},
+    {عدالت زبانی},
+    {قابلیت انتقال}
   },
   xtick=data,
-  x tick label style={rotate=45, anchor=east, font=\scriptsize},
-  ymin=0.5, ymax=0.9,
+  x tick label style={rotate=30, anchor=east, font=\small},
+  ymin=0, ymax=10,
+  legend style={
+    at={(0.5,1.05)}, anchor=south, legend columns=3, font=\footnotesize
+  },
   nodes near coords,
   every node near coord/.append style={font=\tiny, color=TextDark},
   grid=major,
   major grid style={draw=BorderLight, dashed},
   axis line style={PrimaryDark},
+  tick label style={color=TextDark}
 ]
   \addplot[fill=PrimaryMid!60] coordinates {
-    (تهران, 0.85)
-    (اصفهان, 0.80)
-    (فارس, 0.77)
-    (آذربایجان‌شرقی, 0.74)
-    (کُردستان, 0.69)
-    (خوزستان, 0.68)
-    (سیستان‌وبلوچستان, 0.58)
-    (کرمانشاه, 0.67)
-    (گلستان, 0.70)
+    ({ثبات},7)
+    ({شناسایی تنوع},8)
+    ({انعطاف نهادی},9)
+    ({عدالت زبانی},8)
+    ({قابلیت انتقال},8)
   };
-
-  % Average line
-  \draw[DangerRed, dashed, thick] (axis cs:تهران,0.72)
-    -- (axis cs:گلستان,0.72)
-    node[above, pos=0.5, font=\footnotesize\color{DangerRed}] {میانگین ملّی};
+  \addplot[fill=SuccessGreen!60] coordinates {
+    ({ثبات},9)
+    ({شناسایی تنوع},8)
+    ({انعطاف نهادی},7)
+    ({عدالت زبانی},9)
+    ({قابلیت انتقال},4)
+  };
+  \addplot[fill=AccentGold!80] coordinates {
+    ({ثبات},8)
+    ({شناسایی تنوع},8)
+    ({انعطاف نهادی},8)
+    ({عدالت زبانی},9)
+    ({قابلیت انتقال},7)
+  };
+  \legend{هند, سوئیس, کانادا}
 \end{axis}
 \end{tikzpicture}
-\caption{مقایسه‌ی تقریبی شاخص‌ توسعه‌ی انسانی استان‌های منتخب ایران}
-\label{fig:iran-hdi-comparison}
+\caption{مقایسه‌ی تقریبی سه تجربه‌ی فدرال}
+\label{fig:compare-three-federations}
 \end{figure}
 
-\begin{challengebox}[شکاف توسعه‌ای]
-استان‌هایی مانند \keyword{سیستان و بلوچستان}، \keyword{کردستان}، \keyword{خوزستان} و \keyword{کرمانشاه}
-— که عمدتاً اقلیت‌نشین هستند — به‌طور مداوم در شاخص‌های توسعه پایین‌تر از میانگین ملی قرار دارند.
-این نابرابری مهم‌ترین محرّک نارضایتی قومی و بستر جدایی‌طلبی بالقوه است.
-\end{challengebox}
-
 % ============================================================
-\section{بررسی اصول قانون اساسی مرتبط}
+\section{تحلیل فراموردی: چه چیزی این سه تجربه را به‌نسبت موفق کرده است؟}
 % ============================================================
 
-\begin{table}[htbp]
-\centering
-\caption{اصول قانون اساسی جمهوری اسلامی مرتبط با تنوع قومی}
-\label{tab:iran-constitution}
-\rowcolors{2}{BgLightBlue!30}{white}
-\begin{tabularx}{\textwidth}{c >{\raggedright\arraybackslash}X >{\small\color{TextMid}\raggedright\arraybackslash}X}
-\toprule
-\rowcolor{PrimaryDark}
-\textcolor{white}{\bfseries اصل} &
-\textcolor{white}{\bfseries مفاد} &
-\textcolor{white}{\bfseries ارزیابی اجرا} \\
-\midrule
-۱۵ &
-زبان رسمی فارسی است؛ استفاده از زبان‌های محلی و قومی در مطبوعات و آموزش آزاد است. &
-اجرای بسیار ناقص: آموزش به زبان مادری عملاً محقق نشده. \\
-۱۹ &
-مردم ایران از هر قوم و قبیله‌ای حقوق مساوی دارند. &
-تبعیض ساختاری در توسعه و نمایندگی همچنان وجود دارد. \\
-۴۸ &
-در بهره‌برداری از منابع طبیعی نباید تبعیض باشد. &
-خوزستان (ثروت نفتی عظیم) از محروم‌ترین استان‌هاست. \\
-۱۰۰ &
-شوراهای محلی نقش نظارتی و مشورتی دارند. &
-اختیارات شوراها بسیار محدود و عملاً بی‌اثر است. \\
-\bottomrule
-\end{tabularx}
-\end{table}
+با وجود تفاوت‌های جدی، دست‌کم شش عامل مشترک در این سه تجربه دیده می‌شود:
+
+\begin{goldbox}[شش عامل مشترکِ موفقیت نسبی]
+\begin{enumerate}
+  \item \keyword{پذیرش این واقعیت که تنوع حذف‌شدنی نیست}
+  \item \keyword{انعطاف نهادی و قابلیت اصلاح}
+  \item \keyword{ترکیب وحدت ملی با درجاتی از خودگردانی}
+  \item \keyword{شناسایی زبانی و فرهنگی به‌مثابه مسئله‌ای نهادی}
+  \item \keyword{وجود سازوکارهای میانجی‌گر} (دادگاه‌ها، مجالس، همه‌پرسی‌ها، توافقات)
+  \item \keyword{پرهیز نسبی از نگاه صرفاً امنیتی به تنوع}
+\end{enumerate}
+\end{goldbox}
+
+در مقابل، تفاوت‌های مهم نیز وجود دارد:
+\begin{itemize}
+  \item هند بیشتر بر \keyword{انعطاف سیاسی و بازترسیم واحدها} تکیه کرده است؛
+  \item سوئیس بر \keyword{اجماع تاریخی و محلی‌گرایی}؛
+  \item کانادا بر \keyword{حقوق، مذاکره و نامتقارنی لیبرال}.
+\end{itemize}
 
 % ============================================================
-\section{دیدگاه‌های نظری درباره‌ی آینده‌ی ایران}
+\section{دروس نهادی برای بحث‌های بعدی}
 % ============================================================
 
-\subsection{سناریوهای ممکن}
+\begin{lessonbox}[دروس نهادی کلیدی]
+\begin{enumerate}
+  \item \keyword{فدرالیسم زمانی موفق‌تر است که منعطف باشد.}
+    ساختارهای سخت و منجمد، در برابر تحولات هویتی و منطقه‌ای تاب‌آوری کمتری دارند.
+  \item \keyword{زبان، مسئله‌ای صرفاً فرهنگی نیست؛}
+    بلکه با منزلت، آموزش، مشارکت و مشروعیت دولت پیوند دارد.
+  \item \keyword{خودگردانی بدون عدالت توزیعی کافی نیست.}
+    اگر مناطق محروم بمانند، خودگردانی می‌تواند به رقابت نابرابر منتهی شود.
+  \item \keyword{همه‌ی تعارض‌ها حل کامل نمی‌شوند؛}
+    برخی فقط قابل‌مدیریت‌اند.
+  \item \keyword{نهادها بدون فرهنگ سیاسی و اعتماد، معجزه نمی‌کنند؛}
+    اما نهادهای خوب می‌توانند به‌تدریج اعتماد را نیز تقویت کنند.
+\end{enumerate}
+\end{lessonbox}
 
-\begin{figure}[htbp]
-\centering
-\begin{tikzpicture}[
-  scenario/.style={
-    draw=#1, fill=#1!8, rounded corners=8pt,
-    minimum width=3.8cm, minimum height=3cm, align=center,
-    font=\small, text=TextDark
-  },
-  sarrow/.style={-{Stealth[length=5pt]}, thick, #1}
-]
-  \node[scenario=DangerRed] (s1) at (-5,0) {
-    \textbf{\textcolor{DangerRed}{سناریوی ۱}}\\[4pt]
-    تداوم تمرکزگرایی\\
-    سرکوب + ناپایداری\\
-    مزمن\\[4pt]
-    \scriptsize\textcolor{TextMid}{ریسک: فروپاشی ناگهانی}
-  };
-
-  \node[scenario=AccentGold] (s2) at (0,0) {
-    \textbf{\textcolor{AccentGold}{سناریوی ۲}}\\[4pt]
-    اصلاحات تدریجی\\
-    تمرکززدایی اداری\\
-    + حقوق فرهنگی\\[4pt]
-    \scriptsize\textcolor{TextMid}{الگو: بریتانیا}
-  };
-
-  \node[scenario=SuccessGreen] (s3) at (5,0) {
-    \textbf{\textcolor{SuccessGreen}{سناریوی ۳}}\\[4pt]
-    فدرالیسم نامتقارن\\
-    خودمختاری سیاسی\\
-    + اقتصادی\\[4pt]
-    \scriptsize\textcolor{TextMid}{الگو: هند}
-  };
-
-  \node[scenario=PrimaryMid] (s4) at (0,-4) {
-    \textbf{\textcolor{PrimaryMid}{سناریوی ۴}}\\[4pt]
-    بازطراحی بنیادین:\\
-    جمهوری فدرال\\
-    دموکراتیک سکولار\\[4pt]
-    \scriptsize\textcolor{TextMid}{الگو: سوئیس/آلمان}
-  };
-
-  % Arrows showing probability/feasibility
-  \draw[sarrow=DangerRed, dashed] (s1.south) -- ++(0,-0.5)
-    node[below, font=\scriptsize\color{DangerRed}] {محتمل اما خطرناک};
-  \draw[sarrow=AccentGold] (s2.south) -- ++(0,-0.5)
-    node[below, font=\scriptsize\color{AccentGold}] {مطلوب میان‌مدت};
-  \draw[sarrow=SuccessGreen] (s3.south) -- ++(0,-0.5)
-    node[below, font=\scriptsize\color{SuccessGreen}] {مطلوب بلندمدت};
-\end{tikzpicture}
-\caption{سناریوهای ممکن برای آینده‌ی ساختار سیاسی ایران}
-\label{fig:iran-scenarios}
-\end{figure}
-
-\simplesep
+% ============================================================
+\section{جمع‌بندی}
+% ============================================================
 
 \begin{lessonbox}[جمع‌بندی فصل پنجم]
 \begin{itemize}
-  \item ایران یک کشور \keyword{چندقومی} و به بیان محتاطانه‌تر \keyword{چندفرهنگی–زبانی} است. اینکه آن را چندملیتی بنامیم به تعریف ما از «ملت» بستگی دارد.
-  \item تنوع قومی ایران هم فرصت (غنای فرهنگی، دیپلماسی) و هم چالش (نابرابری، جدایی‌طلبی) است.
-  \item نابرابری توسعه‌ای بین مناطق اقلیت‌نشین و مرکز، مهم‌ترین محرّک نارضایتی قومی است.
-  \item قانون اساسی فعلی ظرفیت‌هایی برای شناسایی تنوع دارد (اصول ۱۵، ۱۹، ۴۸) اما اجرا بسیار ناقص بوده.
-  \item هر راه‌حلی باید هم یکپارچگی سرزمینی و هم حقوق فرهنگی و مشارکت سیاسی را تضمین کند.
+  \item هند، سوئیس و کانادا سه مسیر متفاوتِ فدرالیسمِ نسبتاً موفق را نمایندگی می‌کنند.
+  \item هیچ‌یک از این مدل‌ها ساده، بی‌هزینه یا کاملاً بی‌بحران نبوده‌اند.
+  \item آنچه این سه مورد را برجسته می‌کند، نه حذف تعارض، بلکه \keyword{نهادینه‌کردن تعارض در قالب‌های قابل‌مدیریت} است.
+  \item عامل مشترک در هر سه، پذیرش تکثر، انعطاف نهادی و وجود سازوکارهای میانجی‌گر بوده است.
+  \item این تجارب نشان می‌دهند که وحدت سیاسی و تنوع اجتماعی لزوماً متضاد نیستند، اگر نظم نهادی مناسب طراحی شود.
 \end{itemize}
 \end{lessonbox}

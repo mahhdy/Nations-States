@@ -1,324 +1,323 @@
 ﻿% chapter2.tex
 % ============================================================
-%  فصل ۲: الگوهای رابطه‌ی دولت–ملت–قومیت
+% فصل ۲: الگوهای نظری رابطه‌ی دولت، ملت و قومیت
 % ============================================================
 
-\chapter{الگوهای رابطه‌ی دولت، ملت و قومیت}
+\chapter{\rl{الگوهای نظری رابطه‌ی دولت، ملت و قومیت}}
 
 \begin{keybox}[خلاصه‌ی فصل]
-این فصل الگوهای اصلی مدیریت رابطه‌ی دولت با ملت‌ها و قومیت‌ها را بررسی می‌کند:
-از \keyword{همسان‌سازی} تا \keyword{چندفرهنگ‌گرایی} و از \keyword{تمرکزگرایی} تا \keyword{خودمختاری}.
+این فصل، نسبت میان \keyword{دولت}، \keyword{ملت} و \keyword{قومیت} را در سطح نظری و تحلیلی بررسی می‌کند.
+پرسش اصلی آن است که دولت‌ها در برابر تنوع قومی و ملی چه منطق‌های کلانی را برمی‌گزینند و این انتخاب‌ها
+چه پیامدهایی برای مشروعیت، ثبات، دموکراسی و هم‌بستگی سیاسی دارند. فصل حاضر میان
+\concept{راهبردهای هویتی دولت}، \concept{الگوهای ادغام سیاسی} و \concept{صورت‌بندی‌های نهادی}
+تمایز می‌گذارد و در پایان، یک \keyword{چارچوب نظری تلفیقی} برای تحلیل رابطه‌ی دولت، ملت و قومیت ارائه می‌کند.
 \end{keybox}
 
 % ============================================================
-\section{طیف الگوهای مدیریت تنوع}
+\section{مقدمه: از دولت‌سازی به مسئله‌ی تنوع}
 % ============================================================
 
-\begin{figure}[htbp]
-\centering
-\begin{tikzpicture}[
-  scale=0.85, transform shape,
-  box/.style={
-    draw=#1, fill=#1!8, rounded corners=6pt,
-    minimum width=3cm, minimum height=2cm,
-    align=center, font=\small\bfseries, text=#1!80!black
-  }
-]
-  % Spectrum arrow
-  \draw[-{Stealth[length=8pt]}, line width=3pt, PrimaryMid!50]
-    (-7,-4.5) -- (7,-4.5)
-    node[above, font=\footnotesize\color{PrimaryDark}] {بیشترین تنوع‌پذیری};
-  \node[font=\footnotesize\color{DangerRed}, above] at (-7,-4.5)
-    {کمترین تنوع‌پذیری};
+اگر فصل پیشین به این پرسش می‌پرداخت که دولت چیست و چگونه شکل می‌گیرد، این فصل یک گام پیش‌تر می‌رود و
+می‌پرسد: \concept{دولت پس از شکل‌گیری، با تنوع ملی و قومی چه می‌کند؟}
+این پرسش، در مرکز بسیاری از مباحث سیاست تطبیقی، ملی‌گرایی، حقوق اقلیت‌ها و طراحی نهادی قرار دارد
+\cite{kymlicka1995multicultural, lijphart1977democracy, horowitz1985ethnicgroups, stepan2011crafting}.
 
-  % Boxes
-  \node[box=DangerRed] at (-5.5,0)
-    {پاک‌سازی\\قومی/نسل‌کشی\\[3pt]\footnotesize\color{TextMid}(غیراخلاقی)};
+هر دولت مدرن، خواه‌ناخواه، باید به سه مسئله پاسخ دهد:
+\begin{enumerate}
+  \item \keyword{چه کسانی عضو «ما»ی سیاسی‌اند؟}
+  \item \keyword{تفاوت‌های زبانی، قومی و فرهنگی تا چه حد باید به‌رسمیت شناخته شوند؟}
+  \item \keyword{قدرت سیاسی چگونه باید میان گروه‌ها، مناطق و شهروندان توزیع شود؟}
+\end{enumerate}
 
-  \node[box=WarningOrange] at (-2,0)
-    {همسان‌سازی\\اجباری\\[3pt]\footnotesize\color{TextMid}(فرانسه‌ی قدیم)};
-
-  \node[box=AccentGold] at (1.5,0)
-    {ادغام\\(\en{Integration})\\[3pt]\footnotesize\color{TextMid}(آمریکا)};
-
-  \node[box=SuccessGreen] at (5,0)
-    {چندفرهنگ‌گرایی\\(\en{Multiculturalism})\\[3pt]\footnotesize\color{TextMid}(کانادا)};
-
-  \node[box=PrimaryMid] at (-2,-2.5)
-    {خودمختاری\\سرزمینی\\[3pt]\footnotesize\color{TextMid}(اسپانیا)};
-
-  \node[box=PrimaryLight] at (1.5,-2.5)
-    {فدرالیسم\\قومی\\[3pt]\footnotesize\color{TextMid}(هند، بلژیک)};
-
-  \node[box=PrimaryDark] at (5,-2.5)
-    {کنفدراسیون/\\جدایی توافقی\\[3pt]\footnotesize\color{white}(چکسلواکی)};
-
-\end{tikzpicture}
-\caption{طیف الگوهای مدیریت تنوع قومی و ملی}
-\label{fig:diversity-spectrum}
-\end{figure}
-
-% ============================================================
-\section{الگوهای اصلی و نظریه‌پردازان آن}
-% ============================================================
-
-\subsection{همسان‌سازی (\en{Assimilation})}
-
-\concept{همسان‌سازی} سیاستی است که اقلیت‌ها را وا‌می‌دارد (یا تشویق می‌کند) تا هویت فرهنگی، زبانی و قومی خود را رها کنند و در هویت اکثریت ادغام شوند.
-
+بر همین اساس، رابطه‌ی دولت با تنوع را نمی‌توان فقط در قالب یک سیاست فرهنگی فهمید؛ بلکه باید آن را در سه سطح تحلیل کرد:
 \begin{itemize}
-  \item \keyword{نمونه‌ی کلاسیک:} سیاست زبانی فرانسه تا اواسط قرن بیستم — سرکوب زبان‌های منطقه‌ای (بِرِتون، اوکسیتان، باسک).
-  \item \keyword{نقد:} نقض حقوق فرهنگی، ایجاد مقاومت و رادیکالیسم، ناکارآمدی بلندمدت.
+  \item \keyword{سطح هویتی}: دولت چگونه «ملت» را تعریف می‌کند؟
+  \item \keyword{سطح سیاسی}: دولت چگونه گروه‌ها را در نظم سیاسی ادغام یا حذف می‌کند؟
+  \item \keyword{سطح نهادی}: دولت چه سازوکارهایی برای توزیع قدرت، شناسایی تفاوت و حل تعارض طراحی می‌کند؟
 \end{itemize}
 
-\subsection{ادغام (\en{Integration})}
-
-ادغام از همسان‌سازی ملایم‌تر است: هویت ملی مشترکی بر پایه‌ی ارزش‌های مدنی ساخته می‌شود اما هویت‌های فرعی محو نمی‌شوند.
-
-\begin{casebox}[مطالعه‌ی موردی: ایالات متحده]
-مدل «ذوب فلزات» (\en{Melting Pot}) و سپس «کاسه‌ی سالاد» (\en{Salad Bowl}): آمریکا ابتدا بر ادغام فرهنگی تأکید داشت، اما از دهه‌ی ۱۹۶۰ به سوی پذیرش تکثر حرکت کرد.
-\end{casebox}
-
-\subsection{چندفرهنگ‌گرایی (\en{Multiculturalism})}
-
-\concept{ویل کیملیکا} و \concept{چارلز تیلور} از مهم‌ترین نظریه‌پردازان این رویکرد هستند. چندفرهنگ‌گرایی مدعی است که عدالت اقتضا می‌کند دولت از هویت‌های فرهنگی متفاوت فعالانه حمایت کند.
-
-\begin{goldbox}[اصول کلیدی چندفرهنگ‌گرایی]
-\begin{enumerate}
-  \item حقوق جمعی در کنار حقوق فردی
-  \item حمایت رسمی از زبان‌ها و فرهنگ‌های اقلیت
-  \item نمایندگی تضمین‌شده در نهادهای سیاسی
-  \item خودمختاری داخلی برای گروه‌های ملّی
-\end{enumerate}
-\end{goldbox}
-
-\subsection{سیاست تفاوت و نظریه‌ی آرنت لیپهارت}
-
-\concept{لیپهارت} مفهوم \keyword{دموکراسی توافقی} (\en{Consociational Democracy}) را مطرح کرد: در جوامع چندپاره، دموکراسی اکثریتی (\en{majoritarian}) بی‌ثبات‌کننده است و باید جای خود را به ائتلاف‌های بزرگ، حق وتو متقابل و نسبی‌گرایی بدهد.
-
 \begin{figure}[htbp]
 \centering
 \begin{tikzpicture}[
-  pillar/.style={
-    draw=PrimaryMid, fill=BgLightBlue, rounded corners=4pt,
-    minimum width=3cm, minimum height=1.8cm, align=center,
-    font=\small\bfseries, text=PrimaryDark
+  levelbox/.style={
+    draw=#1, fill=#1!10, rounded corners=8pt,
+    minimum width=4cm, minimum height=1.7cm, align=center,
+    font=\small\bfseries, text=TextDark,
+    drop shadow={opacity=0.1}
   },
-  roof/.style={
-    draw=AccentGold, fill=BgLightGold, rounded corners=4pt,
-    minimum width=14cm, minimum height=1.2cm, align=center,
-    font=\large\bfseries, text=PrimaryDark
-  },
-  base/.style={
-    draw=PrimaryDark, fill=PrimaryDark!10, rounded corners=4pt,
-    minimum width=14cm, minimum height=0.8cm, align=center,
-    font=\small\bfseries, text=PrimaryDark
-  }
+  arr/.style={-{Stealth[length=5pt]}, thick, PrimaryMid}
 ]
-  \node[roof] (roof) at (0,4) {دموکراسی توافقی \en{(Consociational Democracy)}};
-  
-  \node[pillar] (p1) at (-5,2) {ائتلاف\\بزرگ\\(\en{Grand Coalition})};
-  \node[pillar] (p2) at (-1.7,2) {حق وتو\\متقابل\\(\en{Mutual Veto})};
-  \node[pillar] (p3) at (1.7,2) {تناسب در\\نمایندگی\\(\en{Proportionality})};
-  \node[pillar] (p4) at (5,2) {خودمختاری\\بخش‌ها\\(\en{Segmental\\Autonomy})};
+  \node[levelbox=PrimaryDark] (a) at (0,0) {سطح هویتی\\تعریف ملت و عضویت};
+  \node[levelbox=AccentGold] (b) at (5.2,0) {سطح سیاسی\\ادغام، حذف یا شراکت};
+  \node[levelbox=SuccessGreen] (c) at (10.4,0) {سطح نهادی\\توزیع قدرت و حقوق};
 
-  \node[base] (base) at (0,0.3) {جامعه‌ی چندپاره (\en{Deeply Divided Society})};
+  \draw[arr] (a) -- (b);
+  \draw[arr] (b) -- (c);
 
-  % Lines
-  \draw[PrimaryMid, thick] (p1.north) -- ([yshift=-2pt]roof.south -| p1);
-  \draw[PrimaryMid, thick] (p2.north) -- ([yshift=-2pt]roof.south -| p2);
-  \draw[PrimaryMid, thick] (p3.north) -- ([yshift=-2pt]roof.south -| p3);
-  \draw[PrimaryMid, thick] (p4.north) -- ([yshift=-2pt]roof.south -| p4);
-  \draw[PrimaryDark, thick] (p1.south) -- ([yshift=2pt]base.north -| p1);
-  \draw[PrimaryDark, thick] (p2.south) -- ([yshift=2pt]base.north -| p2);
-  \draw[PrimaryDark, thick] (p3.south) -- ([yshift=2pt]base.north -| p3);
-  \draw[PrimaryDark, thick] (p4.south) -- ([yshift=2pt]base.north -| p4);
+  \node[below=0.8cm of b, align=center, font=\footnotesize\color{TextMid}, text width=11cm]
+  {تحلیل رابطه‌ی دولت، ملت و قومیت تنها زمانی کامل است که این سه سطح به‌صورت هم‌زمان دیده شوند.};
 \end{tikzpicture}
-\caption{چهار ستون دموکراسی توافقی لیپهارت}
-\label{fig:lijphart-pillars}
+\caption{سه سطح تحلیل در رابطه‌ی دولت، ملت و قومیت}
+\label{fig:three-level-analysis}
 \end{figure}
 
 % ============================================================
-\section{ارزیابی تطبیقی الگوها}
+\section{پرسش محوری: دولت در برابر تنوع چه گزینه‌هایی دارد؟}
 % ============================================================
 
-\begin{sidewaystable}
+در ساده‌ترین بیان، دولت‌ها در برابر تنوع قومی و ملی معمولاً یکی از این چهار منطق کلان را برمی‌گزینند:
+\begin{enumerate}
+  \item \keyword{انکار}: تنوع به رسمیت شناخته نمی‌شود؛
+  \item \keyword{همگون‌سازی}: تنوع باید در هویت غالب حل شود؛
+  \item \keyword{شناسایی محدود}: تفاوت‌ها تحمل می‌شوند اما به‌طور ناقص به رسمیت می‌رسند؛
+  \item \keyword{شناسایی نهادی}: تفاوت‌ها به موضوع قانون، نهاد و توزیع قدرت بدل می‌شوند.
+\end{enumerate}
+
+این چهار منطق را می‌توان به‌صورت یک طیف دید، نه به‌صورت دسته‌های کاملاً منفک؛ بسیاری از کشورها ترکیبی از آن‌ها را
+در دوره‌های مختلف تجربه کرده‌اند \cite{brubaker1996nationalism, taylor1994multiculturalism, patten2014equal}.
+
+% ============================================================
+\section{چهار سنت نظری در فهم رابطه‌ی دولت و تنوع}
+% ============================================================
+
+ادبیات نظری را می‌توان در چهار سنت اصلی طبقه‌بندی کرد:
+
+\begin{table}[htbp]
 \centering
-\caption{ارزیابی تطبیقی الگوهای مدیریت تنوع}
-\label{tab:models-eval}
-\small
+\caption{چهار سنت نظری در فهم رابطه‌ی دولت، ملت و قومیت}
+\label{tab:four-traditions}
 \rowcolors{2}{BgLightBlue!30}{white}
-\begin{tabularx}{\linewidth}{
-  >{\bfseries\color{PrimaryDark}}r
-  >{\raggedright\arraybackslash}X
-  >{\raggedright\arraybackslash}X
-  >{\raggedright\arraybackslash}X
-  c c
+\begin{tabularx}{\textwidth}{
+>{\bfseries\color{PrimaryDark}}r
+>{\raggedright\arraybackslash}X
+>{\raggedright\arraybackslash}X
 }
 \toprule
 \rowcolor{PrimaryDark}
-\textcolor{white}{الگو} &
-\textcolor{white}{مزایا} &
-\textcolor{white}{معایب} &
-\textcolor{white}{نمونه} &
-\textcolor{white}{پایداری} &
-\textcolor{white}{دموکراسی} \\
-\midrule همسان‌سازی &
-وحدت ملی قوی، ساده‌سازی اداری &
-سرکوب فرهنگی، مقاومت بلندمدت &
-فرانسه (قدیم)، ترکیه (کمالیستی) &
-\textcolor{WarningOrange}{متوسط} &
-\textcolor{WarningOrange}{ضعیف} \\
-
-ادغام مدنی &
-انعطاف‌پذیری، جذب مهاجران &
-عدم پاسخ‌گویی به مطالبات عمیق قومی &
-ایالات متحده، فرانسه (معاصر) &
-\textcolor{SuccessGreen}{بالا} &
-\textcolor{SuccessGreen}{خوب} \\
-
-چندفرهنگ‌گرایی &
-رضایت اقلیت‌ها، ثبات اجتماعی &
-هزینه‌ی بالای اداری، تشدید بالقوه‌ی مرزهای قومی &
-کانادا، استرالیا &
-\textcolor{SuccessGreen}{بالا} &
-\textcolor{SuccessGreen}{خوب} \\
-
-دموکراسی توافقی &
-صلح در جوامع چندپاره، مشارکت همه‌ی بخش‌ها &
-کُندی تصمیم‌گیری، بن‌بست سیاسی &
-بلژیک، لبنان، بوسنی &
-\textcolor{WarningOrange}{متوسط} &
-\textcolor{WarningOrange}{متوسط} \\
-
-فدرالیسم قومی &
-خودمختاری + وحدت، انعطاف‌پذیری ساختاری &
-خطر جدایی‌طلبی، پیچیدگی حقوقی &
-هند، اتیوپی، بلژیک &
-\textcolor{SuccessGreen}{بالا} &
-\textcolor{SuccessGreen}{خوب} \\
-
-خودمختاری سرزمینی &
-پاسخ به مطالبات منطقه‌ای بدون جدایی &
-نابرابری بین مناطق، تنش مرکز–پیرامون &
-اسپانیا، ایتالیا، عراق (اقلیم کردستان) &
-\textcolor{WarningOrange}{متوسط} &
-\textcolor{SuccessGreen}{خوب} \\
-
-کنفدراسیون / جدایی توافقی &
-احترام حداکثری به حق تعیین سرنوشت &
-ضعف ساختاری، ناپایداری بالقوه &
-اتحادیه‌ی اروپا (شبه‌کنفدراسیون)، چکسلواکی &
-\textcolor{DangerRed}{پایین} &
-\textcolor{SuccessGreen}{خوب} \\
-
+\textcolor{white}{سنت نظری} &
+\textcolor{white}{پرسش اصلی} &
+\textcolor{white}{چهره‌های شاخص} \\
+\midrule
+لیبرال-مدنی &
+چگونه می‌توان شهروندی مشترک ساخت؟ &
+راولز، هابرماس، میلر \\
+ملی‌گرایی و ملت‌سازی &
+ملت چگونه ساخته می‌شود و دولت چه نقشی دارد؟ &
+اندرسون، گلنر، اسمیت، هابسباوم \\
+قومیت و تعارض &
+چرا هویت‌های قومی سیاسی می‌شوند؟ &
+هورویتز، بارث، چاندرا، گور \\
+چندفرهنگ‌گرایی و حقوق اقلیت‌ها &
+عدالت در جوامع متنوع چه اقتضایی دارد؟ &
+کیملیکا، تیلور، پاتن، یانگ \\
 \bottomrule
 \end{tabularx}
-\end{sidewaystable}
+\end{table}
+
+\subsection{سنت لیبرال-مدنی}
+در این سنت، دولت باید یک فضای شهروندی مشترک بسازد که در آن وابستگی‌های تباری و قومی از نظر حقوقی تعیین‌کننده نباشند.
+نقطه‌ی قوت این سنت، دفاع از برابری حقوقی و فردی است؛ اما منتقدان آن می‌گویند که بی‌توجهی به نابرابری‌های فرهنگی و تاریخی،
+اغلب به بازتولید سلطه‌ی فرهنگ اکثریت می‌انجامد \cite{rawls1993political, habermas1996between, miller1995nationality}.
+
+\subsection{سنت ملت‌سازی}
+این سنت بر آن است که دولت‌ها صرفاً اداره‌کننده‌ی ملت‌های پیشینی نیستند، بلکه خود در ساخت ملت نقش دارند:
+از طریق آموزش، زبان رسمی، خدمت نظامی، سرشماری، نقشه، رسانه و نمادهای ملی \cite{anderson1983imagined, gellner1983nations, hobsbawm1990nations}.
+
+\subsection{سنت قومیت و تعارض}
+در این سنت، قومیت نه یک واقعیت صرفاً فرهنگی، بلکه منبع بالقوه‌ی بسیج سیاسی، رقابت توزیعی و حتی خشونت دیده می‌شود.
+تأکید این رویکرد بر مرزهای هویتی، رقابت نخبگان، ترس جمعی و نابرابری سیاسی است \cite{barth1969ethnic, horowitz1985ethnicgroups, chandra2004ethnic, gurr2000peoples}.
+
+\subsection{سنت چندفرهنگ‌گرایی و حقوق اقلیت‌ها}
+این سنت استدلال می‌کند که برابری واقعی، فقط با حقوق فردیِ انتزاعی حاصل نمی‌شود؛ بلکه در بسیاری از موارد، نیازمند
+حقوق گروهی، شناسایی رسمی، حمایت زبانی و ترتیبات خودگردان نیز هست \cite{kymlicka1995multicultural, kymlicka2001vernacular, taylor1994multiculturalism, young2000inclusion, patten2014equal}.
 
 % ============================================================
-\section{معیارهای موفقیت و شکست: اجماع اندیشمندان}
+\section{سنخ‌های کلان رابطه‌ی دولت و ملت}
 % ============================================================
 
-\subsection{معیارهای توسعه‌ی پایدار و دموکراتیک}
+برای فهم بهتر رابطه‌ی دولت و ملت، می‌توان میان چند سنخ کلان تمایز گذاشت:
 
-پژوهش‌گران سیاست تطبیقی — از جمله \concept{لیپهارت}، \concept{هورویتز}، \concept{کیملیکا}
-و \concept{لینتس و استپان} — بر مجموعه‌ای از معیارهای مشترک برای ارزیابی موفقیت مدل‌ها توافق نسبی دارند:
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[
+  box/.style={
+    draw=#1, fill=#1!10, rounded corners=8pt,
+    minimum width=3.4cm, minimum height=1.6cm,
+    align=center, font=\small\bfseries, text=TextDark
+  }
+]
+  \node[box=PrimaryDark] at (0,3) {دولت-ملت\\\footnotesize (هم‌پوشانی نسبی)};
+  \node[box=AccentGold] at (5,3) {دولت چندملیتی\\\footnotesize (بیش از یک ملت)};
+  \node[box=WarningOrange] at (10,3) {دولت چندقومی\\\footnotesize (تنوع قومی بدون لزوماً چندملیتی‌بودن)};
+
+  \node[box=PrimaryMid] at (2.5,0) {ملت بدون دولت\\\footnotesize (Stateless Nation)};
+  \node[box=DangerRed] at (7.5,0) {قومیت فرامرزی\\\footnotesize (Cross-border Ethnicity)};
+\end{tikzpicture}
+\caption{سنخ‌های کلان رابطه‌ی دولت، ملت و قومیت}
+\label{fig:macro-types-state-nation}
+\end{figure}
+
+\subsection{دولت-ملت}
+در حالت آرمانیِ دولت-ملت، مرزهای دولت و ملت تقریباً بر هم منطبق‌اند. این مدل هرچند در ادبیات کلاسیک پررنگ است،
+در واقعیت تاریخی کمتر به‌صورت خالص وجود داشته است \cite{gellner1983nations, breuilly1994nationalism}.
+
+\subsection{دولت چندملیتی}
+در این سنخ، بیش از یک جماعت ملی درون یک چارچوب دولتی وجود دارد. کانادا، بلژیک، اسپانیا و بریتانیا نمونه‌های شاخص‌اند
+\cite{keating2001plurinational, stepan2011crafting}.
+
+\subsection{ملت بدون دولت}
+گروه‌هایی که خود را ملت می‌دانند اما دولت مستقل ندارند، در این دسته جای می‌گیرند؛ مانند کاتالان‌ها، باسک‌ها، اسکاتلندی‌ها، کردها و کبکی‌ها در برخی تفسیرها.
+
+% ============================================================
+\section{طیف واکنش دولت‌ها به تنوع}
+% ============================================================
 
 \begin{figure}[htbp]
 \centering
 \begin{tikzpicture}[
   scale=0.9, transform shape,
-  criterion/.style={
-    draw=PrimaryMid, fill=BgLightBlue, rounded corners=6pt,
-    minimum width=4cm, minimum height=1.2cm, align=center,
-    font=\small\bfseries, text=PrimaryDark,
-    drop shadow={opacity=0.12}
-  },
-  center/.style={
-    circle, draw=AccentGold, fill=BgLightGold, line width=2.5pt,
-    minimum size=3cm, align=center, font=\bfseries,
-    text=PrimaryDark
-  },
-  conn/.style={-{Stealth[length=5pt]}, thick, PrimaryMid!70}
+  box/.style={
+    draw=#1, fill=#1!8, rounded corners=6pt,
+    minimum width=3cm, minimum height=1.8cm,
+    align=center, font=\small\bfseries, text=#1!80!black
+  }
 ]
-  \node[center] (c) {معیارهای\\موفقیت};
+  \draw[-{Stealth[length=8pt]}, line width=3pt, PrimaryMid!50]
+    (-7,-3.8) -- (7,-3.8)
+    node[above, font=\footnotesize\color{PrimaryDark}] {پذیرش بیشترِ تنوع};
 
-  \node[criterion, above=2cm of c] (m1) {ثبات سیاسی و نبود خشونت};
-  \node[criterion, above right=1.2cm and 2.8cm of c] (m2) {رضایت‌مندی اقلیت‌ها};
-  \node[criterion, right=3cm of c] (m3) {شاخص‌های توسعه‌ی انسانی};
-  \node[criterion, below right=1.2cm and 2.8cm of c] (m4) {دموکراسی و مشارکت};
-  \node[criterion, below=2cm of c] (m5) {یکپارچگی سرزمینی};
-  \node[criterion, below left=1.2cm and 2.8cm of c] (m6) {حاکمیت قانون};
-  \node[criterion, left=3cm of c] (m7) {عدالت توزیعی};
-  \node[criterion, above left=1.2cm and 2.8cm of c] (m8) {به‌رسمیت‌شناسی هویت‌ها};
+  \node[font=\footnotesize\color{DangerRed}, above] at (-7,-3.8)
+    {حذف/انکار};
 
-  \foreach \n in {m1,m2,m3,m4,m5,m6,m7,m8}
-    \draw[conn] (c) -- (\n);
+  \node[box=DangerRed] at (-5.5,0)
+    {سرکوب\\و حذف\\[3pt]\footnotesize (نامشروع/خشونت‌زا)};
+
+  \node[box=WarningOrange] at (-2.2,0)
+    {همسان‌سازی\\اجباری};
+
+  \node[box=AccentGold] at (1,0)
+    {ادغام\\مدنی};
+
+  \node[box=SuccessGreen] at (4.2,0)
+    {شناسایی\\چندفرهنگی};
+
+  \node[box=PrimaryDark] at (0,-2.2)
+    {شناسایی نهادی\\و توزیع قدرت};
 \end{tikzpicture}
-\caption{هشت معیار مشترک اندیشمندان برای ارزیابی الگوهای مدیریت تنوع}
-\label{fig:success-criteria}
+\caption{طیف واکنش دولت‌ها به تنوع قومی و ملی}
+\label{fig:diversity-response-spectrum}
 \end{figure}
 
-\subsection{یافته‌های مشترک پژوهشی}
+این طیف نشان می‌دهد که همه‌ی پاسخ‌ها از یک جنس نیستند. برخی صرفاً فرهنگی‌اند، برخی سیاسی و برخی نهادی.
+در نتیجه، تحلیل دقیق مستلزم تفکیک میان \keyword{راهبرد هویتی دولت} و \keyword{ساختار نهادی آن} است.
 
-\begin{lessonbox}[اجماع‌های نسبی در ادبیات تطبیقی]
+% ============================================================
+\section{چهار بُعد تحلیلی برای مقایسه‌ی مدل‌ها}
+% ============================================================
+
+برای مقایسه‌ی الگوهای مختلف، باید آن‌ها را بر اساس چند بُعد مشترک سنجید:
+
+\begin{table}[htbp]
+\centering
+\caption{چهار بُعد تحلیلی برای مقایسه‌ی الگوهای رابطه‌ی دولت و تنوع}
+\label{tab:four-dimensions}
+\rowcolors{2}{BgLightGold!40}{white}
+\begin{tabularx}{\textwidth}{
+>{\bfseries\color{PrimaryDark}}r
+>{\raggedright\arraybackslash}X
+>{\raggedright\arraybackslash}X
+}
+\toprule
+\rowcolor{PrimaryDark}
+\textcolor{white}{بُعد} &
+\textcolor{white}{پرسش} &
+\textcolor{white}{نمونه‌ی شاخص} \\
+\midrule
+هویتی &
+آیا دولت تفاوت را انکار، تحمل یا شناسایی می‌کند؟ &
+همسان‌سازی / چندفرهنگ‌گرایی \\
+حقوقی &
+آیا تفاوت در قانون و حقوق عمومی بازتاب دارد؟ &
+حقوق زبانی، حقوق گروهی \\
+نهادی &
+آیا قدرت میان مناطق/گروه‌ها توزیع می‌شود؟ &
+فدرالیسم، خودمختاری، مجلس دوم \\
+توزیعی &
+آیا عدالت منطقه‌ای و اقتصادی رعایت می‌شود؟ &
+صندوق تعدیل، بودجه‌ی منطقه‌ای \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+% ============================================================
+\section{چارچوب نظری تلفیقی}
+% ============================================================
+
+اکنون می‌توان از پراکندگی الگوها عبور کرد و یک چارچوب نظری تلفیقی ساخت. استدلال این کتاب آن است که رابطه‌ی دولت، ملت و قومیت را باید
+در قالب یک مدل چهارمتغیره فهمید:
+
 \begin{enumerate}
-  \item \keyword{هیچ مدل واحدی برای همه‌ی جوامع جواب نمی‌دهد.}
-    طراحی نهادی باید \concept{زمینه‌محور} (\en{context-sensitive}) باشد.
-  \item \keyword{سرکوب تنوع در بلندمدت ناکارآمد است.}
-    مدل‌های همسان‌ساز ممکن است در کوتاه‌مدت وحدت ایجاد کنند اما در بلندمدت رادیکالیسم می‌زایند.
-  \item \keyword{فدرالیسم غیرمتقارن اغلب از فدرالیسم متقارن کارآمدتر است}
-    — زیرا مناطق مختلف نیازهای متفاوتی دارند (نمونه: اسپانیا، کانادا، هند).
-  \item \keyword{دموکراسی توافقی در جوامع عمیقاً تقسیم‌شده مؤثرتر از دموکراسی اکثریتی است}
-    — هرچند با خطر بن‌بست همراه است.
-  \item \keyword{توسعه‌ی اقتصادی عادلانه پیش‌نیاز صلح قومی پایدار است.}
-    فقر و نابرابری منطقه‌ای سوخت جدایی‌طلبی هستند.
+  \item \keyword{نوع تعریف ملت} (مدنی/قومی/ترکیبی)
+  \item \keyword{نوع مواجهه با تنوع} (انکار/همگون‌سازی/شناسایی)
+  \item \keyword{نوع ساختار قدرت} (متمرکز/غیرمتمرکز/فدرال/توافقی)
+  \item \keyword{سطح عدالت توزیعی و منزلتی}
 \end{enumerate}
-\end{lessonbox}
-
-% ============================================================
-\section{الگوی مفهومی جامع: از تنوع تا ثبات}
-% ============================================================
 
 \begin{figure}[htbp]
 \centering
 \begin{tikzpicture}[
-  node distance=0.8cm and 1.5cm,
-  phase/.style={
-    draw=#1, fill=#1!10, rounded corners=8pt, line width=1pt,
-    minimum width=3.5cm, minimum height=1.5cm, align=center,
-    font=\small\bfseries, text=#1!80!black
+  center/.style={
+    circle, draw=PrimaryDark, fill=PrimaryDark, text=white,
+    minimum size=3cm, align=center, font=\bfseries
   },
-  arr/.style={-{Stealth[length=6pt]}, thick, #1}
+  side/.style={
+    draw=AccentGold, fill=BgLightGold, rounded corners=8pt,
+    minimum width=4.2cm, minimum height=1.6cm, align=center,
+    font=\small\bfseries, text=PrimaryDark
+  },
+  arrow/.style={-{Stealth[length=5pt]}, thick, AccentCopper}
 ]
-  % Phases
-  \node[phase=DangerRed] (p1) {واقعیت:\\تنوع قومی–ملی};
-  \node[phase=WarningOrange, right=2cm of p1] (p2) {شناخت:\\نقشه‌برداری هویتی\\و مطالبات};
-  \node[phase=AccentGold, right=2cm of p2] (p3) {طراحی:\\انتخاب مدل\\نهادی مناسب};
-  \node[phase=SuccessGreen, below=2cm of p3] (p4) {اجرا:\\نهادسازی و\\تخصیص منابع};
-  \node[phase=PrimaryMid, below=2cm of p2] (p5) {ارزیابی:\\پایش و\\اصلاح مستمر};
-  \node[phase=PrimaryDark, below=2cm of p1] (p6) {نتیجه:\\ثبات پایدار و\\توسعه‌ی دموکراتیک};
+  \node[center] (c) at (0,0) {پیامد\\نهایی};
 
-  \draw[arr=WarningOrange] (p1) -- (p2);
-  \draw[arr=AccentGold] (p2) -- (p3);
-  \draw[arr=SuccessGreen] (p3) -- (p4);
-  \draw[arr=PrimaryMid] (p4) -- (p5);
-  \draw[arr=PrimaryDark] (p5) -- (p6);
-  \draw[arr=DangerRed, dashed] (p6) -- (p1)
-    node[midway, left, font=\footnotesize\color{DangerRed}] {بازخورد};
+  \node[side] (a) at (0,4) {تعریف ملت\\مدنی / قومی / ترکیبی};
+  \node[side] (b) at (-5,0) {مواجهه با تنوع\\انکار / همسان‌سازی / شناسایی};
+  \node[side] (d) at (5,0) {ساختار قدرت\\متمرکز / توافقی / فدرال};
+  \node[side] (e) at (0,-4) {عدالت\\توزیعی و منزلتی};
+
+  \draw[arrow] (a) -- (c);
+  \draw[arrow] (b) -- (c);
+  \draw[arrow] (d) -- (c);
+  \draw[arrow] (e) -- (c);
+
+  \node[below=0.2cm of c, font=\scriptsize\color{TextMid}, yshift=-1.4cm]
+  {ثبات یا تعارض، مشروعیت یا بحران، هم‌بستگی یا واگرایی};
 \end{tikzpicture}
-\caption{الگوی فرایندی مدیریت تنوع: از شناخت تا ثبات}
-\label{fig:process-model}
+\caption{چارچوب نظری تلفیقی کتاب برای تحلیل رابطه‌ی دولت، ملت و قومیت}
+\label{fig:integrated-framework}
 \end{figure}
+
+\begin{lessonbox}[قضیه‌ی نظری این کتاب]
+هیچ الگوی نهادی به‌تنهایی نمی‌تواند تنوع را مدیریت کند. موفقیت یا شکست، حاصلِ برهم‌کنشِ
+\keyword{تعریف ملت}، \keyword{میزان شناسایی تنوع}، \keyword{نوع توزیع قدرت} و \keyword{عدالت اقتصادی/منزلتی} است.
+به بیان دیگر، مسئله فقط «فدرالیسم یا عدم فدرالیسم» نیست؛ بلکه مسئله، \keyword{ترکیب کلیِ نظم سیاسی} است.
+\end{lessonbox}
+
+% ============================================================
+\section{پل به فصل بعد}
+% ============================================================
+
+اگر این فصل منطق‌های کلان و چارچوب نظری رابطه‌ی دولت، ملت و قومیت را تبیین کرد، فصل بعد وارد سطح
+\keyword{الگوهای نهادی مشخص} می‌شود: همسان‌سازی، ادغام، چندفرهنگ‌گرایی، دموکراسی توافقی، خودمختاری سرزمینی،
+فدرالیسم و ترتیبات نامتقارن.
 
 \simplesep
 
 \begin{lessonbox}[جمع‌بندی فصل دوم]
 \begin{itemize}
-  \item الگوهای مدیریت تنوع طیفی گسترده از سرکوب تا جدایی توافقی را در بر می‌گیرند.
-  \item دموکراسی توافقی و فدرالیسم قومی بیشترین حمایت نظری و تجربی را دارند.
-  \item هر الگو مزایا و معایب خود را دارد و انتخاب باید زمینه‌محور باشد.
-  \item اندیشمندان بر ضرورت ترکیب طراحی نهادی با عدالت اقتصادی تأکید دارند.
+  \item رابطه‌ی دولت، ملت و قومیت را باید در سه سطح هویتی، سیاسی و نهادی تحلیل کرد.
+  \item چهار سنت نظری اصلی این حوزه عبارت‌اند از: لیبرال-مدنی، ملت‌سازی، قومیت و تعارض، و چندفرهنگ‌گرایی.
+  \item دولت‌ها در برابر تنوع، طیفی از پاسخ‌ها از انکار تا شناسایی نهادی را برمی‌گزینند.
+  \item برای تحلیل تطبیقیِ دقیق، باید چهار بُعد هویتی، حقوقی، نهادی و توزیعی را هم‌زمان دید.
+  \item چارچوب نظری این کتاب بر تعامل میان تعریف ملت، شناسایی تنوع، ساختار قدرت و عدالت توزیعی استوار است.
 \end{itemize}
 \end{lessonbox}

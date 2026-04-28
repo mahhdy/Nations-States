@@ -1,0 +1,25 @@
+## LaTeX
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.idx
+*.lof
+*.log
+*.lot
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+*.fdb_latexmk
+*.fls
+*.nav
+*.snm
+*.vrb
+*.bak
+*.synctex(busy)
+missfont.log
+
+## System files
+.DS_Store
+Thumbs.db

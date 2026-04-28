@@ -1,7 +1,7 @@
-% preamble.tex  –  نسخه‌ی بازنویسی‌شده
 % ============================================================
-%  ⚠️  ترتیب بسته‌ها حیاتی است.  xepersian باید آخرین باشد.
-%  ⚠️  فقط با XeLaTeX کامپایل کنید.
+%  preamble.tex
+%  فقط با XeLaTeX + Biber کامپایل شود
+%  xepersian باید آخرین بسته باشد
 % ============================================================
 
 \documentclass[
@@ -17,14 +17,16 @@ twoside
 \usepackage{fontspec}
 
 % =============================================================
-%  ۲. هندسه‌ی صفحه  (قبل از همه‌ی بسته‌های ترسیمی)
+%  ۲. هندسه‌ی صفحه
 % =============================================================
 \usepackage[
-top=2.8cm,
-bottom=2.8cm,
-inner=2.5cm,
-outer=2cm,
-headheight=15pt
+top=3cm,
+bottom=3cm,
+inner=2.8cm,
+outer=2.2cm,
+headheight=40pt,
+headsep=0.6cm,
+footskip=1.2cm
 ]{geometry}
 
 % =============================================================
@@ -56,16 +58,30 @@ headheight=15pt
 \usepackage{graphicx}
 \usepackage{tikz}
 \usetikzlibrary{
-	calc, positioning, arrows.meta,
-	shapes.geometric, shapes.multipart,
-	decorations.pathreplacing, decorations.markings,
-	backgrounds, fit, patterns,
-	shadows, matrix, chains,
-	mindmap, trees, intersections,
-	fadings, shadings
+  calc,
+  positioning,
+  arrows.meta,
+  decorations.pathreplacing,
+  decorations.markings,
+  backgrounds,
+  fit,
+  patterns,
+  shadows,
+  matrix,
+  chains,
+  mindmap,
+  trees,
+  intersections,
+  fadings,
+  shadings,
+  shapes.geometric,
+  shapes.misc,
+  shapes.symbols,
+  shapes.multipart,
+  shapes.arrows
 }
 \usepackage{pgfplots}
-\pgfplotsset{compat=newest}
+\pgfplotsset{compat=1.18}
 
 % =============================================================
 %  ۵. جداول
@@ -78,15 +94,23 @@ headheight=15pt
 \usepackage{colortbl}
 \usepackage{rotating}
 \usepackage{adjustbox}
+\usepackage{siunitx}
+
+\sisetup{
+  group-separator = {٬},
+  group-minimum-digits = 4,
+  output-decimal-marker = {٫},
+  detect-all = true
+}
 
 % =============================================================
 %  ۶. جعبه‌های رنگی
 % =============================================================
 \usepackage[most,breakable]{tcolorbox}
-\tcbuselibrary{skins,hooks,theorems}
+\tcbuselibrary{skins,hooks,theorems,breakable}
 
 % =============================================================
-%  ۷. شناوری و زیرنویس تصاویر
+%  ۷. شناورها و زیرنویس
 % =============================================================
 \usepackage{float}
 \usepackage{caption}
@@ -102,12 +126,28 @@ headheight=15pt
 %  ۹. فاصله‌ی خطوط
 % =============================================================
 \usepackage{setspace}
-\onehalfspacing
+% \onehalfspacing
+\setstretch{1.68}
+
+% فاصله‌ی کمتر برای پانویس‌ها
+\AtBeginEnvironment{footnote}{\setstretch{1.15}}
+
+% فاصله‌ی کمتر برای captionها
+\captionsetup{
+  font=small,
+  labelfont={bf,color=PrimaryDark},
+  textfont={color=TextMid},
+  justification=centering
+}
+% =============================================================
+%  ۱۰. Drop cap — حذف شد (در فارسی مناسب نیست)
+% =============================================================
+% \usepackage{lettrine}  % غیرفعال
 
 % =============================================================
-%  ۱۰. حرف بزرگ اول (Drop cap)
+%  ۱۰‌الف. مرز شناورها (FloatBarrier)
 % =============================================================
-\usepackage{lettrine}
+\usepackage[section]{placeins}
 
 % =============================================================
 %  ۱۱. سرصفحه و ته‌صفحه
@@ -115,13 +155,13 @@ headheight=15pt
 \usepackage{fancyhdr}
 
 % =============================================================
-%  ۱۲. عنوان‌بندی فصل / بخش
+%  ۱۲. عنوان‌بندی
 % =============================================================
 \usepackage{titlesec}
 \usepackage{titletoc}
 
 % =============================================================
-%  ۱۳. درج PDF
+%  ۱۳. PDF
 % =============================================================
 \usepackage{pdfpages}
 
@@ -132,361 +172,468 @@ headheight=15pt
 \makeindex
 
 % =============================================================
-%  ۱۵. کتاب‌نامه  (قبل از hyperref)
+%  ۱۵. کتاب‌نامه
 % =============================================================
 \usepackage[
 backend=biber,
-style=authoryear,
+style=verbose-note,
 sorting=nyt,
-maxbibnames=99
+maxbibnames=99,
+uniquename=false,
+uniquelist=false,
+bibencoding=utf8
 ]{biblatex}
 \addbibresource{references.bib}
 
+% کوتاه‌کردن استناد تکراری
+\renewbibmacro{in:}{}
+\setlength{\bibhang}{2em}
+
 % =============================================================
-%  ۱۶. پیوندها  (قبل از xepersian)
+%  ۱۶. پیوندها
 % =============================================================
 \usepackage{hyperref}
 \hypersetup{
-	colorlinks=true,
-	linkcolor=PrimaryMid,
-	citecolor=AccentCopper,
-	urlcolor=PrimaryLight,
-	bookmarks=true,
-	bookmarksnumbered=true,
-	pdfauthor={مهدی سالم},
-	pdftitle={دولت، ملت و تنوع قومی},
-	pdfsubject={سیاست تطبیقی و مدیریت تنوع},
+  colorlinks=true,
+  linkcolor=PrimaryMid,
+  citecolor=AccentCopper,
+  urlcolor=PrimaryLight,
+  bookmarks=true,
+  bookmarksnumbered=true,
+  unicode=true,
+  pdfencoding=auto,
+  pdfauthor={مهدی سالم},
+  pdftitle={دولت، ملت و تنوع قومی},
+  pdfsubject={سیاست تطبیقی و مدیریت تنوع},
 }
 
 % =============================================================
-%  ۱۷. ★ زبان فارسی  —  آخرین بسته  ★
+%  ۱۷. فارسی — آخرین بسته
 % =============================================================
 \usepackage{xepersian}
 
-% ---------- فونت‌ها ----------
-% فونت اصلی فارسی  (یکی را انتخاب و بقیه را کامنت کنید)
-\settextfont[Scale=1.05]{Vazirmatn}
-% \settextfont[Scale=1.05]{XB Niloofar}
-% \settextfont[Scale=1.05]{B Nazanin}
-% \settextfont[Scale=1.05]{IRLotus}
-
-% فونت لاتین
-\setlatintextfont[Scale=1.0]{Amiri}
-% \setlatintextfont[Scale=1.0]{Libertinus Serif}
-% \setlatintextfont[Scale=1.0]{TeX Gyre Termes}
-
-% فونت تایپ‌رایتر (کد)
-\setmonofont[Scale=0.85]{Fira Code}
-% \setmonofont[Scale=0.85]{DejaVu Sans Mono}
-
-% فونت ریاضی
-\setmathdigitfont{Vazirmatn}
+\settextfont[Scale=1.2]{Parsi Matn}
+\setlatintextfont{Libertinus Serif}
+% \setmonofont[Scale=0.85]{Fira Code}
+\setmathdigitfont{Parsi Matn}
 
 % =============================================================
-%  ۱۸. تنظیمات enumitem  (بعد از xepersian برای سازگاری)
+%  ۱۸. تنظیمات عمومی فارسی
 % =============================================================
-\setlist{nosep, leftmargin=*}
-\setlist[itemize,1]{label=\textcolor{AccentGold}{\rule[0.3ex]{0.6ex}{0.6ex}}}
-\setlist[itemize,2]{label=\textcolor{PrimaryMid}{\textbullet}}
-\setlist[enumerate,1]{label=\textcolor{PrimaryDark}{\bfseries\arabic*.}}
+\setlength{\parindent}{1.5em}
+\setlength{\parskip}{0.25em}
+
+% عنوان‌های فارسی برای فهرست‌ها (سازگار با xepersian)
+\renewcommand{\contentsname}{فهرست مطالب}
+\renewcommand{\listfigurename}{فهرست تصاویر}
+\renewcommand{\listtablename}{فهرست جداول}
+\renewcommand{\bibname}{کتاب‌نامه}
+\renewcommand{\indexname}{نمایه}
+\renewcommand{\figurename}{تصویر}
+\renewcommand{\tablename}{جدول}
+\renewcommand{\appendixname}{پیوست}
+\renewcommand{\chaptername}{فصل}
+
+% ماکروی درصد فارسی
+\newcommand{\pct}{٪}
 
 % =============================================================
-%  ۱۹. تنظیمات caption  (بعد از xepersian)
+%  ۱۹. تنظیمات enumitem
+% =============================================================
+\setlist{nosep}
+\setlist[itemize,1]{label=\textcolor{AccentGold}{\rule[0.3ex]{0.6ex}{0.6ex}}, rightmargin=1.8em}
+\setlist[itemize,2]{label=\textcolor{PrimaryMid}{\textbullet}, rightmargin=1.5em}
+\setlist[enumerate,1]{label=\textcolor{PrimaryDark}{\bfseries\arabic*.}, rightmargin=2.2em}
+
+% =============================================================
+%  ۲۰. تنظیمات caption
 % =============================================================
 \captionsetup{
-	font={small},
-	labelfont={bf, color=PrimaryDark},
-	textfont={color=TextMid},
-	justification=centering,
+  font=small,
+  labelfont={bf,color=PrimaryDark},
+  textfont={color=TextMid},
+  justification=centering
 }
 
 % =============================================================
-%  ۲۰. دستورهای کمکی
+%  ۲۱. استایل‌های TikZ
 % =============================================================
+\tikzset{
+  fanode/.style={
+    rounded corners=4pt,
+    align=center,
+    font=\small,
+    text=TextDark,
+    inner xsep=5pt,
+    inner ysep=4pt
+  },
+  fanodebox/.style={
+    rounded corners=5pt,
+    align=center,
+    font=\small,
+    text=TextDark,
+    inner xsep=6pt,
+    inner ysep=5pt
+  },
+  fatitle/.style={
+    font=\bfseries\color{PrimaryDark}
+  }
+}
 
-% --- متن لاتین درون متن فارسی ---
+% =============================================================
+%  ۲۲. دستورهای کمکی
+% =============================================================
 \newcommand{\en}[1]{\lr{#1}}
-
-% --- متن فارسی درون محیط لاتین (مثلاً TikZ) ---
 \newcommand{\fa}[1]{\rl{#1}}
-
-% --- کلمه‌ی کلیدی ---
 \newcommand{\keyword}[1]{\textbf{\textcolor{PrimaryDark}{#1}}}
-
-% --- مفهوم ---
 \newcommand{\concept}[1]{\textbf{\textcolor{AccentCopper}{#1}}}
+\newcommand{\fanodetext}[1]{\rl{#1}}
 
-% --- برجسته‌سازی ---
 \newcommand{\important}[1]{%
-	\tikz[baseline=(X.base)]
-	\node[fill=AccentGold!15, rounded corners=2pt,
-	inner xsep=4pt, inner ysep=1pt] (X) {#1};%
+  \tikz[baseline=(X.base)]
+  \node[
+    fill=AccentGold!15,
+    rounded corners=2pt,
+    inner xsep=4pt,
+    inner ysep=1pt
+  ] (X) {#1};%
 }
 
 % =============================================================
-%  ۲۱. جداکننده‌ی تزئینی
+%  ۲۳. جداکننده
 % =============================================================
 \newcommand{\simplesep}{%
-	\par\vspace{8pt}
-	\begin{center}
-		\begin{tikzpicture}
-			\draw[AccentGold, thick] (-2.5,0) -- (-0.3,0);
-			\node[diamond, fill=AccentGold, minimum size=5pt, inner sep=0pt] at (0,0) {};
-			\draw[AccentGold, thick] (0.3,0) -- (2.5,0);
-		\end{tikzpicture}
-	\end{center}
-	\par\vspace{8pt}
+  \par\vspace{8pt}
+  \begin{center}
+    \begin{tikzpicture}
+      \draw[AccentGold, thick] (-2.5,0) -- (-0.3,0);
+      \node[diamond, fill=AccentGold, minimum size=5pt, inner sep=0pt] at (0,0) {};
+      \draw[AccentGold, thick] (0.3,0) -- (2.5,0);
+    \end{tikzpicture}
+  \end{center}
+  \par\vspace{8pt}
 }
 
 % =============================================================
-%  ۲۲. صفحه‌ی بخش (Part)
+%  ۲۴. صفحه‌ی بخش
 % =============================================================
 \newcommand{\partpage}[2]{%
-	\clearpage
-	\thispagestyle{empty}
-	\begin{tikzpicture}[remember picture, overlay]
-		\fill[PrimaryDark]
-		(current page.south west) rectangle (current page.north east);
-		\node[text=AccentGold,
-		font=\fontsize{72}{80}\selectfont\bfseries]
-		at ([yshift=2cm]current page.center)
-		{\fa{#1}};
-		\node[text=white, font=\LARGE]
-		at ([yshift=-1cm]current page.center)
-		{\fa{#2}};
-		\draw[AccentGold, line width=2pt]
-		([yshift=0.3cm, xshift=-4cm]current page.center)
-		-- ([yshift=0.3cm, xshift=4cm]current page.center);
-	\end{tikzpicture}
-	\clearpage
+  \clearpage
+  \thispagestyle{empty}
+  \begin{tikzpicture}[remember picture, overlay]
+    \fill[PrimaryDark]
+    (current page.south west) rectangle (current page.north east);
+    \node[text=AccentGold,
+      font=\fontsize{60}{68}\selectfont\bfseries]
+      at ([yshift=2cm]current page.center) {\fa{#1}};
+    \node[text=white, font=\LARGE]
+      at ([yshift=-1cm]current page.center) {\fa{#2}};
+    \draw[AccentGold, line width=2pt]
+      ([yshift=0.3cm, xshift=-4cm]current page.center)
+      --
+      ([yshift=0.3cm, xshift=4cm]current page.center);
+  \end{tikzpicture}
+  \clearpage
 }
 
 % =============================================================
-%  ۲۳. سرصفحه و ته‌صفحه
+%  ۲۵. سرصفحه و ته‌صفحه
 % =============================================================
 \pagestyle{fancy}
 \fancyhf{}
 
 \fancyhead[LE]{%
-	\textcolor{PrimaryMid}{\small\thepage}%
-	\quad
-	\textcolor{PrimaryDark}{\small\leftmark}%
+  \textcolor{PrimaryMid}{\small\thepage}\quad
+  \textcolor{PrimaryDark}{\small\nouppercase{\texorpdfstring{\makebox[0.4\textwidth][r]{\leftmark}}{\leftmark}}}%
 }
 \fancyhead[RO]{%
-	\textcolor{PrimaryDark}{\small\rightmark}%
-	\quad
-	\textcolor{PrimaryMid}{\small\thepage}%
+  \textcolor{PrimaryDark}{\small\nouppercase{\texorpdfstring{\makebox[0.4\textwidth][l]{\rightmark}}{\rightmark}}}\quad
+  \textcolor{PrimaryMid}{\small\thepage}%
 }
+
+\fancyfoot[C]{%
+  \begin{tikzpicture}[baseline=-0.5ex]
+    \node[
+      fill=PrimaryDark,
+      text=white,
+      rounded corners=3pt,
+      inner xsep=8pt,
+      inner ysep=2pt,
+      font=\footnotesize
+    ] {\thepage};
+  \end{tikzpicture}
+}
+
 \renewcommand{\headrulewidth}{0.4pt}
 \renewcommand{\headrule}{%
-	\hbox to\headwidth{%
-		\color{AccentGold}\leaders\hrule height \headrulewidth\hfill
-	}%
+  \hbox to\headwidth{%
+    \color{AccentGold}\leaders\hrule height \headrulewidth\hfill
+  }%
 }
-\fancyfoot[C]{%
-	\begin{tikzpicture}
-		\node[fill=PrimaryDark, text=white, rounded corners=3pt,
-		inner xsep=8pt, inner ysep=2pt, font=\footnotesize]
-		{\thepage};
-	\end{tikzpicture}%
+
+% صفحه‌ی آغاز فصل
+\fancypagestyle{plain}{%
+  \fancyhf{}
+  \fancyfoot[C]{%
+    \begin{tikzpicture}
+      \node[
+        fill=PrimaryDark,
+        text=white,
+        rounded corners=3pt,
+        inner xsep=8pt,
+        inner ysep=2pt,
+        font=\footnotesize
+      ] {\thepage};
+    \end{tikzpicture}
+  }
+  \renewcommand{\headrulewidth}{0pt}
 }
 
 % =============================================================
-%  ۲۴. استایل فصل‌ها
+%  ۲۶. استایل فصل‌ها — نسخه‌ی پایدار با \@makechapterhead
 % =============================================================
-\titleformat{\chapter}[display]
-{}
-{}
-{0pt}
-{%
-	\begin{tikzpicture}[remember picture, overlay]
-		\fill[PrimaryDark]
-		([yshift=-1cm]current page.north west)
-		rectangle
-		([yshift=-5.5cm]current page.north east);
-		\fill[AccentGold]
-		([yshift=-5.5cm]current page.north west)
-		rectangle
-		([yshift=-5.8cm]current page.north east);
-		\node[
-		circle, fill=AccentGold, text=PrimaryDark,
-		minimum size=2cm, font=\Huge\bfseries,
-		inner sep=0pt
-		] at ([yshift=-3.25cm, xshift=-3cm]current page.north east)
-		{\thechapter};
-		\node[
-		anchor=east, text=white, font=\Huge\bfseries
-		] at ([yshift=-3.25cm, xshift=-5cm]current page.north east)
-		{\fa{#1}};
-	\end{tikzpicture}%
-	\vspace{3.5cm}%
+% =============================================================
+%  ۲۶. استایل فصل‌ها — نسخه‌ی RTL-safe
+% =============================================================
+\makeatletter
+
+%%% فصل شماره‌دار %%%
+\renewcommand{\@makechapterhead}[1]{%
+  \thispagestyle{plain}%
+  \noindent
+  \begin{tikzpicture}[remember picture,overlay]
+    %%% نوار تیره‌ی بالای صفحه
+    \fill[PrimaryDark]
+      (current page.north west)
+      rectangle
+      ([yshift=-5.6cm]current page.north east);
+    %%% نوار طلایی باریک
+    \fill[AccentGold]
+      ([yshift=-5.6cm]current page.north west)
+      rectangle
+      ([yshift=-5.85cm]current page.north east);
+    %%% برچسب «فصل» — سمت راست بالا
+    \node[
+      anchor=north east,
+      text=AccentGold,
+      font=\bfseries\large,
+      inner sep=0pt
+    ] at ([xshift=-1.5cm,yshift=-1.2cm]current page.north east)
+      {فصل};
+    %%% دایره‌ی شماره‌ی فصل — سمت راست پایین‌تر
+    \node[
+      circle,
+      fill=AccentGold,
+      text=PrimaryDark,
+      minimum size=1.8cm,
+      font=\bfseries\Large,
+      inner sep=0pt
+    ] at ([xshift=-1.8cm,yshift=-3.2cm]current page.north east)
+      {\thechapter};
+    %%% عنوان فصل — راست‌چین با minipage
+    \node[
+      anchor=north east,
+      inner sep=0pt
+    ] at ([xshift=-3.8cm,yshift=-1.4cm]current page.north east)
+      {%
+        \begin{minipage}[t]{0.62\paperwidth}%
+          \raggedleft
+          \color{white}%
+          \bfseries
+          \fontsize{20}{28}\selectfont
+          #1%
+        \end{minipage}%
+      };
+  \end{tikzpicture}%
+  \par
+  \vspace*{5.8cm}%
+  \nobreak
 }
 
-\titleformat{name=\chapter,numberless}[display]
-{}
-{}
-{0pt}
-{%
-	\begin{tikzpicture}[remember picture, overlay]
-		\fill[PrimaryDark]
-		([yshift=-1cm]current page.north west)
-		rectangle
-		([yshift=-4.5cm]current page.north east);
-		\fill[AccentGold]
-		([yshift=-4.5cm]current page.north west)
-		rectangle
-		([yshift=-4.8cm]current page.north east);
-		\node[
-		anchor=east, text=white, font=\Huge\bfseries
-		] at ([yshift=-2.8cm, xshift=-2cm]current page.north east)
-		{\fa{#1}};
-	\end{tikzpicture}%
-	\vspace{2.5cm}%
+%%% فصل بدون شماره (مثل فهرست، مقدمه، کتابنامه) %%%
+\renewcommand{\@makeschapterhead}[1]{%
+  \thispagestyle{plain}%
+  \noindent
+  \begin{tikzpicture}[remember picture,overlay]
+    \fill[PrimaryDark]
+      (current page.north west)
+      rectangle
+      ([yshift=-4.5cm]current page.north east);
+    \fill[AccentGold]
+      ([yshift=-4.5cm]current page.north west)
+      rectangle
+      ([yshift=-4.75cm]current page.north east);
+    \node[
+      anchor=north east,
+      inner sep=0pt
+    ] at ([xshift=-1.8cm,yshift=-1.4cm]current page.north east)
+      {%
+        \begin{minipage}[t]{0.75\paperwidth}%
+          \raggedleft
+          \color{white}%
+          \bfseries
+          \fontsize{20}{28}\selectfont
+          #1%
+        \end{minipage}%
+      };
+  \end{tikzpicture}%
+  \par
+  \vspace*{4.7cm}%
+  \nobreak
 }
+
+\makeatother
 
 \titleformat{\section}
-{\Large\bfseries\color{PrimaryDark}}
-{\colorbox{PrimaryDark}{\textcolor{white}{\;\thesection\;}}}{0.5em}{}
-[\vspace{2pt}{\color{AccentGold}\titlerule[1pt]}]
+  {\Large\bfseries\color{PrimaryDark}}
+  {\colorbox{PrimaryDark}{\textcolor{white}{\;\thesection\;}}}
+  {0.6em}
+  {}
+  [\vspace{2pt}{\color{AccentGold}\titlerule[1pt]}]
 
 \titleformat{\subsection}
-{\large\bfseries\color{PrimaryMid}}
-{\thesubsection}{0.5em}{}
-[\vspace{1pt}{\color{BorderLight}\titlerule[0.4pt]}]
+  {\large\bfseries\color{PrimaryMid}}
+  {\thesubsection}
+  {0.5em}
+  {}
+  [\vspace{1pt}{\color{BorderLight}\titlerule[0.4pt]}]
 
 \titleformat{\subsubsection}
-{\normalsize\bfseries\color{AccentCopper}}
-{\thesubsubsection}{0.5em}{}
+  {\normalsize\bfseries\color{AccentCopper}}
+  {\thesubsubsection}
+  {0.5em}
+  {}
+
 
 % =============================================================
-%  ۲۵. فهرست مطالب
+%  ۲۷. فهرست مطالب
 % =============================================================
 \titlecontents{chapter}[0pt]
-{\addvspace{12pt}\bfseries\color{PrimaryDark}}
-{\contentslabel{2em}}
-{\hspace*{-2em}}
-{\;\titlerule*[6pt]{.}\;\contentspage}
+  {\addvspace{12pt}\bfseries\color{PrimaryDark}}
+  {\contentslabel{2em}}
+  {\hspace*{-2em}}
+  {\;\titlerule*[6pt]{.}\;\contentspage}
 
 \titlecontents{section}[2em]
-{\addvspace{3pt}\color{TextDark}}
-{\contentslabel{2.5em}}
-{\hspace*{-2.5em}}
-{\;\titlerule*[4pt]{.}\;\contentspage}
+  {\addvspace{3pt}\color{TextDark}}
+  {\contentslabel{2.5em}}
+  {\hspace*{-2.5em}}
+  {\;\titlerule*[4pt]{.}\;\contentspage}
 
 \titlecontents{subsection}[4.5em]
-{\addvspace{1pt}\small\color{TextMid}}
-{\contentslabel{3em}}
-{\hspace*{-3em}}
-{\;\titlerule*[3pt]{.}\;\contentspage}
+  {\addvspace{1pt}\small\color{TextMid}}
+  {\contentslabel{3em}}
+  {\hspace*{-3em}}
+  {\;\titlerule*[3pt]{.}\;\contentspage}
 
 % =============================================================
-%  ۲۶. جعبه‌های tcolorbox
+%  ۲۸. جعبه‌ها
 % =============================================================
-
 \newtcolorbox{keybox}[1][]{%
-	enhanced, breakable,
-	colback=BgLightBlue,
-	colframe=PrimaryMid,
-	coltitle=white,
-	fonttitle=\bfseries,
-	title={#1},
-	attach boxed title to top right={yshift=-\tcboxedtitleheight/2, xshift=-4mm},
-	boxed title style={
-		colback=PrimaryMid, colframe=PrimaryDark,
-		rounded corners, shadow={1mm}{-1mm}{0mm}{black!30}
-	},
-	arc=4pt, boxrule=0.8pt,
-	shadow={2mm}{-2mm}{0mm}{black!10},
-	left=8pt, right=8pt, top=12pt, bottom=8pt,
-	before upper=\setlength{\parindent}{1.5em},
+  enhanced,
+  breakable,
+  colback=BgLightBlue,
+  colframe=PrimaryMid,
+  coltitle=white,
+  fonttitle=\bfseries,
+  title={#1},
+  attach boxed title to top right={yshift=-\tcboxedtitleheight/2, xshift=-4mm},
+  boxed title style={
+    colback=PrimaryMid,
+    colframe=PrimaryDark,
+    rounded corners,
+    shadow={1mm}{-1mm}{0mm}{black!20}
+  },
+  arc=4pt,
+  boxrule=0.8pt,
+  shadow={1.5mm}{-1.5mm}{0mm}{black!10},
+  left=8pt,right=8pt,top=12pt,bottom=8pt
 }
 
 \newtcolorbox{challengebox}[1][]{%
-	enhanced, breakable,
-	colback=red!3,
-	colframe=DangerRed,
-	coltitle=white,
-	fonttitle=\bfseries,
-	title={#1},
-	attach boxed title to top right={yshift=-\tcboxedtitleheight/2, xshift=-4mm},
-	boxed title style={colback=DangerRed, rounded corners},
-	arc=4pt, boxrule=0.6pt,
-	borderline west={3pt}{0pt}{DangerRed},
-	left=10pt, right=8pt, top=12pt, bottom=8pt,
+  enhanced,
+  breakable,
+  colback=red!3,
+  colframe=DangerRed,
+  coltitle=white,
+  fonttitle=\bfseries,
+  title={#1},
+  attach boxed title to top right={yshift=-\tcboxedtitleheight/2, xshift=-4mm},
+  boxed title style={colback=DangerRed, rounded corners},
+  arc=4pt,
+  boxrule=0.6pt,
+  borderline west={3pt}{0pt}{DangerRed},
+  left=10pt,right=8pt,top=12pt,bottom=8pt
 }
 
 \newtcolorbox{lessonbox}[1][]{%
-	enhanced, breakable,
-	colback=green!3,
-	colframe=SuccessGreen,
-	coltitle=white,
-	fonttitle=\bfseries,
-	title={#1},
-	attach boxed title to top right={yshift=-\tcboxedtitleheight/2, xshift=-4mm},
-	boxed title style={colback=SuccessGreen, rounded corners},
-	arc=4pt, boxrule=0.6pt,
-	borderline west={3pt}{0pt}{SuccessGreen},
-	left=10pt, right=8pt, top=12pt, bottom=8pt,
+  enhanced,
+  breakable,
+  colback=green!3,
+  colframe=SuccessGreen,
+  coltitle=white,
+  fonttitle=\bfseries,
+  title={#1},
+  attach boxed title to top right={yshift=-\tcboxedtitleheight/2, xshift=-4mm},
+  boxed title style={colback=SuccessGreen, rounded corners},
+  arc=4pt,
+  boxrule=0.6pt,
+  borderline west={3pt}{0pt}{SuccessGreen},
+  left=10pt,right=8pt,top=12pt,bottom=8pt
 }
 
 \newtcolorbox{goldbox}[1][]{%
-	enhanced, breakable,
-	colback=BgLightGold,
-	colframe=AccentGold,
-	coltitle=PrimaryDark,
-	fonttitle=\bfseries,
-	title={#1},
-	attach boxed title to top right={yshift=-\tcboxedtitleheight/2, xshift=-4mm},
-	boxed title style={colback=AccentGold, rounded corners},
-	arc=4pt, boxrule=0.8pt,
-	shadow={1.5mm}{-1.5mm}{0mm}{AccentGold!20},
-	left=8pt, right=8pt, top=12pt, bottom=8pt,
+  enhanced,
+  breakable,
+  colback=BgLightGold,
+  colframe=AccentGold,
+  coltitle=PrimaryDark,
+  fonttitle=\bfseries,
+  title={#1},
+  attach boxed title to top right={yshift=-\tcboxedtitleheight/2, xshift=-4mm},
+  boxed title style={colback=AccentGold, rounded corners},
+  arc=4pt,
+  boxrule=0.8pt,
+  shadow={1.5mm}{-1.5mm}{0mm}{AccentGold!20},
+  left=8pt,right=8pt,top=12pt,bottom=8pt
 }
 
 \newtcolorbox{casebox}[1][]{%
-	enhanced, breakable,
-	colback=white,
-	colframe=PrimaryLight,
-	coltitle=white,
-	fonttitle=\bfseries,
-	title={#1},
-	attach boxed title to top right={yshift=-\tcboxedtitleheight/2, xshift=-4mm},
-	boxed title style={colback=PrimaryLight, rounded corners},
-	arc=6pt, boxrule=0.5pt,
-	shadow={2mm}{-2mm}{0mm}{PrimaryLight!15},
-	left=8pt, right=8pt, top=14pt, bottom=8pt,
+  enhanced,
+  breakable,
+  colback=white,
+  colframe=PrimaryLight,
+  coltitle=white,
+  fonttitle=\bfseries,
+  title={#1},
+  attach boxed title to top right={yshift=-\tcboxedtitleheight/2, xshift=-4mm},
+  boxed title style={colback=PrimaryLight, rounded corners},
+  arc=6pt,
+  boxrule=0.5pt,
+  shadow={1.5mm}{-1.5mm}{0mm}{PrimaryLight!15},
+  left=8pt,right=8pt,top=14pt,bottom=8pt
 }
 
 \newtcolorbox{quotebox}{%
-	enhanced, breakable,
-	colback=BgCream,
-	colframe=BgCream,
-	borderline west={4pt}{0pt}{AccentGold},
-	arc=0pt, boxrule=0pt,
-	left=12pt, right=8pt, top=6pt, bottom=6pt,
-	fontupper=\itshape\color{TextMid},
+  enhanced,
+  breakable,
+  colback=BgCream,
+  colframe=BgCream,
+  borderline west={4pt}{0pt}{AccentGold},
+  arc=0pt,
+  boxrule=0pt,
+  left=12pt,right=8pt,top=6pt,bottom=6pt,
+  fontupper=\itshape\color{TextMid}
 }
 
 % =============================================================
-%  ۲۷. دستورهای کمکی TikZ برای فارسی
+%  ۲۹. ستون‌های جدول
 % =============================================================
-
-% گره‌ی فارسی در TikZ  –  استفاده:  \fanode{متن فارسی}
-\newcommand{\fanode}[1]{\rl{#1}}
-
-% ستون جدول با راست‌چینی مناسب فارسی
 \newcolumntype{R}[1]{>{\raggedleft\arraybackslash}p{#1}}
 \newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
 \newcolumntype{C}[1]{>{\centering\arraybackslash}p{#1}}
 
 % =============================================================
-%  ۲۸. نیم‌فاصله  (ZWNJ)
+%  ۳۰. نیم‌فاصله
 % =============================================================
-%  در xepersian نیم‌فاصله با کلید ترکیبی Ctrl+Shift+2
-%  یا کاراکتر یونیکد U+200C وارد می‌شود.
-%  اگر ادیتور شما پشتیبانی نمی‌کند:
 \newcommand{\zwnj}{\nobreak\hspace{0pt}\nobreak}
-
-% =============================================================
-%  پایان preamble.tex
-% =============================================================
