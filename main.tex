@@ -16,11 +16,22 @@
 	
 	% ---- Front Matter ----
 	\frontmatter
+	
+	\begingroup
+	% ترجمه عناوین در صورتی که افزونه‌ها نام انگلیسی گذاشته باشند
+	\renewcommand{\contentsname}{فهرست مطالب}
+	\renewcommand{\listfigurename}{فهرست تصاویر}
+	\renewcommand{\listtablename}{فهرست جداول}
+	% کاهش فاصله‌ی خطوط و پاراگراف‌ها در فهرست
+	\setlength{\parskip}{0pt}
+	\linespread{1.0}\selectfont
+	
 	\tableofcontents
 	\clearpage
 	\listoffigures
 	\clearpage
 	\listoftables
+	\endgroup
 	
 	% ---- Preface ----
 	\chapter*{پیش‌گفتار}
@@ -71,17 +82,18 @@
 	\partpage{بخش دوم}{الگوها و مطالعات تطبیقی}
 	\input{chapter3}
 	\input{chapter4}
-	
-	\partpage{بخش سوم}{ایران: تحلیل و راهبرد}
 	\input{chapter5}
 	\input{chapter6}
 	\input{chapter7}
 	\partpage{بخش چهارم}{داده‌ها و تحلیل‌های تکمیلی}
 	\input{chapter8}
 	\input{chapter9}
+	\input{chapter10}
+	\partpage{بخش سوم}{ایران: تحلیل و راهبرد}	
 	\input{chapter11}
 	\input{chapter12}
-	\partpage{بخش پنجم}{مطالعات موردی تطبیقی}
+	\input{chapter13}
+	\partpage{بخش پنجم}{تکراری.. برای مرور}
 	\input{chpt08}
 	\input{chpt09}
 	\input{chpt10}

@@ -71,7 +71,6 @@ footskip=1.2cm
   chains,
   mindmap,
   trees,
-  intersections,
   fadings,
   shadings,
   shapes.geometric,
@@ -176,8 +175,9 @@ footskip=1.2cm
 % =============================================================
 \usepackage[
 backend=biber,
-style=verbose-note,
+style=authoryear, % تغییر از verbose-note به authoryear برای ارجاعات کوتاه
 sorting=nyt,
+maxcitenames=2,
 maxbibnames=99,
 uniquename=false,
 uniquelist=false,
@@ -185,9 +185,19 @@ bibencoding=utf8
 ]{biblatex}
 \addbibresource{references.bib}
 
+% تنظیم جهت و فونت فهرست منابع (کتابنامه) به چپ‌چین و لاتین
+\renewcommand*{\bibfont}{\settextdir{LTR}\resetlatinfont}
+
 % کوتاه‌کردن استناد تکراری
 \renewbibmacro{in:}{}
 \setlength{\bibhang}{2em}
+
+% حل مشکل نمایش اعداد و متن انگلیسی در ارجاعات داخل متن فارسی
+\let\oldparencite\parencite
+\renewcommand{\parencite}[1]{\lr{\oldparencite{#1}}}
+
+\let\oldcite\cite
+\renewcommand{\cite}[1]{\lr{\oldcite{#1}}}
 
 % =============================================================
 %  ۱۶. پیوندها
@@ -289,6 +299,10 @@ bibencoding=utf8
 \newcommand{\concept}[1]{\textbf{\textcolor{AccentCopper}{#1}}}
 \newcommand{\fanodetext}[1]{\rl{#1}}
 
+\renewcommand{\contentsname}{\rl{فهرست مطالب}}
+\renewcommand{\listfigurename}{\rl{فهرست شکل‌ها}}
+\renewcommand{\listtablename}{\rl{فهرست جدول‌ها}}
+
 \newcommand{\important}[1]{%
   \tikz[baseline=(X.base)]
   \node[
@@ -342,8 +356,10 @@ bibencoding=utf8
 \pagestyle{fancy}
 \fancyhf{}
 
-\fancyhead[LE]{\textcolor{PrimaryDark}{\small\leftmark}}
-\fancyhead[RO]{\textcolor{PrimaryDark}{\small\rightmark}}
+% در کتاب‌های فارسی (RTL)، صفحات فرد (Odd) در سمت راست باز می‌شوند، 
+% بنابراین حاشیه‌ی بیرونی آن‌ها در سمت چپ (LO) است.
+\fancyhead[LO]{\textcolor{PrimaryDark}{\small\rightmark}}
+\fancyhead[RE]{\textcolor{PrimaryDark}{\small\leftmark}}
 
 \fancyfoot[C]{%
   \begin{tikzpicture}[baseline=-0.5ex]
