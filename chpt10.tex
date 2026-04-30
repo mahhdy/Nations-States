@@ -36,13 +36,13 @@
   action/.style={
     draw=PrimaryMid, fill=BgLightBlue, rounded corners=6pt,
     minimum width=12cm, minimum height=1.2cm, align=right,
-    font=\small, text=TextDark,
+    fa node, font=\small, text=TextDark,
     text width=11.5cm
   },
   phase/.style={
     fill=#1, text=white, rounded corners=4pt,
     minimum width=13cm, minimum height=1cm,
-    font=\bfseries\large, align=center
+    fa node, font=\bfseries\large, align=center
   }
 ]
   \node[phase=WarningOrange] (ph1) {مرحله‌ی اول: اصلاحات فوری و اعتمادساز (۱ تا ۳ سال)};
@@ -89,13 +89,13 @@
   action/.style={
     draw=AccentGold, fill=BgLightGold, rounded corners=6pt,
     minimum width=12cm, minimum height=1.2cm, align=right,
-    font=\small, text=TextDark,
+    fa node, font=\small, text=TextDark,
     text width=11.5cm
   },
   phase/.style={
     fill=#1, text=white, rounded corners=4pt,
     minimum width=13cm, minimum height=1cm,
-    font=\bfseries\large, align=center
+    fa node, font=\bfseries\large, align=center
   }
 ]
   \node[phase=AccentGold] (ph2) {مرحله‌ی دوم: تمرکززدایی ساختاری (۳ تا ۷ سال)};
@@ -142,13 +142,13 @@
   action/.style={
     draw=SuccessGreen, fill=green!4, rounded corners=6pt,
     minimum width=12cm, minimum height=1.2cm, align=right,
-    font=\small, text=TextDark,
+    fa node, font=\small, text=TextDark,
     text width=11.5cm
   },
   phase/.style={
     fill=#1, text=white, rounded corners=4pt,
     minimum width=13cm, minimum height=1cm,
-    font=\bfseries\large, align=center
+    fa node, font=\bfseries\large, align=center
   }
 ]
   \node[phase=SuccessGreen] (ph3) {مرحله‌ی سوم: نهادسازی قانون اساسی (۷ تا ۱۵ سال)};
@@ -183,33 +183,33 @@
 \centering
 \begin{tikzpicture}[
   scale=0.82, transform shape,
-  step/.style={
+  stage/.style={
     draw=PrimaryMid, fill=BgLightBlue, rounded corners=8pt,
     minimum width=2.8cm, minimum height=2.2cm, align=center,
-    font=\footnotesize\bfseries, text=PrimaryDark,
+    fa node, font=\footnotesize\bfseries, text=PrimaryDark,
     drop shadow={opacity=0.1}
   },
-  timeline/.style={-{Stealth[length=6pt]}, line width=2.5pt, PrimaryMid!40},
+  timeline/.style={-{Stealth[length=6pt]}, line width=2.5pt, PrimaryMidX40},
   con/.style={-{Stealth[length=4pt]}, thick, AccentGold}
 ]
   \draw[timeline] (-1,-1) -- (16,-1);
 
   \foreach \x/\yr in {0/سال ۱, 3/سال ۳, 6/سال ۵, 9/سال ۷, 12/سال ۱۰, 15/سال ۱۵}{
-    \fill[AccentGold] (\x,-1) circle (3pt);
-    \node[below, font=\scriptsize\color{TextMid}] at (\x,-1.4) {\yr};
+    \fill[fill=AccentGold] (\x,-1) circle (3pt);
+    \node[below, fa node, text=TextMid, font=\scriptsize] at (\x,-1.4) {\yr};
   }
 
-  \node[step, fill=WarningOrange!10, draw=WarningOrange] (s1) at (0,1.5)
+  \node[stage, fill=WarningOrangeX10, draw=WarningOrange] (s1) at (0,1.5)
     {اعتمادسازی\\و رفع تبعیض};
-  \node[step, fill=AccentGold!10, draw=AccentGold] (s2) at (3,1.5)
+  \node[stage, fill=AccentGoldX10, draw=AccentGold] (s2) at (3,1.5)
     {اصلاحات\\زبانی و\\محلی};
-  \node[step] (s3) at (6,1.5)
+  \node[stage] (s3) at (6,1.5)
     {تمرکززدایی\\اداری و\\مالی};
-  \node[step] (s4) at (9,1.5)
+  \node[stage] (s4) at (9,1.5)
     {نمایندگی\\منطقه‌ای و\\داوری};
-  \node[step, fill=SuccessGreen!10, draw=SuccessGreen] (s5) at (12,1.5)
+  \node[stage, fill=SuccessGreenX10, draw=SuccessGreen] (s5) at (12,1.5)
     {بازنگری\\قانون اساسی};
-  \node[step, fill=PrimaryDark!10, draw=PrimaryDark] (s6) at (15,1.5)
+  \node[stage, fill=PrimaryDarkX10, draw=PrimaryDark] (s6) at (15,1.5)
     {تثبیت و\\اصلاح مستمر};
 
   \draw[con] (s1) -- (s2);
@@ -218,18 +218,18 @@
   \draw[con] (s4) -- (s5);
   \draw[con] (s5) -- (s6);
 
-  \draw[DangerRed, dashed, thick, -{Stealth[length=4pt]}]
+  \draw[draw=DangerRed, dashed, thick, -{Stealth[length=4pt]}]
     (s6.south) -- ++(0,-1.5) -| (s1.south)
-    node[pos=0.25, below, font=\scriptsize\color{DangerRed}] {بازخورد و اصلاح};
+    node[pos=0.25, below, fa node, text=DangerRed, font=\scriptsize] {بازخورد و اصلاح};
 
   \node[draw=SuccessGreen, fill=green!5, rounded corners=4pt,
         minimum width=15cm, minimum height=0.8cm, align=center,
-        font=\footnotesize\bfseries, text=SuccessGreen]
+        fa node, font=\footnotesize\bfseries, text=SuccessGreen]
     at (7.5,4) {خط موازی: توسعه‌ی اقتصادی مناطق محروم};
 
   \node[draw=PrimaryMid, fill=BgLightBlue, rounded corners=4pt,
         minimum width=15cm, minimum height=0.8cm, align=center,
-        font=\footnotesize\bfseries, text=PrimaryMid]
+        fa node, font=\footnotesize\bfseries, text=PrimaryMid]
     at (7.5,5) {خط موازی: آموزش شهروندی، رسانه و فرهنگ گفت‌وگو};
 \end{tikzpicture}
 \caption{نقشه‌ی زمانی گذار}
@@ -246,7 +246,7 @@
 \centering
 \caption{تحلیل ذی‌نفعان اصلی}
 \label{tab:stakeholders}
-\rowcolors{2}{BgLightBlue!30}{white}
+\rowcolors{2}{BgLightBlueX30}{white}
 \begin{tabularx}{\textwidth}{
 >{\bfseries\color{PrimaryDark}}r
 c
@@ -297,7 +297,7 @@ c
 \caption{ماتریس ریسک و راهکارهای مهار}
 \label{tab:risk-matrix-ch8}
 \small
-\rowcolors{2}{BgLightGold!40}{white}
+\rowcolors{2}{BgLightGoldX40}{white}
 \begin{tabularx}{\linewidth}{
   >{\bfseries\color{PrimaryDark}\raggedright\arraybackslash}p{3cm}
   c c
@@ -378,7 +378,7 @@ c
 \centering
 \caption{شاخص‌های کلیدی عملکرد برای پایش گذار}
 \label{tab:kpis-ch8}
-\rowcolors{2}{BgLightBlue!30}{white}
+\rowcolors{2}{BgLightBlueX30}{white}
 \begin{tabularx}{\textwidth}{
 >{\bfseries\color{PrimaryDark}}r
 >{\raggedright\arraybackslash}X
@@ -430,11 +430,11 @@ c
   commandment/.style={
     draw=AccentGold, fill=BgLightGold, rounded corners=6pt,
     minimum width=6cm, minimum height=0.9cm, align=right,
-    font=\small, text=TextDark, text width=5.5cm
+    fa node, font=\small, text=TextDark, text width=5.5cm
   },
   number/.style={
     circle, fill=PrimaryDark, text=white, minimum size=0.7cm,
-    font=\bfseries\small, inner sep=0pt
+    fa node, font=\bfseries\small, inner sep=0pt
   }
 ]
   \foreach \i/\txt [count=\n] in {
@@ -454,9 +454,9 @@ c
     \node[commandment] at (0, \ypos) {\txt};
   }
 
-  \draw[AccentGold, thick, rounded corners=12pt]
+  \draw[draw=AccentGold, thick, rounded corners=12pt]
     (-5.5, -5.8) rectangle (3.5, 6.5);
-  \node[above, font=\large\bfseries\color{PrimaryDark}] at (-1, 6.5)
+  \node[above, fa node, text=PrimaryDark, font=\large\bfseries] at (-1, 6.5)
     {ده فرمان اجرای اصلاحات};
 \end{tikzpicture}
 \caption{ده فرمان اجرای اصلاحات ساختاری}

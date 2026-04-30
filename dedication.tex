@@ -2,15 +2,15 @@
 \thispagestyle{empty}
 
 \begin{tikzpicture}[remember picture, overlay]
-	\fill[BgCream] (current page.south west) rectangle (current page.north east);
+	\fill[fill=BgCream] (current page.south west) rectangle (current page.north east);
 	
 	% Decorative border
-	\draw[AccentGold, line width=1.5pt, rounded corners=15pt]
+	\draw[draw=AccentGold, line width=1.5pt, rounded corners=15pt]
 	([xshift=2cm, yshift=2cm]current page.south west)
 	rectangle
 	([xshift=-2cm, yshift=-2cm]current page.north east);
 	
-	\draw[AccentGold, line width=0.5pt, rounded corners=12pt]
+	\draw[draw=AccentGold, line width=0.5pt, rounded corners=12pt]
 	([xshift=2.3cm, yshift=2.3cm]current page.south west)
 	rectangle
 	([xshift=-2.3cm, yshift=-2.3cm]current page.north east);
@@ -26,7 +26,7 @@
 	at ([xshift=-2cm, yshift=-2cm]current page.north east) {};
 	
 	% Dedication text (removed nested \rl)
-	\node[text width=10cm, align=center, font=\large, text=PrimaryDark]
+	\node[text width=10cm, align=center, fa node, font=\large, text=PrimaryDark]
 	at ([yshift=2cm]current page.center) {\rl{%
 			\textit{تقدیم به}\\[12pt]
 			{\Large\bfseries همه‌ی مردمان سرزمین ایران}\\[8pt]
@@ -36,7 +36,7 @@
 	}};
 	
 	% Ornamental line
-	\draw[AccentGold, thick]
+	\draw[draw=AccentGold, thick]
 	([yshift=-1cm, xshift=-3cm]current page.center)
 	-- ([yshift=-1cm, xshift=3cm]current page.center);
 	\node[diamond, fill=AccentGold, minimum size=5pt, inner sep=0pt]

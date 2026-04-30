@@ -1,4 +1,4 @@
-﻿% ============================================================
+% ============================================================
 % chapter6_rewritten.tex
 % فصل بازنویسی‌شده و غنی‌سازی‌شده:
 % نقشه‌ی راه: طراحی نهادی برای ایران
@@ -162,7 +162,7 @@
   major grid style={draw=BorderLight},
   axis line style={PrimaryDark},
 ]
-\addplot+[mark=*, AccentCopper, thick, fill=AccentCopper!18, fill opacity=0.18]
+\addplot+[mark=*, AccentCopper, thick, fill=AccentCopperX18, fill opacity=0.18]
 coordinates {(0,5) (45,5) (90,5) (135,4.5) (180,5) (225,4.8) (270,5) (315,4.5)} -- cycle;
 \end{polaraxis}
 \end{tikzpicture}
@@ -271,7 +271,7 @@ coordinates {(0,5) (45,5) (90,5) (135,4.5) (180,5) (225,4.8) (270,5) (315,4.5)} 
 \centering
 \caption{مقایسه‌ی سناریوهای نهادیِ ممکن برای ایران}
 \label{tab:institutional-scenarios-advanced}
-\rowcolors{2}{BgLightBlue!35}{white}
+\rowcolors{2}{BgLightBlueX35}{white}
 \begin{tabularx}{\textwidth}{
 >{\bfseries\color{PrimaryDark}\raggedleft\arraybackslash}p{3.1cm}
 >{\raggedright\arraybackslash}X
@@ -333,7 +333,7 @@ coordinates {(0,5) (45,5) (90,5) (135,4.5) (180,5) (225,4.8) (270,5) (315,4.5)} 
   nodes near coords,
   every node near coord/.append style={font=\scriptsize}
 ]
-\addplot[fill=PrimaryMid!70] coordinates {
+\addplot[fill=PrimaryMidX70] coordinates {
   (تمرکز اصلاح‌شده,2.0)
   (عدم تمرکز اداری,3.0)
   (دولت منطقه‌ای,4.0)
@@ -342,7 +342,7 @@ coordinates {(0,5) (45,5) (90,5) (135,4.5) (180,5) (225,4.8) (270,5) (315,4.5)} 
 };
 \addlegendentry{\fa{توانِ پاسخ‌گویی به تکثر}}
 
-\addplot[fill=AccentGold!85] coordinates {
+\addplot[fill=AccentGoldX85] coordinates {
   (تمرکز اصلاح‌شده,4.6)
   (عدم تمرکز اداری,4.0)
   (دولت منطقه‌ای,3.3)
@@ -351,7 +351,7 @@ coordinates {(0,5) (45,5) (90,5) (135,4.5) (180,5) (225,4.8) (270,5) (315,4.5)} 
 };
 \addlegendentry{\fa{سهولتِ اجراییِ کوتاه‌مدت}}
 
-\addplot[fill=SuccessGreen!70] coordinates {
+\addplot[fill=SuccessGreenX70] coordinates {
   (تمرکز اصلاح‌شده,2.1)
   (عدم تمرکز اداری,3.2)
   (دولت منطقه‌ای,4.1)
@@ -402,27 +402,27 @@ coordinates {(0,5) (45,5) (90,5) (135,4.5) (180,5) (225,4.8) (270,5) (315,4.5)} 
     minimum width=4.5cm,
     minimum height=1.25cm,
     align=center,
-    font=\small,
+    fa node, font=\small,
     text=TextDark
   }
 ]
-\node[box, draw=PrimaryDark, fill=PrimaryDark!10] (top) at (0,6.6) {\fa{دولت مرکزیِ محدود و قانون‌مند}};
+\node[box, draw=PrimaryDark, fill=PrimaryDarkX10] (top) at (0,6.6) {\fa{دولت مرکزیِ محدود و قانون‌مند}};
 
-\node[box, draw=PrimaryMid, fill=PrimaryMid!10] (a1) at (-5.2,4.2) {\fa{مجلس نمایندگان}};
-\node[box, draw=AccentGold, fill=AccentGold!14] (a2) at (0,4.2) {\fa{مجلس مناطق}};
-\node[box, draw=SuccessGreen, fill=SuccessGreen!12] (a3) at (5.2,4.2) {\fa{دیوان قانون اساسی}};
+\node[box, draw=PrimaryMid, fill=PrimaryMidX10] (a1) at (-5.2,4.2) {\fa{مجلس نمایندگان}};
+\node[box, draw=AccentGold, fill=AccentGoldX14] (a2) at (0,4.2) {\fa{مجلس مناطق}};
+\node[box, draw=SuccessGreen, fill=SuccessGreenX12] (a3) at (5.2,4.2) {\fa{دیوان قانون اساسی}};
 
-\node[box, draw=PrimaryLight, fill=PrimaryLight!12, minimum width=4.8cm] (b1) at (-5.2,1.8) {\fa{دولت‌ها / مجالس منطقه‌ای}};
-\node[box, draw=AccentCopper, fill=AccentCopper!14, minimum width=4.8cm] (b2) at (0,1.8) {\fa{منشور حقوق زبانی و فرهنگی}};
-\node[box, draw=WarningOrange, fill=WarningOrange!15, minimum width=4.8cm] (b3) at (5.2,1.8) {\fa{عدالت سرزمینی و فدرالیسم مالی}};
+\node[box, draw=PrimaryLight, fill=PrimaryLightX12, minimum width=4.8cm] (b1) at (-5.2,1.8) {\fa{دولت‌ها / مجالس منطقه‌ای}};
+\node[box, draw=AccentCopper, fill=AccentCopperX14, minimum width=4.8cm] (b2) at (0,1.8) {\fa{منشور حقوق زبانی و فرهنگی}};
+\node[box, draw=WarningOrange, fill=WarningOrangeX15, minimum width=4.8cm] (b3) at (5.2,1.8) {\fa{عدالت سرزمینی و فدرالیسم مالی}};
 
-\draw[-{Stealth[length=7pt]}, thick, PrimaryMid] (top) -- (a1);
-\draw[-{Stealth[length=7pt]}, thick, AccentGold!90!black] (top) -- (a2);
-\draw[-{Stealth[length=7pt]}, thick, SuccessGreen!90!black] (top) -- (a3);
+\draw[-{Stealth[length=7pt]}, thick, draw=PrimaryMid] (top) -- (a1);
+\draw[-{Stealth[length=7pt]}, thick, draw=AccentGold] (top) -- (a2);
+\draw[-{Stealth[length=7pt]}, thick, draw=SuccessGreen] (top) -- (a3);
 
-\draw[-{Stealth[length=7pt]}, thick, PrimaryLight!90!black] (a1) -- (b1);
-\draw[-{Stealth[length=7pt]}, thick, AccentCopper!90!black] (a2) -- (b2);
-\draw[-{Stealth[length=7pt]}, thick, WarningOrange!90!black] (a3) -- (b3);
+\draw[-{Stealth[length=7pt]}, thick, draw=PrimaryLight] (a1) -- (b1);
+\draw[-{Stealth[length=7pt]}, thick, draw=AccentCopper] (a2) -- (b2);
+\draw[-{Stealth[length=7pt]}, thick, draw=WarningOrange] (a3) -- (b3);
 \end{tikzpicture}
 \caption{\fa{معماریِ کلیِ مدل پیشنهادی برای ایرانِ دموکراتیکِ آینده.}}
 \label{fig:iran-model-architecture}
@@ -454,12 +454,12 @@ coordinates {(0,5) (45,5) (90,5) (135,4.5) (180,5) (225,4.8) (270,5) (315,4.5)} 
   action/.style={
     draw=PrimaryMid, fill=BgLightBlue, rounded corners=6pt,
     minimum width=12.8cm, minimum height=1.15cm, align=right,
-    font=\small, text=TextDark, text width=12.1cm
+    fa node, font=\small, text=TextDark, text width=12.1cm
   },
   phase/.style={
     fill=WarningOrange, text=white, rounded corners=5pt,
     minimum width=13.4cm, minimum height=1.0cm,
-    font=\bfseries\large, align=center
+    fa node, font=\bfseries\large, align=center
   }
 ]
 \node[phase] (ph1) {\fa{مرحله‌ی اول: اصلاحات فوری و اعتمادسازی (۱ تا ۳ سال)}};
@@ -496,7 +496,7 @@ coordinates {(0,5) (45,5) (90,5) (135,4.5) (180,5) (225,4.8) (270,5) (315,4.5)} 
 \centering
 \caption{هدف‌ها و خروجی‌های مورد انتظارِ مرحله‌ی اول}
 \label{tab:phase1-output}
-\rowcolors{2}{BgLightGold!40}{white}
+\rowcolors{2}{BgLightGoldX40}{white}
 \begin{tabularx}{\textwidth}{
 >{\bfseries\color{PrimaryDark}\raggedleft\arraybackslash}p{3cm}
 >{\raggedright\arraybackslash}X
@@ -547,12 +547,12 @@ coordinates {(0,5) (45,5) (90,5) (135,4.5) (180,5) (225,4.8) (270,5) (315,4.5)} 
   action/.style={
     draw=AccentGold, fill=BgLightGold, rounded corners=6pt,
     minimum width=12.8cm, minimum height=1.15cm, align=right,
-    font=\small, text=TextDark, text width=12.1cm
+    fa node, font=\small, text=TextDark, text width=12.1cm
   },
   phase/.style={
     fill=AccentGold, text=white, rounded corners=5pt,
     minimum width=13.4cm, minimum height=1.0cm,
-    font=\bfseries\large, align=center
+    fa node, font=\bfseries\large, align=center
   }
 ]
 \node[phase] (ph2) {\fa{مرحله‌ی دوم: تمرکززداییِ ساختاری (۳ تا ۷ سال)}};
@@ -608,12 +608,12 @@ coordinates {(0,5) (45,5) (90,5) (135,4.5) (180,5) (225,4.8) (270,5) (315,4.5)} 
   action/.style={
     draw=SuccessGreen, fill=green!4, rounded corners=6pt,
     minimum width=12.8cm, minimum height=1.15cm, align=right,
-    font=\small, text=TextDark, text width=12.1cm
+    fa node, font=\small, text=TextDark, text width=12.1cm
   },
   phase/.style={
     fill=SuccessGreen, text=white, rounded corners=5pt,
     minimum width=13.4cm, minimum height=1.0cm,
-    font=\bfseries\large, align=center
+    fa node, font=\bfseries\large, align=center
   }
 ]
 \node[phase] (ph3) {\fa{مرحله‌ی سوم: نهادینه‌سازیِ پایدار (۷ تا ۱۵ سال)}};
@@ -654,41 +654,41 @@ coordinates {(0,5) (45,5) (90,5) (135,4.5) (180,5) (225,4.8) (270,5) (315,4.5)} 
     minimum width=3.8cm,
     minimum height=2.15cm,
     align=center,
-    font=\small,
+    fa node, font=\small,
     text=TextDark
   }
 ]
-\node[stepbox, draw=PrimaryDark, fill=PrimaryDark!10] (s1) at (-6,0)
+\node[stepbox, draw=PrimaryDark, fill=PrimaryDarkX10] (s1) at (-6,0)
 {\parbox{3.0cm}{\centering
 \textbf{\fa{مرحله‌ی اول}}\\[4pt]
 \fa{اعتمادسازی و اصلاحات فوری}\\
 \fa{۱ تا ۳ سال}
 }};
 
-\node[stepbox, draw=AccentGold, fill=AccentGold!14] (s2) at (-2,0)
+\node[stepbox, draw=AccentGold, fill=AccentGoldX14] (s2) at (-2,0)
 {\parbox{3.0cm}{\centering
 \textbf{\fa{مرحله‌ی دوم}}\\[4pt]
 \fa{تمرکززدایی ساختاری}\\
 \fa{۳ تا ۷ سال}
 }};
 
-\node[stepbox, draw=SuccessGreen, fill=SuccessGreen!10] (s3) at (2,0)
+\node[stepbox, draw=SuccessGreen, fill=SuccessGreenX10] (s3) at (2,0)
 {\parbox{3.0cm}{\centering
 \textbf{\fa{مرحله‌ی سوم}}\\[4pt]
 \fa{قانون اساسی و نهادینه‌سازی}\\
 \fa{۷ تا ۱۵ سال}
 }};
 
-\node[stepbox, draw=PrimaryMid, fill=PrimaryMid!10] (s4) at (6,0)
+\node[stepbox, draw=PrimaryMid, fill=PrimaryMidX10] (s4) at (6,0)
 {\parbox{3.0cm}{\centering
 \textbf{\fa{مرحله‌ی چهارمِ مستمر}}\\[4pt]
 \fa{ارزیابی، بازنگری و تثبیت}\\
 \fa{از سال ۵ به بعد}
 }};
 
-\draw[-{Stealth[length=7pt]}, thick, PrimaryMid] (s1) -- (s2);
-\draw[-{Stealth[length=7pt]}, thick, PrimaryMid] (s2) -- (s3);
-\draw[-{Stealth[length=7pt]}, thick, PrimaryMid] (s3) -- (s4);
+\draw[-{Stealth[length=7pt]}, thick, draw=PrimaryMid] (s1) -- (s2);
+\draw[-{Stealth[length=7pt]}, thick, draw=PrimaryMid] (s2) -- (s3);
+\draw[-{Stealth[length=7pt]}, thick, draw=PrimaryMid] (s3) -- (s4);
 \end{tikzpicture}
 \caption{\fa{الگوی فشرده‌ی مرحله‌بندیِ گذار و نهادسازی در ایران آینده.}}
 \label{fig:fourstep-overview}
@@ -712,19 +712,19 @@ coordinates {(0,5) (45,5) (90,5) (135,4.5) (180,5) (225,4.8) (270,5) (315,4.5)} 
   inst/.style={
     draw=PrimaryMid, fill=BgLightBlue, rounded corners=8pt,
     minimum width=4.2cm, minimum height=1.85cm, align=center,
-    font=\small\bfseries, text=PrimaryDark
+    fa node, font=\small\bfseries, text=PrimaryDark
   },
   sub/.style={
     draw=AccentGold, fill=BgLightGold, rounded corners=6pt,
     minimum width=3.25cm, minimum height=1.15cm, align=center,
-    font=\footnotesize, text=PrimaryDark
+    fa node, font=\footnotesize, text=PrimaryDark
   },
   arr/.style={-{Stealth[length=5pt]}, thick, PrimaryMid},
   darr/.style={-{Stealth[length=5pt]}, thick, AccentGold, dashed}
 ]
 
 \node[fill=PrimaryDark, text=white, rounded corners=4pt,
-minimum width=14cm, minimum height=1cm, font=\large\bfseries]
+minimum width=14cm, minimum height=1cm, fa node, font=\large\bfseries]
 (flabel) at (0,8) {\fa{سطح ملی / فدرال}};
 
 \node[inst] (president) at (-5,6) {\fa{رئیس‌جمهور / دولت مرکزی}};
@@ -734,7 +734,7 @@ minimum width=14cm, minimum height=1cm, font=\large\bfseries]
 \node[inst] (cabinet) at (-5,3.8) {\fa{هیئت دولت / نهادهای فدرال}};
 
 \node[fill=AccentGold, text=PrimaryDark, rounded corners=4pt,
-minimum width=14cm, minimum height=1cm, font=\large\bfseries]
+minimum width=14cm, minimum height=1cm, fa node, font=\large\bfseries]
 (rlabel) at (0,1.8) {\fa{سطح منطقه‌ای}};
 
 \node[sub] (rgov) at (-4,0) {\fa{دولت / فرماندار منتخبِ منطقه}};
@@ -742,7 +742,7 @@ minimum width=14cm, minimum height=1cm, font=\large\bfseries]
 \node[sub] (rcourt) at (4,0) {\fa{دادگستری و نهادهای نظارتیِ منطقه‌ای}};
 
 \node[fill=SuccessGreen, text=white, rounded corners=4pt,
-minimum width=14cm, minimum height=1cm, font=\large\bfseries]
+minimum width=14cm, minimum height=1cm, fa node, font=\large\bfseries]
 (llabel) at (0,-1.5) {\fa{سطح محلی}};
 
 \node[sub, draw=SuccessGreen, fill=green!5] (city) at (-3,-3)
@@ -757,8 +757,8 @@ minimum width=14cm, minimum height=1cm, font=\large\bfseries]
 \draw[darr] (parl1.south) -- ++(0,-0.5) -| (rparl);
 \draw[darr] (court) -- (rcourt);
 
-\draw[SuccessGreen, thick, dashed, -{Stealth[length=4pt]}] (rgov) -- (city);
-\draw[SuccessGreen, thick, dashed, -{Stealth[length=4pt]}] (rparl) -- (village);
+\draw[draw=SuccessGreen, thick, dashed, -{Stealth[length=4pt]}] (rgov) -- (city);
+\draw[draw=SuccessGreen, thick, dashed, -{Stealth[length=4pt]}] (rparl) -- (village);
 \end{tikzpicture}
 \caption{\fa{ساختار سه‌سطحیِ پیشنهادی برای نظم آینده‌ی ایران.}}
 \label{fig:proposed-structure-rebuilt}
@@ -768,7 +768,7 @@ minimum width=14cm, minimum height=1cm, font=\large\bfseries]
 \centering
 \caption{کارویژه‌های اصلیِ سه سطحِ حکمرانی}
 \label{tab:three-level-governance}
-\rowcolors{2}{BgLightBlue!30}{white}
+\rowcolors{2}{BgLightBlueX30}{white}
 \begin{tabularx}{\textwidth}{
 >{\bfseries\color{PrimaryDark}\raggedleft\arraybackslash}p{2.8cm}
 >{\raggedright\arraybackslash}X
@@ -810,7 +810,7 @@ minimum width=14cm, minimum height=1cm, font=\large\bfseries]
 \caption{پیشنهادِ تفصیلی برای تقسیمِ صلاحیت‌ها در نظامِ آینده‌ی ایران}
 \label{tab:competence-division-rebuilt}
 \small
-\rowcolors{2}{BgLightBlue!30}{white}
+\rowcolors{2}{BgLightBlueX30}{white}
 \begin{tabularx}{\linewidth}{
 >{\raggedright\arraybackslash}X
 >{\raggedright\arraybackslash}X
@@ -879,7 +879,7 @@ minimum width=14cm, minimum height=1cm, font=\large\bfseries]
   fund/.style={
     draw=PrimaryMid, fill=BgLightBlue, rounded corners=8pt,
     minimum width=4cm, minimum height=2cm, align=center,
-    font=\small\bfseries, text=PrimaryDark
+    fa node, font=\small\bfseries, text=PrimaryDark
   }
 ]
 \node[fund] (natrev) at (0,5) {\fa{درآمدهای ملی}\\\fa{(نفت، گاز، گمرک، مالیات سراسری)}};
@@ -892,28 +892,28 @@ minimum width=14cm, minimum height=1cm, font=\large\bfseries]
 \node[fund] (eq) at (5,-1) {\fa{صندوق عدالت سرزمینی}\\\fa{(مثلاً ۱۵\%)}};
 
 \node[draw=AccentGold, fill=BgLightGold, rounded corners=4pt,
-minimum width=5.5cm, align=center, font=\footnotesize, text=TextDark,
+minimum width=5.5cm, align=center, fa node, font=\footnotesize, text=TextDark,
 below=0.55cm of reg]
 (formula) {\fa{فرمولِ تخصیص = تابعی از جمعیت، وسعت،}\\ \fa{محرومیت، ظرفیت مالی و سطح توسعه}};
 
 \node[draw=SuccessGreen, fill=green!5, rounded corners=4pt,
-minimum width=5.1cm, align=center, font=\footnotesize, text=TextDark,
+minimum width=5.1cm, align=center, fa node, font=\footnotesize, text=TextDark,
 below=0.55cm of eq]
 (eqdetail) {\fa{اولویت برای مناطقِ دارای محرومیتِ}\\ \fa{تاریخی، مرزی و اقلیت‌نشین}};
 
-\draw[-{Stealth[length=6pt]}, thick, PrimaryMid] (natrev) -- (pool);
-\draw[-{Stealth[length=6pt]}, thick, PrimaryDark] (pool) -- (fed);
-\draw[-{Stealth[length=6pt]}, thick, AccentGold!90!black] (pool) -- (reg);
-\draw[-{Stealth[length=6pt]}, thick, SuccessGreen!90!black] (pool) -- (eq);
+\draw[-{Stealth[length=6pt]}, thick, draw=PrimaryMid] (natrev) -- (pool);
+\draw[-{Stealth[length=6pt]}, thick, draw=PrimaryDark] (pool) -- (fed);
+\draw[-{Stealth[length=6pt]}, thick, draw=AccentGold] (pool) -- (reg);
+\draw[-{Stealth[length=6pt]}, thick, draw=SuccessGreen] (pool) -- (eq);
 
-\draw[AccentGold, dashed, thick] (reg) -- (formula);
-\draw[SuccessGreen, dashed, thick] (eq) -- (eqdetail);
+\draw[draw=AccentGold, dashed, thick] (reg) -- (formula);
+\draw[draw=SuccessGreen, dashed, thick] (eq) -- (eqdetail);
 
-\node[fund, draw=WarningOrange, fill=WarningOrange!8] (ownrev) at (-5,-4)
+\node[fund, draw=WarningOrange, fill=WarningOrangeX8] (ownrev) at (-5,-4)
 {\fa{درآمدهای اختصاصیِ منطقه‌ای}\\\fa{(مالیات محلی، عوارض، خدمات)}};
 
-\draw[-{Stealth[length=6pt]}, thick, WarningOrange, dashed] (ownrev.east) -- ++(2,0)
-node[above, midway, font=\scriptsize\color{WarningOrange}] {\fa{مکملِ بودجه‌ی منطقه‌ای}};
+\draw[-{Stealth[length=6pt]}, thick, draw=WarningOrange, dashed] (ownrev.east) -- ++(2,0)
+node[above, midway, fa node, text=WarningOrange, font=\scriptsize] {\fa{مکملِ بودجه‌ی منطقه‌ای}};
 \end{tikzpicture}
 \caption{\fa{الگوی پیشنهادی برای نظام مالیِ چندسطحی و عدالت سرزمینی.}}
 \label{fig:fiscal-federalism-rebuilt}
@@ -923,7 +923,7 @@ node[above, midway, font=\scriptsize\color{WarningOrange}] {\fa{مکملِ بو�
 \centering
 \caption{اصول پیشنهادیِ فدرالیسم مالی / نظام مالیِ غیرمتمرکز}
 \label{tab:fiscal-principles}
-\rowcolors{2}{BgLightGold!40}{white}
+\rowcolors{2}{BgLightGoldX40}{white}
 \begin{tabularx}{\textwidth}{
 >{\bfseries\color{PrimaryDark}\raggedleft\arraybackslash}p{3.1cm}
 >{\raggedright\arraybackslash}X
@@ -1001,9 +1001,9 @@ node[above, midway, font=\scriptsize\color{WarningOrange}] {\fa{مکملِ بو�
 \centering
 \begin{tikzpicture}[
   layer/.style={
-    draw=#1, fill=#1!10, rounded corners=8pt,
+    draw=#1, fill=#1, fill opacity=0.10, rounded corners=8pt,
     minimum width=13cm, minimum height=2cm, align=center,
-    font=\small, text=TextDark
+    fa node, font=\small, text=TextDark
   }
 ]
 \node[layer=PrimaryDark] (l1) at (0,5) {
@@ -1021,10 +1021,10 @@ node[above, midway, font=\scriptsize\color{WarningOrange}] {\fa{مکملِ بو�
   \fa{انگلیسی یا زبان بین‌المللیِ دیگر به‌عنوان ابزارِ ارتباط و دانش جهانی}
 };
 
-\draw[PrimaryMid, thick, -{Stealth[length=5pt]}] (l1) -- (l2)
-node[midway, right, font=\footnotesize\color{PrimaryMid}] {\fa{همزیستی}};
-\draw[PrimaryMid, thick, -{Stealth[length=5pt]}] (l2) -- (l3)
-node[midway, right, font=\footnotesize\color{PrimaryMid}] {\fa{تکمیل}};
+\draw[draw=PrimaryMid, thick, -{Stealth[length=5pt]}] (l1) -- (l2)
+node[midway, right, fa node, text=PrimaryMid, font=\footnotesize] {\fa{همزیستی}};
+\draw[draw=PrimaryMid, thick, -{Stealth[length=5pt]}] (l2) -- (l3)
+node[midway, right, fa node, text=PrimaryMid, font=\footnotesize] {\fa{تکمیل}};
 \end{tikzpicture}
 \caption{\fa{مدلِ سه‌لایه‌ایِ سیاست زبانی برای ایرانِ آینده.}}
 \label{fig:language-model-rebuilt}
@@ -1034,7 +1034,7 @@ node[midway, right, font=\footnotesize\color{PrimaryMid}] {\fa{تکمیل}};
 \centering
 \caption{مقایسه‌ی سیاست زبانی: وضعیتِ فعلی و مدل پیشنهادی}
 \label{tab:language-compare-rebuilt}
-\rowcolors{2}{BgLightBlue!30}{white}
+\rowcolors{2}{BgLightBlueX30}{white}
 \begin{tabularx}{\textwidth}{
 >{\bfseries\color{PrimaryDark}\raggedleft\arraybackslash}p{2.7cm}
 >{\raggedright\arraybackslash}X
@@ -1108,12 +1108,12 @@ node[midway, right, font=\footnotesize\color{PrimaryMid}] {\fa{تکمیل}};
   chamber/.style={
     draw=PrimaryMid, fill=BgLightBlue, rounded corners=10pt,
     minimum width=5.7cm, minimum height=3.2cm, align=center,
-    font=\small, text=TextDark
+    fa node, font=\small, text=TextDark
   },
   joint/.style={
     draw=AccentGold, fill=BgLightGold, rounded corners=8pt,
     minimum width=4.1cm, minimum height=1.55cm, align=center,
-    font=\small\bfseries, text=PrimaryDark
+    fa node, font=\small\bfseries, text=PrimaryDark
   }
 ]
 \node[chamber] (m1) at (-4,0) {
@@ -1132,14 +1132,14 @@ node[midway, right, font=\footnotesize\color{PrimaryMid}] {\fa{تکمیل}};
 
 \node[joint] (jc) at (0,-3.5) {\fa{نشستِ مشترک / کمیسیون مصالحه}};
 
-\draw[PrimaryMid, thick, -{Stealth[length=5pt]}] (m1.south) -- ++(0,-0.8) -| (jc);
-\draw[AccentCopper, thick, -{Stealth[length=5pt]}] (m2.south) -- ++(0,-0.8) -| (jc);
+\draw[draw=PrimaryMid, thick, -{Stealth[length=5pt]}] (m1.south) -- ++(0,-0.8) -| (jc);
+\draw[draw=AccentCopper, thick, -{Stealth[length=5pt]}] (m2.south) -- ++(0,-0.8) -| (jc);
 
 \node[draw=SuccessGreen, fill=green!5, rounded corners=6pt,
 minimum width=3.0cm, minimum height=1.0cm, align=center,
-font=\small\bfseries, text=SuccessGreen] (law) at (0,-5.5)
+fa node, font=\small\bfseries, text=SuccessGreen] (law) at (0,-5.5)
 {\fa{قانون / تصمیمِ نهایی}};
-\draw[SuccessGreen, thick, -{Stealth[length=5pt]}] (jc) -- (law);
+\draw[draw=SuccessGreen, thick, -{Stealth[length=5pt]}] (jc) -- (law);
 \end{tikzpicture}
 \caption{\fa{الگوی پیشنهادیِ نمایندگیِ دوگانه در سطح ملی.}}
 \label{fig:bicameral-rebuilt}
@@ -1164,7 +1164,7 @@ font=\small\bfseries, text=SuccessGreen] (law) at (0,-5.5)
 \centering
 \caption{مکانیسم‌های قابل‌استفاده برای تضمینِ نمایندگی}
 \label{tab:representation-mechanisms-rebuilt}
-\rowcolors{2}{BgLightGold!40}{white}
+\rowcolors{2}{BgLightGoldX40}{white}
 \begin{tabularx}{\textwidth}{
 >{\bfseries\color{PrimaryDark}\raggedleft\arraybackslash}p{3.0cm}
 >{\raggedright\arraybackslash}X

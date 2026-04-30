@@ -49,6 +49,49 @@ footskip=1.2cm
 \definecolor{WarningOrange}{HTML}{E8913A}
 \definecolor{DangerRed}{HTML}{C0392B}
 
+% رنگ‌های مخلوط از پیش‌تعریف‌شده — برای پایداری در xepersian
+% (Color!N در RTL context ممکن است با فاصله parse شود)
+\colorlet{AccentCopperX14}{AccentCopper!14}
+\colorlet{AccentCopperX18}{AccentCopper!18}
+\colorlet{AccentCopperX90}{AccentCopper!90}
+\colorlet{AccentGoldX10}{AccentGold!10}
+\colorlet{AccentGoldX12}{AccentGold!12}
+\colorlet{AccentGoldX14}{AccentGold!14}
+\colorlet{AccentGoldX15}{AccentGold!15}
+\colorlet{AccentGoldX20}{AccentGold!20}
+\colorlet{AccentGoldX80}{AccentGold!80}
+\colorlet{AccentGoldX85}{AccentGold!85}
+\colorlet{AccentGoldX90}{AccentGold!90}
+\colorlet{BgLightBlueX20}{BgLightBlue!20}
+\colorlet{BgLightBlueX30}{BgLightBlue!30}
+\colorlet{BgLightBlueX35}{BgLightBlue!35}
+\colorlet{BgLightBlueX40}{BgLightBlue!40}
+\colorlet{BgLightGoldX35}{BgLightGold!35}
+\colorlet{BgLightGoldX40}{BgLightGold!40}
+\colorlet{BgLightGoldX45}{BgLightGold!45}
+\colorlet{BgLightGoldX50}{BgLightGold!50}
+\colorlet{DangerRedX55}{DangerRed!55}
+\colorlet{DangerRedX60}{DangerRed!60}
+\colorlet{PrimaryDarkX10}{PrimaryDark!10}
+\colorlet{PrimaryLightX12}{PrimaryLight!12}
+\colorlet{PrimaryLightX15}{PrimaryLight!15}
+\colorlet{PrimaryLightX90}{PrimaryLight!90}
+\colorlet{PrimaryMidX10}{PrimaryMid!10}
+\colorlet{PrimaryMidX40}{PrimaryMid!40}
+\colorlet{PrimaryMidX50}{PrimaryMid!50}
+\colorlet{PrimaryMidX60}{PrimaryMid!60}
+\colorlet{PrimaryMidX70}{PrimaryMid!70}
+\colorlet{SuccessGreenX10}{SuccessGreen!10}
+\colorlet{SuccessGreenX12}{SuccessGreen!12}
+\colorlet{SuccessGreenX60}{SuccessGreen!60}
+\colorlet{SuccessGreenX70}{SuccessGreen!70}
+\colorlet{SuccessGreenX90}{SuccessGreen!90}
+\colorlet{WarningOrangeX8}{WarningOrange!8}
+\colorlet{WarningOrangeX10}{WarningOrange!10}
+\colorlet{WarningOrangeX15}{WarningOrange!15}
+\colorlet{WarningOrangeX60}{WarningOrange!60}
+\colorlet{WarningOrangeX90}{WarningOrange!90}
+
 \pagecolor{BgCream}
 \color{TextDark}
 
@@ -80,7 +123,15 @@ footskip=1.2cm
   shapes.arrows
 }
 \usepackage{pgfplots}
-\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{polar}
+\pgfplotsset{
+  compat=1.18,
+  fa axis/.style={
+    tick label style={fa node, font=\small},
+    label style={fa node, font=\small},
+    legend style={fa node, font=\footnotesize},
+  }
+}
 
 % =============================================================
 %  ۵. جداول
@@ -147,6 +198,10 @@ footskip=1.2cm
 %  ۱۰‌الف. مرز شناورها (FloatBarrier)
 % =============================================================
 \usepackage[section]{placeins}
+\renewcommand{\topfraction}{0.85}
+\renewcommand{\bottomfraction}{0.85}
+\renewcommand{\textfraction}{0.1}
+\renewcommand{\floatpagefraction}{0.75}
 
 % =============================================================
 %  ۱۱. سرصفحه و ته‌صفحه
@@ -277,25 +332,34 @@ bibencoding=utf8
 % =============================================================
 %  ۲۱. استایل‌های TikZ
 % =============================================================
+% تنظیم جهت RTL برای نودهای tikz
 \tikzset{
+  fa node/.style={
+    execute at begin node=\setRTL,
+    align=center
+  },
+  en node/.style={
+    execute at begin node=\setLTR
+  },
   fanode/.style={
+    fa node,
     rounded corners=4pt,
-    align=center,
-    font=\small,
+    fa node, font=\small,
     text=TextDark,
     inner xsep=5pt,
     inner ysep=4pt
   },
   fanodebox/.style={
+    fa node,
     rounded corners=5pt,
-    align=center,
-    font=\small,
+    fa node, font=\small,
     text=TextDark,
     inner xsep=6pt,
     inner ysep=5pt
   },
   fatitle/.style={
-    font=\bfseries\color{PrimaryDark}
+    fa node,
+    fa node, text=PrimaryDark, font=\bfseries
   }
 }
 
@@ -315,7 +379,7 @@ bibencoding=utf8
 \newcommand{\important}[1]{%
   \tikz[baseline=(X.base)]
   \node[
-    fill=AccentGold!15,
+    fill=AccentGoldX15,
     rounded corners=2pt,
     inner xsep=4pt,
     inner ysep=1pt
@@ -329,9 +393,9 @@ bibencoding=utf8
   \par\vspace{8pt}
   \begin{center}
     \begin{tikzpicture}
-      \draw[AccentGold, thick] (-2.5,0) -- (-0.3,0);
+      \draw[draw=AccentGold, thick] (-2.5,0) -- (-0.3,0);
       \node[diamond, fill=AccentGold, minimum size=5pt, inner sep=0pt] at (0,0) {};
-      \draw[AccentGold, thick] (0.3,0) -- (2.5,0);
+      \draw[draw=AccentGold, thick] (0.3,0) -- (2.5,0);
     \end{tikzpicture}
   \end{center}
   \par\vspace{8pt}
@@ -344,14 +408,14 @@ bibencoding=utf8
   \clearpage
   \thispagestyle{empty}
   \begin{tikzpicture}[remember picture, overlay]
-    \fill[PrimaryDark]
+    \fill[fill=PrimaryDark]
     (current page.south west) rectangle (current page.north east);
     \node[text=AccentGold,
-      font=\fontsize{60}{68}\selectfont\bfseries]
+      fa node, font=\fontsize{60}{68}\selectfont\bfseries]
       at ([yshift=2cm]current page.center) {\fa{#1}};
-    \node[text=white, font=\LARGE]
+    \node[text=white, fa node, font=\LARGE]
       at ([yshift=-1cm]current page.center) {\fa{#2}};
-    \draw[AccentGold, line width=2pt]
+    \draw[draw=AccentGold, line width=2pt]
       ([yshift=0.3cm, xshift=-4cm]current page.center)
       --
       ([yshift=0.3cm, xshift=4cm]current page.center);
@@ -378,7 +442,7 @@ bibencoding=utf8
       rounded corners=3pt,
       inner xsep=8pt,
       inner ysep=2pt,
-      font=\footnotesize
+      fa node, font=\footnotesize
     ] {\thepage};
   \end{tikzpicture}
 }
@@ -391,6 +455,8 @@ bibencoding=utf8
 }
 
 % صفحه‌ی آغاز فصل
+\setlength{\headheight}{40pt}
+\addtolength{\topmargin}{-20pt}
 \fancypagestyle{plain}{%
   \fancyhf{}
   \fancyfoot[C]{%
@@ -401,7 +467,7 @@ bibencoding=utf8
         rounded corners=3pt,
         inner xsep=8pt,
         inner ysep=2pt,
-        font=\footnotesize
+        fa node, font=\footnotesize
       ] {\thepage};
     \end{tikzpicture}
   }
@@ -422,12 +488,12 @@ bibencoding=utf8
   \noindent
   \begin{tikzpicture}[remember picture,overlay]
     %%% نوار تیره‌ی بالای صفحه
-    \fill[PrimaryDark]
+    \fill[fill=PrimaryDark]
       (current page.north west)
       rectangle
       ([yshift=-5.6cm]current page.north east);
     %%% نوار طلایی باریک
-    \fill[AccentGold]
+    \fill[fill=AccentGold]
       ([yshift=-5.6cm]current page.north west)
       rectangle
       ([yshift=-5.85cm]current page.north east);
@@ -435,7 +501,7 @@ bibencoding=utf8
     \node[
       anchor=north east,
       text=AccentGold,
-      font=\bfseries\large,
+      fa node, font=\bfseries\large,
       inner sep=0pt
     ] at ([xshift=-1.5cm,yshift=-1.2cm]current page.north east)
       {فصل};
@@ -445,7 +511,7 @@ bibencoding=utf8
       fill=AccentGold,
       text=PrimaryDark,
       minimum size=1.8cm,
-      font=\bfseries\Large,
+      fa node, font=\bfseries\Large,
       inner sep=0pt
     ] at ([xshift=-1.8cm,yshift=-3.2cm]current page.north east)
       {\thechapter};
@@ -474,11 +540,11 @@ bibencoding=utf8
   \thispagestyle{plain}%
   \noindent
   \begin{tikzpicture}[remember picture,overlay]
-    \fill[PrimaryDark]
+    \fill[fill=PrimaryDark]
       (current page.north west)
       rectangle
       ([yshift=-4.5cm]current page.north east);
-    \fill[AccentGold]
+    \fill[fill=AccentGold]
       ([yshift=-4.5cm]current page.north west)
       rectangle
       ([yshift=-4.75cm]current page.north east);
@@ -618,7 +684,7 @@ bibencoding=utf8
   boxed title style={colback=AccentGold, rounded corners},
   arc=4pt,
   boxrule=0.8pt,
-  shadow={1.5mm}{-1.5mm}{0mm}{AccentGold!20},
+  shadow={1.5mm}{-1.5mm}{0mm}{AccentGoldX20},
   left=8pt,right=8pt,top=12pt,bottom=8pt
 }
 
@@ -634,7 +700,7 @@ bibencoding=utf8
   boxed title style={colback=PrimaryLight, rounded corners},
   arc=6pt,
   boxrule=0.5pt,
-  shadow={1.5mm}{-1.5mm}{0mm}{PrimaryLight!15},
+  shadow={1.5mm}{-1.5mm}{0mm}{PrimaryLightX15},
   left=8pt,right=8pt,top=14pt,bottom=8pt
 }
 

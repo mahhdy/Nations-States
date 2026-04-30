@@ -68,16 +68,16 @@
 \begin{figure}[htbp]
 \centering
 \begin{tikzpicture}[
-  every node/.style={font=\small},
+  every node/.style={fa node, font=\small},
   element/.style={
     draw=PrimaryMid, fill=BgLightBlue, rounded corners=8pt,
     minimum width=3.2cm, minimum height=1.4cm, align=center,
-    font=\small\bfseries, text=PrimaryDark,
+    fa node, font=\small\bfseries, text=PrimaryDark,
     drop shadow={shadow xshift=1.5pt, shadow yshift=-1.5pt, opacity=0.15}
   },
   center/.style={
     circle, draw=AccentGold, fill=BgLightGold, line width=2pt,
-    minimum size=2.8cm, align=center, font=\bfseries\large,
+    minimum size=2.8cm, align=center, fa node, font=\bfseries\large,
     text=PrimaryDark,
     drop shadow={shadow xshift=2pt, shadow yshift=-2pt, opacity=0.2}
   },
@@ -140,8 +140,8 @@
 \begin{figure}[htbp]
 \centering
 \begin{tikzpicture}[
-  venn/.style={draw=#1, fill=#1!15, line width=1pt},
-  label/.style={font=\small\bfseries}
+  venn/.style={draw=#1, fill=#1, fill opacity=0.15, line width=1pt},
+  label/.style={fa node, font=\small\bfseries}
 ]
   \begin{scope}[shift={(0,0)}]
     \filldraw[venn=PrimaryMid] (-1.2,0) circle (2.1cm);
@@ -150,11 +150,11 @@
     \node[label, text=PrimaryDark] at (-2.2,1.8) {ملت مدنی};
     \node[label, text=AccentCopper] at (2.2,1.8) {ملت قومی};
 
-    \node[align=center, font=\footnotesize, text width=2.6cm] at (-2.0,-0.1)
+    \node[align=center, fa node, font=\footnotesize, text width=2.6cm] at (-2.0,-0.1)
       {شهروندی\\قانون\\اراده‌ی سیاسی};
-    \node[align=center, font=\footnotesize, text width=2.6cm] at (2.0,-0.1)
+    \node[align=center, fa node, font=\footnotesize, text width=2.6cm] at (2.0,-0.1)
       {زبان\\تبار\\حافظه‌ی تاریخی};
-    \node[align=center, font=\footnotesize\bfseries, text=PrimaryDark] at (0,0)
+    \node[align=center, fa node, font=\footnotesize\bfseries, text=PrimaryDark] at (0,0)
       {بیشتر ملت‌های\\واقعی، ترکیبی‌اند};
   \end{scope}
 \end{tikzpicture}
@@ -192,7 +192,7 @@
 \centering
 \caption{تمایز مفهومی دولت، کشور، ملت، ملیت و قومیت}
 \label{tab:conceptual-distinction}
-\rowcolors{2}{BgLightBlue!30}{white}
+\rowcolors{2}{BgLightBlueX30}{white}
 \begin{tabularx}{\textwidth}{
 >{\bfseries\color{PrimaryDark}}r
 >{\raggedright\arraybackslash}X
@@ -257,15 +257,15 @@
 \centering
 \begin{tikzpicture}[
   axis/.style={->, thick, PrimaryDark},
-  labelstyle/.style={font=\small\bfseries\color{PrimaryDark}},
-  quad/.style={rounded corners=6pt, minimum width=5.2cm, minimum height=2.5cm, align=center, font=\small}
+  labelstyle/.style={fa node, text=PrimaryDark, font=\small\bfseries},
+  quad/.style={rounded corners=6pt, minimum width=5.2cm, minimum height=2.5cm, align=center, fa node, font=\small}
 ]
   \draw[axis] (0,0) -- (10,0) node[below left=2pt and 6pt, labelstyle] {ظرفیت};
   \draw[axis] (0,0) -- (0,8) node[above right=2pt and 2pt, labelstyle] {مشروعیت};
 
   \node[quad, draw=DangerRed, fill=red!5] at (2.5,2)
     {ظرفیت پایین\\مشروعیت پایین\\\textcolor{DangerRed}{دولت شکننده}};
-  \node[quad, draw=WarningOrange, fill=WarningOrange!10] at (7.5,2)
+  \node[quad, draw=WarningOrange, fill=WarningOrangeX10] at (7.5,2)
     {ظرفیت بالا\\مشروعیت پایین\\\textcolor{WarningOrange}{دولت اقتدارگرا}};
   \node[quad, draw=AccentGold, fill=BgLightGold] at (2.5,6)
     {ظرفیت پایین\\مشروعیت بالا\\\textcolor{AccentCopper}{دولت محبوب اما ناتوان}};
@@ -292,7 +292,7 @@
 \centering
 \caption{تمایز میان دولت‌سازی، ملت‌سازی و رژیم‌سازی}
 \label{tab:state-nation-regime}
-\rowcolors{2}{BgLightGold!40}{white}
+\rowcolors{2}{BgLightGoldX40}{white}
 \begin{tabularx}{\textwidth}{
 >{\bfseries\color{PrimaryDark}}r
 >{\raggedright\arraybackslash}X
@@ -323,7 +323,7 @@
   box/.style={
     draw=PrimaryMid, fill=BgLightBlue, rounded corners=8pt,
     minimum width=3.8cm, minimum height=1.5cm, align=center,
-    font=\small\bfseries, text=PrimaryDark
+    fa node, font=\small\bfseries, text=PrimaryDark
   },
   arrow/.style={-{Stealth[length=5pt]}, thick, AccentGold}
 ]
@@ -333,7 +333,7 @@
 
   \draw[arrow] (s) -- (n);
   \draw[arrow] (n) -- (r);
-  \draw[PrimaryDark, dashed, thick, -{Stealth[length=4pt]}] (r.south) to[bend right=20] node[below, font=\scriptsize] {بازخورد} (s.south);
+  \draw[draw=PrimaryDark, dashed, thick, -{Stealth[length=4pt]}] (r.south) to[bend right=20] node[below, fa node, font=\scriptsize] {بازخورد} (s.south);
 \end{tikzpicture}
 \caption{رابطه‌ی تحلیلی میان دولت‌سازی، ملت‌سازی و رژیم‌سازی}
 \label{fig:state-nation-regime-cycle}
@@ -349,7 +349,7 @@
 \centering
 \caption{خانواده‌های اصلی نظریه‌های شکل‌گیری دولت}
 \label{tab:state-formation-theories}
-\rowcolors{2}{BgLightBlue!40}{white}
+\rowcolors{2}{BgLightBlueX40}{white}
 \begin{tabularx}{\textwidth}{>{\bfseries\color{PrimaryDark}}r X >{\small\itshape\color{TextMid}}r}
 \toprule
 \rowcolor{PrimaryDark}
@@ -428,7 +428,7 @@
   block/.style={
     rectangle, rounded corners=6pt, draw=PrimaryMid, fill=BgLightBlue,
     minimum height=1cm, minimum width=2.8cm, align=center,
-    font=\small\bfseries, text=PrimaryDark
+    fa node, font=\small\bfseries, text=PrimaryDark
   },
   arrow/.style={-{Stealth[length=5pt]}, thick, PrimaryDark}
 ]
@@ -442,8 +442,8 @@
   \draw[arrow] (extract) -- (bureau);
   \draw[arrow] (bureau) -- (army);
   \draw[arrow] (army) -- (state);
-  \draw[arrow, dashed, AccentCopper] (state) -- (war)
-    node[midway, left, font=\footnotesize\color{AccentCopper}] {بازخورد};
+  \draw[arrow, dashed, draw=AccentCopper] (state) -- (war)
+    node[midway, left, fa node, text=AccentCopper, font=\footnotesize] {بازخورد};
 \end{tikzpicture}
 \caption{چرخه‌ی تیلی: جنگ، استخراج و دولت‌سازی}
 \label{fig:tilly-cycle}
@@ -480,7 +480,7 @@
 \centering
 \caption{سنخ‌شناسی تحلیلی دولت‌ها}
 \label{tab:state-types}
-\rowcolors{2}{BgLightGold!40}{white}
+\rowcolors{2}{BgLightGoldX40}{white}
 \begin{tabularx}{\textwidth}{
 >{\bfseries\color{PrimaryDark}}r
 >{\raggedright\arraybackslash}X
@@ -518,9 +518,9 @@
 \centering
 \begin{tikzpicture}[
   typebox/.style={
-    draw=#1, fill=#1!10, rounded corners=7pt,
+    draw=#1, fill=#1, fill opacity=0.10, rounded corners=7pt,
     minimum width=4.1cm, minimum height=1.4cm,
-    align=center, font=\footnotesize\bfseries, text=TextDark
+    align=center, fa node, font=\footnotesize\bfseries, text=TextDark
   }
 ]
 \node[typebox=PrimaryMid] at (0,4) {دولت متمرکز};
@@ -531,8 +531,8 @@
 \node[typebox=DangerRed] at (5,1.8) {دولت شکننده};
 \node[typebox=SuccessGreen] at (10,1.8) {دولت توسعه‌گرا};
 
-\draw[PrimaryDark, dashed, rounded corners=10pt] (-2,0.7) rectangle (12,5);
-\node[above right, font=\small\bfseries\color{PrimaryDark}] at (-2,5)
+\draw[draw=PrimaryDark, dashed, rounded corners=10pt] (-2,0.7) rectangle (12,5);
+\node[above right, fa node, text=PrimaryDark, font=\small\bfseries] at (-2,5)
 {سنخ‌های تحلیلی دولت};
 \end{tikzpicture}
 \caption{سنخ‌های تحلیلی دولت در سیاست تطبیقی}
@@ -553,14 +553,14 @@
   timenode/.style={
     draw=PrimaryMid, fill=BgLightBlue, rounded corners=4pt,
     minimum width=2.5cm, minimum height=0.8cm,
-    font=\footnotesize\bfseries, text=PrimaryDark, align=center
+    fa node, font=\footnotesize\bfseries, text=PrimaryDark, align=center
   },
   yearnode/.style={
     fill=AccentGold, text=PrimaryDark, rounded corners=2pt,
-    font=\footnotesize\bfseries, inner sep=3pt
+    fa node, font=\footnotesize\bfseries, inner sep=3pt
   }
 ]
-  \draw[PrimaryMid, line width=2pt] (0,0) -- (14,0);
+  \draw[draw=PrimaryMid, line width=2pt] (0,0) -- (14,0);
 
   \foreach \x/\year/\event in {
     1/1648/وستفالی,
@@ -571,7 +571,7 @@
   }{
     \node[yearnode] at (\x, 0.5) {\year};
     \node[timenode, above=0.8cm] at (\x, 0.5) {\event};
-    \draw[PrimaryMid, thick] (\x, 0) -- (\x, 0.35);
+    \draw[draw=PrimaryMid, thick] (\x, 0) -- (\x, 0.35);
   }
 \end{tikzpicture}
 \caption{خط زمانی نمادین تحول نظم دولت‌ها در اروپا}
@@ -605,7 +605,7 @@
 \centering
 \caption{مقایسه‌ی بسیار فشرده‌ی مسیرهای دولت‌سازی در مناطق مختلف}
 \label{tab:regional-pathways}
-\rowcolors{2}{BgLightBlue!30}{white}
+\rowcolors{2}{BgLightBlueX30}{white}
 \begin{tabularx}{\textwidth}{
 >{\bfseries\color{PrimaryDark}}r
 >{\raggedright\arraybackslash}X
@@ -650,7 +650,7 @@
 \centering
 \caption{الگوهای کلی نسبت دولت و تنوع}
 \label{tab:state-diversity-patterns}
-\rowcolors{2}{BgLightBlue!30}{white}
+\rowcolors{2}{BgLightBlueX30}{white}
 \begin{tabularx}{\textwidth}{
 >{\bfseries\color{PrimaryDark}}r
 >{\raggedright\arraybackslash}X
@@ -682,9 +682,9 @@
 \centering
 \begin{tikzpicture}[
   statebox/.style={
-    draw=#1, fill=#1!10, rounded corners=8pt,
+    draw=#1, fill=#1, fill opacity=0.10, rounded corners=8pt,
     minimum width=3.2cm, minimum height=1.4cm, align=center,
-    font=\footnotesize\bfseries, text=TextDark
+    fa node, font=\footnotesize\bfseries, text=TextDark
   },
   flow/.style={-{Stealth[length=5pt]}, thick, PrimaryMid}
 ]
@@ -697,8 +697,8 @@
   \draw[flow] (b) -- (c);
   \draw[flow] (c) -- (d);
 
-  \node[below=0.6cm of a, font=\scriptsize\color{TextMid}] {پذیرش کمِ تنوع};
-  \node[below=0.6cm of d, font=\scriptsize\color{TextMid}] {پذیرش بیشترِ تنوع};
+  \node[below=0.6cm of a, fa node, text=TextMid, font=\scriptsize] {پذیرش کمِ تنوع};
+  \node[below=0.6cm of d, fa node, text=TextMid, font=\scriptsize] {پذیرش بیشترِ تنوع};
 \end{tikzpicture}
 \caption{طیف واکنش دولت‌ها به تنوع اجتماعی}
 \label{fig:diversity-spectrum}
@@ -724,12 +724,12 @@
 \begin{tikzpicture}[
   main/.style={
     circle, draw=PrimaryDark, fill=PrimaryDark, text=white,
-    minimum size=2.8cm, align=center, font=\bfseries
+    minimum size=2.8cm, align=center, fa node, font=\bfseries
   },
   side/.style={
     draw=AccentGold, fill=BgLightGold, rounded corners=8pt,
     minimum width=3.8cm, minimum height=1.4cm, align=center,
-    font=\small\bfseries, text=PrimaryDark
+    fa node, font=\small\bfseries, text=PrimaryDark
   },
   arrow/.style={-{Stealth[length=5pt]}, thick, AccentCopper}
 ]
@@ -763,7 +763,7 @@
 \centering
 \caption{حوزه‌های مرتبط با مطالعه‌ی دولت‌سازی و مدیریت تنوع}
 \label{tab:subfields}
-\rowcolors{2}{BgLightGold!50}{white}
+\rowcolors{2}{BgLightGoldX50}{white}
 \begin{tabularx}{\textwidth}{>{\bfseries\color{PrimaryDark}}r X}
 \toprule
 \rowcolor{PrimaryDark}

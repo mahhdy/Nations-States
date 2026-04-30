@@ -40,9 +40,9 @@
 \centering
 \begin{tikzpicture}[
   levelbox/.style={
-    draw=#1, fill=#1!10, rounded corners=8pt,
+    draw=#1, fill=#1, fill opacity=0.10, rounded corners=8pt,
     minimum width=4cm, minimum height=1.7cm, align=center,
-    font=\small\bfseries, text=TextDark,
+    fa node, font=\small\bfseries, text=TextDark,
     drop shadow={opacity=0.1}
   },
   arr/.style={-{Stealth[length=5pt]}, thick, PrimaryMid}
@@ -54,7 +54,7 @@
   \draw[arr] (a) -- (b);
   \draw[arr] (b) -- (c);
 
-  \node[below=0.8cm of b, align=center, font=\footnotesize\color{TextMid}, text width=11cm]
+  \node[below=0.8cm of b, align=center, fa node, text=TextMid, font=\footnotesize, text width=11cm]
   {تحلیل رابطه‌ی دولت، ملت و قومیت تنها زمانی کامل است که این سه سطح به‌صورت هم‌زمان دیده شوند.};
 \end{tikzpicture}
 \caption{سه سطح تحلیل در رابطه‌ی دولت، ملت و قومیت}
@@ -86,7 +86,7 @@
 \centering
 \caption{چهار سنت نظری در فهم رابطه‌ی دولت، ملت و قومیت}
 \label{tab:four-traditions}
-\rowcolors{2}{BgLightBlue!30}{white}
+\rowcolors{2}{BgLightBlueX30}{white}
 \begin{tabularx}{\textwidth}{
 >{\bfseries\color{PrimaryDark}}r
 >{\raggedright\arraybackslash}X
@@ -141,9 +141,9 @@
 \centering
 \begin{tikzpicture}[
   box/.style={
-    draw=#1, fill=#1!10, rounded corners=8pt,
+    draw=#1, fill=#1, fill opacity=0.10, rounded corners=8pt,
     minimum width=3.4cm, minimum height=1.6cm,
-    align=center, font=\small\bfseries, text=TextDark
+    align=center, fa node, font=\small\bfseries, text=TextDark
   }
 ]
   \node[box=PrimaryDark] at (0,3) {دولت-ملت\\\footnotesize (هم‌پوشانی نسبی)};
@@ -177,16 +177,16 @@
 \begin{tikzpicture}[
   scale=0.9, transform shape,
   box/.style={
-    draw=#1, fill=#1!8, rounded corners=6pt,
+    draw=#1, fill=#1, fill opacity=0.08, rounded corners=6pt,
     minimum width=3cm, minimum height=1.8cm,
-    align=center, font=\small\bfseries, text=#1!80!black
+    align=center, fa node, font=\small\bfseries, text=#1
   }
 ]
-  \draw[-{Stealth[length=8pt]}, line width=3pt, PrimaryMid!50]
+  \draw[-{Stealth[length=8pt]}, line width=3pt, draw=PrimaryMidX50]
     (-7,-3.8) -- (7,-3.8)
-    node[above, font=\footnotesize\color{PrimaryDark}] {پذیرش بیشترِ تنوع};
+    node[above, fa node, text=PrimaryDark, font=\footnotesize] {پذیرش بیشترِ تنوع};
 
-  \node[font=\footnotesize\color{DangerRed}, above] at (-7,-3.8)
+  \node[fa node, text=DangerRed, font=\footnotesize, above] at (-7,-3.8)
     {حذف/انکار};
 
   \node[box=DangerRed] at (-5.5,0)
@@ -221,7 +221,7 @@
 \centering
 \caption{چهار بُعد تحلیلی برای مقایسه‌ی الگوهای رابطه‌ی دولت و تنوع}
 \label{tab:four-dimensions}
-\rowcolors{2}{BgLightGold!40}{white}
+\rowcolors{2}{BgLightGoldX40}{white}
 \begin{tabularx}{\textwidth}{
 >{\bfseries\color{PrimaryDark}}r
 >{\raggedright\arraybackslash}X
@@ -268,12 +268,12 @@
 \begin{tikzpicture}[
   center/.style={
     circle, draw=PrimaryDark, fill=PrimaryDark, text=white,
-    minimum size=3cm, align=center, font=\bfseries
+    minimum size=3cm, align=center, fa node, font=\bfseries
   },
   side/.style={
     draw=AccentGold, fill=BgLightGold, rounded corners=8pt,
     minimum width=4.2cm, minimum height=1.6cm, align=center,
-    font=\small\bfseries, text=PrimaryDark
+    fa node, font=\small\bfseries, text=PrimaryDark
   },
   arrow/.style={-{Stealth[length=5pt]}, thick, AccentCopper}
 ]
@@ -289,7 +289,7 @@
   \draw[arrow] (d) -- (c);
   \draw[arrow] (e) -- (c);
 
-  \node[below=0.2cm of c, font=\scriptsize\color{TextMid}, yshift=-1.4cm]
+  \node[below=0.2cm of c, fa node, text=TextMid, font=\scriptsize, yshift=-1.4cm]
   {ثبات یا تعارض، مشروعیت یا بحران، هم‌بستگی یا واگرایی};
 \end{tikzpicture}
 \caption{چارچوب نظری تلفیقی کتاب برای تحلیل رابطه‌ی دولت، ملت و قومیت}

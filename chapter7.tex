@@ -52,9 +52,9 @@
 \centering
 \begin{tikzpicture}[
   box/.style={
-    draw=#1, fill=#1!10, rounded corners=8pt,
+    draw=#1, fill=#1, fill opacity=0.10, rounded corners=8pt,
     minimum width=3.6cm, minimum height=1.5cm,
-    align=center, font=\small\bfseries, text=TextDark
+    align=center, fa node, font=\small\bfseries, text=TextDark
   },
   arr/.style={-{Stealth[length=5pt]}, thick, PrimaryMid}
 ]
@@ -65,7 +65,7 @@
 \draw[arr] (crisis) -- (design);
 \draw[arr] (design) -- (outcome);
 
-\node[font=\small\color{TextMid}, align=center] at (5.1,1.5)
+\node[fa node, text=TextMid, font=\small, align=center] at (5.1,1.5)
 {در شرایط بحران، طراحی نهادی\\هم‌زمان \textbf{ضروری} و \textbf{پرخطر} است};
 \end{tikzpicture}
 \caption{منطق کلیِ تقسیم قدرت در شرایط بحران}
@@ -120,7 +120,7 @@
 \centering
 \caption{قالب تحلیلی فصل هفتم}
 \label{tab:chapter7-framework}
-\rowcolors{2}{BgLightBlue!30}{white}
+\rowcolors{2}{BgLightBlueX30}{white}
 \begin{tabularx}{\textwidth}{
 >{\bfseries\color{PrimaryDark}}r
 X
@@ -212,9 +212,9 @@ X
 \centering
 \begin{tikzpicture}[
   box/.style={
-    draw=#1, fill=#1!10, rounded corners=8pt,
+    draw=#1, fill=#1, fill opacity=0.10, rounded corners=8pt,
     minimum width=3.8cm, minimum height=1.4cm,
-    align=center, font=\small\bfseries, text=TextDark
+    align=center, fa node, font=\small\bfseries, text=TextDark
   },
   arr/.style={-{Stealth[length=5pt]}, thick, PrimaryMid}
 ]
@@ -247,7 +247,7 @@ X
 \centering
 \caption{ابزارهای اصلی تقسیم قدرت در بلژیک}
 \label{tab:belgium-tools}
-\rowcolors{2}{BgLightGold!40}{white}
+\rowcolors{2}{BgLightGoldX40}{white}
 \begin{tabularx}{\textwidth}{
 >{\bfseries\color{PrimaryDark}}r
 X
@@ -377,9 +377,9 @@ X
 \centering
 \begin{tikzpicture}[
   box/.style={
-    draw=#1, fill=#1!10, rounded corners=8pt,
+    draw=#1, fill=#1, fill opacity=0.10, rounded corners=8pt,
     minimum width=3.9cm, minimum height=1.45cm,
-    align=center, font=\small\bfseries, text=TextDark
+    align=center, fa node, font=\small\bfseries, text=TextDark
   },
   arr/.style={-{Stealth[length=5pt]}, thick, PrimaryMid}
 ]
@@ -412,7 +412,7 @@ X
 \centering
 \caption{ابزارها و چالش‌های اصلی نظم جدید عراق}
 \label{tab:iraq-tools-challenges}
-\rowcolors{2}{BgLightBlue!30}{white}
+\rowcolors{2}{BgLightBlueX30}{white}
 \begin{tabularx}{\textwidth}{
 >{\bfseries\color{PrimaryDark}}r
 X
@@ -519,9 +519,9 @@ X
 \centering
 \begin{tikzpicture}[
   box/.style={
-    draw=#1, fill=#1!10, rounded corners=8pt,
+    draw=#1, fill=#1, fill opacity=0.10, rounded corners=8pt,
     minimum width=4.1cm, minimum height=1.5cm,
-    align=center, font=\small\bfseries, text=TextDark
+    align=center, fa node, font=\small\bfseries, text=TextDark
   },
   arr/.style={-{Stealth[length=5pt]}, thick, PrimaryMid}
 ]
@@ -648,9 +648,9 @@ X
 \centering
 \begin{tikzpicture}[
   box/.style={
-    draw=#1, fill=#1!10, rounded corners=8pt,
+    draw=#1, fill=#1, fill opacity=0.10, rounded corners=8pt,
     minimum width=4cm, minimum height=1.45cm,
-    align=center, font=\small\bfseries, text=TextDark
+    align=center, fa node, font=\small\bfseries, text=TextDark
   },
   arr/.style={-{Stealth[length=5pt]}, thick, PrimaryMid}
 ]
@@ -683,7 +683,7 @@ X
 \centering
 \caption{ویژگی‌های محوری نظم پساجنگ بوسنی و هرزگوین}
 \label{tab:bosnia-features}
-\rowcolors{2}{BgLightGold!40}{white}
+\rowcolors{2}{BgLightGoldX40}{white}
 \begin{tabularx}{\textwidth}{
 >{\bfseries\color{PrimaryDark}}r
 X
@@ -746,7 +746,7 @@ X
 \centering
 \caption{مقایسه‌ی تطبیقی بلژیک، عراق، اتیوپی و بوسنی و هرزگوین}
 \label{tab:compare-belgium-iraq-ethiopia-bosnia}
-\rowcolors{2}{BgLightBlue!30}{white}
+\rowcolors{2}{BgLightBlueX30}{white}
 \begin{tabularx}{\textwidth}{
 >{\bfseries\color{PrimaryDark}}r
 >{\raggedright\arraybackslash}X
@@ -823,28 +823,28 @@ X
   axis line style={PrimaryDark},
   tick label style={color=TextDark}
 ]
-\addplot[fill=PrimaryMid!60] coordinates {
+\addplot[fill=PrimaryMidX60] coordinates {
   ({کاهش خشونت},8)
   ({کارآمدی دولت},6)
   ({شناسایی تنوع},8)
   ({انعطاف نهادی},8)
   ({خطر انجماد شکاف},7)
 };
-\addplot[fill=AccentGold!80] coordinates {
+\addplot[fill=AccentGoldX80] coordinates {
   ({کاهش خشونت},5)
   ({کارآمدی دولت},4)
   ({شناسایی تنوع},7)
   ({انعطاف نهادی},5)
   ({خطر انجماد شکاف},8)
 };
-\addplot[fill=SuccessGreen!60] coordinates {
+\addplot[fill=SuccessGreenX60] coordinates {
   ({کاهش خشونت},4)
   ({کارآمدی دولت},5)
   ({شناسایی تنوع},8)
   ({انعطاف نهادی},4)
   ({خطر انجماد شکاف},8)
 };
-\addplot[fill=DangerRed!55] coordinates {
+\addplot[fill=DangerRedX55] coordinates {
   ({کاهش خشونت},8)
   ({کارآمدی دولت},3)
   ({شناسایی تنوع},7)

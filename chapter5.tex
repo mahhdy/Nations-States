@@ -37,9 +37,9 @@
 \centering
 \begin{tikzpicture}[
   casebox/.style={
-    draw=#1, fill=#1!10, rounded corners=8pt,
+    draw=#1, fill=#1, fill opacity=0.10, rounded corners=8pt,
     minimum width=4cm, minimum height=2cm, align=center,
-    font=\small\bfseries, text=TextDark,
+    fa node, font=\small\bfseries, text=TextDark,
     drop shadow={opacity=0.1}
   }
 ]
@@ -47,8 +47,8 @@
   \node[casebox=SuccessGreen] (swiss) at (5.2,0) {سوئیس\\[4pt]\footnotesize فدرالیسم تاریخی\\اجماع و دموکراسی مستقیم};
   \node[casebox=AccentGold] (canada) at (10.4,0) {کانادا\\[4pt]\footnotesize فدرالیسم چندملیتی\\دوزبانگی و کبک};
 
-  \draw[PrimaryDark, dashed, rounded corners=8pt] (-2,-1.6) rectangle (12.4,1.6);
-  \node[above right, font=\small\bfseries\color{PrimaryDark}] at (-2,1.6)
+  \draw[draw=PrimaryDark, dashed, rounded corners=8pt] (-2,-1.6) rectangle (12.4,1.6);
+  \node[above right, fa node, text=PrimaryDark, font=\small\bfseries] at (-2,1.6)
   {سه مسیر متفاوتِ فدرالیسمِ نسبتاً موفق};
 \end{tikzpicture}
 \caption{سه مسیر متفاوتِ فدرالیسم در جوامع متنوع}
@@ -76,7 +76,7 @@
 \centering
 \caption{قالب مقایسه‌ای مطالعات موردی در این فصل}
 \label{tab:case-template}
-\rowcolors{2}{BgLightBlue!30}{white}
+\rowcolors{2}{BgLightBlueX30}{white}
 \begin{tabularx}{\textwidth}{
 >{\bfseries\color{PrimaryDark}}r
 >{\raggedright\arraybackslash}X
@@ -157,12 +157,12 @@
   level/.style={
     draw=PrimaryMid, fill=BgLightBlue, rounded corners=6pt,
     minimum width=5cm, minimum height=1.4cm, align=center,
-    font=\small\bfseries, text=PrimaryDark
+    fa node, font=\small\bfseries, text=PrimaryDark
   },
   sublevel/.style={
     draw=AccentGold, fill=BgLightGold, rounded corners=4pt,
     minimum width=4cm, minimum height=1cm, align=center,
-    font=\footnotesize, text=PrimaryDark
+    fa node, font=\footnotesize, text=PrimaryDark
   },
   arr/.style={-{Stealth[length=5pt]}, thick, PrimaryMid}
 ]
@@ -171,17 +171,17 @@
   \node[level, below=1.5cm of state] (local) {حکومت‌های محلی\\(پنچایات و شهرداری‌ها)};
 
   \draw[arr] (fed) -- (state)
-    node[midway, right, font=\footnotesize\color{TextMid}] {فهرست اتحادی، ایالتی و مشترک};
+    node[midway, right, fa node, text=TextMid, font=\footnotesize] {فهرست اتحادی، ایالتی و مشترک};
   \draw[arr] (state) -- (local)
-    node[midway, right, font=\footnotesize\color{TextMid}] {اصلاحیه‌های ۷۳ و ۷۴};
+    node[midway, right, fa node, text=TextMid, font=\footnotesize] {اصلاحیه‌های ۷۳ و ۷۴};
 
   \node[sublevel, right=2.7cm of fed] (supreme) {دادگاه عالی};
   \node[sublevel, right=2.7cm of state] (comm) {کمیسیون‌های\\زبانی/اجتماعی};
   \node[sublevel, left=2.7cm of state] (gov) {فرمانداران\\(منصوب مرکز)};
 
-  \draw[AccentGold, thick, dashed] (fed) -- (supreme);
-  \draw[AccentGold, thick, dashed] (state) -- (comm);
-  \draw[AccentGold, thick, dashed] (state) -- (gov);
+  \draw[draw=AccentGold, thick, dashed] (fed) -- (supreme);
+  \draw[draw=AccentGold, thick, dashed] (state) -- (comm);
+  \draw[draw=AccentGold, thick, dashed] (state) -- (gov);
 \end{tikzpicture}
 \caption{نمایی ساده‌شده از ساختار فدرال هند}
 \label{fig:india-federal}
@@ -200,7 +200,7 @@
 \centering
 \caption{ابزارهای کلیدی مدیریت تنوع در هندوستان}
 \label{tab:india-tools}
-\rowcolors{2}{BgLightGold!40}{white}
+\rowcolors{2}{BgLightGoldX40}{white}
 \begin{tabularx}{\textwidth}{>{\bfseries\color{PrimaryDark}}r X l}
 \toprule
 \rowcolor{PrimaryDark}
@@ -336,9 +336,9 @@
 \centering
 \begin{tikzpicture}[
   box/.style={
-    draw=#1, fill=#1!10, rounded corners=8pt,
+    draw=#1, fill=#1, fill opacity=0.10, rounded corners=8pt,
     minimum width=4cm, minimum height=1.5cm, align=center,
-    font=\small\bfseries, text=TextDark
+    fa node, font=\small\bfseries, text=TextDark
   },
   arr/.style={-{Stealth[length=5pt]}, thick, PrimaryMid}
 ]
@@ -460,9 +460,9 @@
 \centering
 \begin{tikzpicture}[
   box/.style={
-    draw=#1, fill=#1!10, rounded corners=8pt,
+    draw=#1, fill=#1, fill opacity=0.10, rounded corners=8pt,
     minimum width=4cm, minimum height=1.5cm, align=center,
-    font=\small\bfseries, text=TextDark
+    fa node, font=\small\bfseries, text=TextDark
   },
   arr/.style={-{Stealth[length=5pt]}, thick, PrimaryMid}
 ]
@@ -549,7 +549,7 @@
 \centering
 \caption{مقایسه‌ی تطبیقی هند، سوئیس و کانادا}
 \label{tab:compare-india-swiss-canada}
-\rowcolors{2}{BgLightBlue!30}{white}
+\rowcolors{2}{BgLightBlueX30}{white}
 \begin{tabularx}{\textwidth}{
 >{\bfseries\color{PrimaryDark}}r
 >{\raggedright\arraybackslash}X
@@ -619,21 +619,21 @@
   axis line style={PrimaryDark},
   tick label style={color=TextDark}
 ]
-  \addplot[fill=PrimaryMid!60] coordinates {
+  \addplot[fill=PrimaryMidX60] coordinates {
     ({ثبات},7)
     ({شناسایی تنوع},8)
     ({انعطاف نهادی},9)
     ({عدالت زبانی},8)
     ({قابلیت انتقال},8)
   };
-  \addplot[fill=SuccessGreen!60] coordinates {
+  \addplot[fill=SuccessGreenX60] coordinates {
     ({ثبات},9)
     ({شناسایی تنوع},8)
     ({انعطاف نهادی},7)
     ({عدالت زبانی},9)
     ({قابلیت انتقال},4)
   };
-  \addplot[fill=AccentGold!80] coordinates {
+  \addplot[fill=AccentGoldX80] coordinates {
     ({ثبات},8)
     ({شناسایی تنوع},8)
     ({انعطاف نهادی},8)

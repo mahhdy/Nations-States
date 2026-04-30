@@ -57,7 +57,7 @@
 \centering
 \caption{سه گره‌ی اصلی در مدیریت تنوع در ایران}
 \label{tab:three-knots}
-\rowcolors{2}{BgLightBlue!30}{white}
+\rowcolors{2}{BgLightBlueX30}{white}
 \begin{tabularx}{\textwidth}{
 >{\bfseries\color{PrimaryDark}}r
 >{\raggedright\arraybackslash}X
@@ -157,7 +157,7 @@
 \centering
 \caption{سناریوهای بدیل برای اصلاح رابطه‌ی مرکز و مناطق}
 \label{tab:alternative-scenarios}
-\rowcolors{2}{BgLightGold!40}{white}
+\rowcolors{2}{BgLightGoldX40}{white}
 \begin{tabularx}{\textwidth}{
 >{\bfseries\color{PrimaryDark}}r
 >{\raggedright\arraybackslash}X
@@ -204,7 +204,7 @@
 \centering
 \caption{معیارهای ارزیابی مدل نهادی مناسب برای ایران}
 \label{tab:evaluation-criteria}
-\rowcolors{2}{BgLightBlue!30}{white}
+\rowcolors{2}{BgLightBlueX30}{white}
 \begin{tabularx}{\textwidth}{
 >{\bfseries\color{PrimaryDark}}r
 >{\raggedright\arraybackslash}X
@@ -257,13 +257,13 @@
   node distance=1cm,
   box/.style={
     draw=PrimaryMid, fill=BgLightBlue, rounded corners=6pt,
-    minimum width=4cm, minimum height=1.6cm, align=center, font=\small
+    minimum width=4cm, minimum height=1.6cm, align=center, fa node, font=\small
   },
   arrow/.style={-{Stealth[length=5pt]}, thick, AccentGold}
 ]
-\node[box, fill=WarningOrange!10, draw=WarningOrange] (a) at (0,0) {مرحله‌ی اول\\اعتمادسازی و رفع تبعیض};
-\node[box, fill=AccentGold!15, draw=AccentGold] (b) at (5,0) {مرحله‌ی دوم\\تمرکززدایی ساختاری};
-\node[box, fill=SuccessGreen!10, draw=SuccessGreen] (c) at (10,0) {مرحله‌ی سوم\\نهادسازی قانون اساسی};
+\node[box, fill=WarningOrangeX10, draw=WarningOrange] (a) at (0,0) {مرحله‌ی اول\\اعتمادسازی و رفع تبعیض};
+\node[box, fill=AccentGoldX15, draw=AccentGold] (b) at (5,0) {مرحله‌ی دوم\\تمرکززدایی ساختاری};
+\node[box, fill=SuccessGreenX10, draw=SuccessGreen] (c) at (10,0) {مرحله‌ی سوم\\نهادسازی قانون اساسی};
 
 \draw[arrow] (a) -- (b);
 \draw[arrow] (b) -- (c);
@@ -280,7 +280,7 @@
 \centering
 \begin{tikzpicture}[
   mindmap, grow cyclic,
-  every node/.style={concept, font=\footnotesize\bfseries},
+  every node/.style={concept, fa node, font=\footnotesize\bfseries},
   concept color=PrimaryDark,
   root concept/.append style={
     concept color=PrimaryDark, fill=PrimaryDark, text=white,

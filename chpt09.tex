@@ -48,19 +48,19 @@
   inst/.style={
     draw=PrimaryMid, fill=BgLightBlue, rounded corners=8pt,
     minimum width=4cm, minimum height=1.8cm, align=center,
-    font=\small\bfseries, text=PrimaryDark,
+    fa node, font=\small\bfseries, text=PrimaryDark,
     drop shadow={opacity=0.12}
   },
   sub/.style={
     draw=AccentGold, fill=BgLightGold, rounded corners=6pt,
     minimum width=3.2cm, minimum height=1.2cm, align=center,
-    font=\footnotesize, text=PrimaryDark
+    fa node, font=\footnotesize, text=PrimaryDark
   },
   arr/.style={-{Stealth[length=5pt]}, thick, PrimaryMid},
   darr/.style={-{Stealth[length=5pt]}, thick, AccentGold, dashed}
 ]
   \node[fill=PrimaryDark, text=white, rounded corners=4pt,
-        minimum width=14cm, minimum height=1cm, font=\large\bfseries]
+        minimum width=14cm, minimum height=1cm, fa node, font=\large\bfseries]
     (flabel) at (0,8) {سطح فدرال};
 
   \node[inst] (exec) at (-5,6) {قوه‌ی مجریه‌ی\\فدرال};
@@ -70,7 +70,7 @@
   \node[inst] (cabinet) at (-5,3.8) {هیئت دولت\\فدرال};
 
   \node[fill=AccentGold, text=PrimaryDark, rounded corners=4pt,
-        minimum width=14cm, minimum height=1cm, font=\large\bfseries]
+        minimum width=14cm, minimum height=1cm, fa node, font=\large\bfseries]
     (rlabel) at (0,1.8) {سطح منطقه‌ای};
 
   \node[sub] (rgov) at (-4,0) {دولت\\منطقه‌ای};
@@ -78,7 +78,7 @@
   \node[sub] (rjud) at (4,0) {دادگستری\\منطقه‌ای};
 
   \node[fill=SuccessGreen, text=white, rounded corners=4pt,
-        minimum width=14cm, minimum height=1cm, font=\large\bfseries]
+        minimum width=14cm, minimum height=1cm, fa node, font=\large\bfseries]
     (llabel) at (0,-1.5) {سطح محلی};
 
   \node[sub, draw=SuccessGreen, fill=green!5] (city) at (-3,-3)
@@ -92,8 +92,8 @@
   \draw[darr] (cabinet) -- (rgov);
   \draw[darr] (melli.south) -- ++(0,-0.5) -| (rparl);
   \draw[darr] (court) -- (rjud);
-  \draw[SuccessGreen, thick, dashed, -{Stealth[length=4pt]}] (rgov) -- (city);
-  \draw[SuccessGreen, thick, dashed, -{Stealth[length=4pt]}] (rparl) -- (rural);
+  \draw[draw=SuccessGreen, thick, dashed, -{Stealth[length=4pt]}] (rgov) -- (city);
+  \draw[draw=SuccessGreen, thick, dashed, -{Stealth[length=4pt]}] (rparl) -- (rural);
 \end{tikzpicture}
 \caption{معماری سه‌سطحی پیشنهادی}
 \label{fig:three-level-architecture}
@@ -108,7 +108,7 @@
 \caption{تقسیم پیشنهادی صلاحیت‌ها}
 \label{tab:competence-division-ch7}
 \small
-\rowcolors{2}{BgLightBlue!30}{white}
+\rowcolors{2}{BgLightBlueX30}{white}
 \begin{tabularx}{\linewidth}{
   >{\raggedright\arraybackslash}X
   >{\raggedright\arraybackslash}X
@@ -177,13 +177,13 @@
   chamber/.style={
     draw=PrimaryMid, fill=BgLightBlue, rounded corners=10pt,
     minimum width=5.5cm, minimum height=3cm, align=center,
-    font=\small, text=TextDark,
+    fa node, font=\small, text=TextDark,
     drop shadow={opacity=0.12}
   },
   joint/.style={
     draw=AccentGold, fill=BgLightGold, rounded corners=8pt,
     minimum width=4cm, minimum height=1.5cm, align=center,
-    font=\small\bfseries, text=PrimaryDark
+    fa node, font=\small\bfseries, text=PrimaryDark
   }
 ]
   \node[chamber] (m1) at (-4,0) {
@@ -200,14 +200,14 @@
 
   \node[joint] (jc) at (0,-3.5) {نشست مشترک\\حل اختلاف};
 
-  \draw[PrimaryMid, thick, -{Stealth[length=5pt]}] (m1.south) -- ++(0,-0.8) -| (jc);
-  \draw[AccentCopper, thick, -{Stealth[length=5pt]}] (m2.south) -- ++(0,-0.8) -| (jc);
+  \draw[draw=PrimaryMid, thick, -{Stealth[length=5pt]}] (m1.south) -- ++(0,-0.8) -| (jc);
+  \draw[draw=AccentCopper, thick, -{Stealth[length=5pt]}] (m2.south) -- ++(0,-0.8) -| (jc);
 
   \node[draw=SuccessGreen, fill=green!5, rounded corners=6pt,
         minimum width=3cm, minimum height=1cm, align=center,
-        font=\small\bfseries, text=SuccessGreen] (law) at (0,-5.5)
+        fa node, font=\small\bfseries, text=SuccessGreen] (law) at (0,-5.5)
     {قانون نهایی};
-  \draw[SuccessGreen, thick, -{Stealth[length=5pt]}] (jc) -- (law);
+  \draw[draw=SuccessGreen, thick, -{Stealth[length=5pt]}] (jc) -- (law);
 \end{tikzpicture}
 \caption{الگوی دومجلسی پیشنهادی}
 \label{fig:bicameral-ch7}
@@ -250,7 +250,7 @@
   fund/.style={
     draw=PrimaryMid, fill=BgLightBlue, rounded corners=8pt,
     minimum width=4cm, minimum height=2cm, align=center,
-    font=\small\bfseries, text=PrimaryDark
+    fa node, font=\small\bfseries, text=PrimaryDark
   },
   flow/.style={-{Stealth[length=6pt]}, thick, #1}
 ]
@@ -262,7 +262,7 @@
   \node[fund] (eq) at (5,-1) {صندوق تعدیل};
 
   \node[draw=AccentGold, fill=BgLightGold, rounded corners=4pt,
-        minimum width=5.5cm, align=center, font=\footnotesize, text=TextDark,
+        minimum width=5.5cm, align=center, fa node, font=\footnotesize, text=TextDark,
         below=0.5cm of reg]
     (formula) {فرمول تخصیص:\\ جمعیت + محرومیت + وسعت + هزینه‌ی خدمات};
 
@@ -270,7 +270,7 @@
   \draw[flow=PrimaryDark] (pool) -- (fed);
   \draw[flow=AccentGold] (pool) -- (reg);
   \draw[flow=SuccessGreen] (pool) -- (eq);
-  \draw[AccentGold, dashed] (reg) -- (formula);
+  \draw[draw=AccentGold, dashed] (reg) -- (formula);
 \end{tikzpicture}
 \caption{الگوی پیشنهادی فدرالیسم مالی}
 \label{fig:fiscal-model-ch7}
@@ -304,7 +304,7 @@
 \centering
 \caption{مقایسه‌ی مختصر سیاست زبانی موجود و مدل پیشنهادی}
 \label{tab:language-policy-compare}
-\rowcolors{2}{BgLightBlue!30}{white}
+\rowcolors{2}{BgLightBlueX30}{white}
 \begin{tabularx}{\textwidth}{
 >{\bfseries\color{PrimaryDark}}r
 >{\raggedright\arraybackslash}X
@@ -346,7 +346,7 @@
 \centering
 \caption{مکانیسم‌های تضمین نمایندگی}
 \label{tab:representation-tools-ch7}
-\rowcolors{2}{BgLightGold!40}{white}
+\rowcolors{2}{BgLightGoldX40}{white}
 \begin{tabularx}{\textwidth}{
 >{\bfseries\color{PrimaryDark}}r
 >{\raggedright\arraybackslash}X
@@ -390,7 +390,7 @@
 \centering
 \caption{معیارهای واحدبندی منطقه‌ای}
 \label{tab:regionalization-criteria}
-\rowcolors{2}{BgLightBlue!30}{white}
+\rowcolors{2}{BgLightBlueX30}{white}
 \begin{tabularx}{\textwidth}{
 >{\bfseries\color{PrimaryDark}}r
 c

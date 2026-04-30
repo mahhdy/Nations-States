@@ -1,4 +1,4 @@
-﻿% chapter4.tex
+% chapter4.tex
 % ============================================================
 % فصل ۴: معماری سرزمینی دولت: از دولت یکپارچه تا کنفدراسیون
 % ============================================================
@@ -59,7 +59,7 @@
 \centering
 \caption{تفاوت میان «مدیریت تنوع» و «معماری سرزمینی دولت»}
 \label{tab:chapter3-chapter4-diff}
-\rowcolors{2}{BgLightBlue!30}{white}
+\rowcolors{2}{BgLightBlueX30}{white}
 \begin{tabularx}{\textwidth}{
 >{\bfseries\color{PrimaryDark}}r
 >{\raggedright\arraybackslash}X
@@ -104,12 +104,12 @@
 \begin{tikzpicture}[
   center/.style={
     circle, draw=PrimaryDark, fill=PrimaryDark, text=white,
-    minimum size=3.2cm, align=center, font=\bfseries
+    minimum size=3.2cm, align=center, fa node, font=\bfseries
   },
   nodebox/.style={
     draw=AccentGold, fill=BgLightGold, rounded corners=8pt,
     minimum width=4cm, minimum height=1.5cm,
-    align=center, font=\small\bfseries, text=PrimaryDark
+    align=center, fa node, font=\small\bfseries, text=PrimaryDark
   },
   arr/.style={-{Stealth[length=5pt]}, thick, AccentCopper}
 ]
@@ -138,12 +138,12 @@
 \begin{figure}[htbp]
 \centering
 \begin{tikzpicture}[scale=0.9, transform shape]
-  \draw[-{Stealth[length=8pt]}, line width=3pt, PrimaryMid!40]
+  \draw[-{Stealth[length=8pt]}, line width=3pt, draw=PrimaryMidX40]
     (-7,0) -- (7,0);
 
-  \node[above, font=\small\bfseries\color{DangerRed}] at (-7,0.35)
+  \node[above, fa node, text=DangerRed, font=\small\bfseries] at (-7,0.35)
     {تمرکز حداکثری};
-  \node[above, font=\small\bfseries\color{SuccessGreen}] at (7,0.35)
+  \node[above, fa node, text=SuccessGreen, font=\small\bfseries] at (7,0.35)
     {خودگردانی حداکثری};
 
   \foreach \x/\lbl/\col in {
@@ -156,8 +156,8 @@
     \node[
       draw=\col, fill=\col!10, rounded corners=6pt,
       minimum width=2.6cm, minimum height=1.8cm,
-      align=center, font=\footnotesize\bfseries, text=\col!80!black,
-      below=0.5cm
+      align=center, fa node, font=\footnotesize\bfseries, text=\col,
+      inner sep=4pt
     ] at (\x,-0.3) {\lbl};
     \fill[\col] (\x,0) circle (4.5pt);
   }
@@ -180,7 +180,7 @@
 \centering
 \caption{ابعاد مقایسه‌ای در تحلیل رژیم‌های سرزمینی}
 \label{tab:territorial-dimensions}
-\rowcolors{2}{BgLightGold!40}{white}
+\rowcolors{2}{BgLightGoldX40}{white}
 \begin{tabularx}{\textwidth}{
 >{\bfseries\color{PrimaryDark}}r
 >{\raggedright\arraybackslash}X
@@ -240,7 +240,7 @@
 \centering
 \caption{نمونه‌های دولت یکپارچه‌ی متمرکز}
 \label{tab:unitary-centralized}
-\rowcolors{2}{BgLightBlue!30}{white}
+\rowcolors{2}{BgLightBlueX30}{white}
 \begin{tabularx}{\textwidth}{
 >{\bfseries\color{PrimaryDark}}r
 X
@@ -307,12 +307,12 @@ X
   top/.style={
     draw=PrimaryDark, fill=PrimaryDark, text=white,
     rounded corners=6pt, minimum width=4cm, minimum height=1.2cm,
-    align=center, font=\bfseries
+    align=center, fa node, font=\bfseries
   },
   sub/.style={
     draw=AccentGold, fill=BgLightGold, rounded corners=6pt,
     minimum width=3.3cm, minimum height=1.1cm,
-    align=center, font=\small\bfseries, text=PrimaryDark
+    align=center, fa node, font=\small\bfseries, text=PrimaryDark
   },
   arr/.style={-{Stealth[length=5pt]}, thick, PrimaryMid}
 ]
@@ -322,11 +322,11 @@ X
   \node[sub] (b) at (0,0) {شهر/شهرداری};
   \node[sub] (d) at (4,0) {روستا/بخش};
 
-  \draw[arr] (c) -- (a) node[midway, left, font=\scriptsize] {تفویض};
+  \draw[arr] (c) -- (a) node[midway, left, fa node, font=\scriptsize] {تفویض};
   \draw[arr] (c) -- (b);
-  \draw[arr] (c) -- (d) node[midway, right, font=\scriptsize] {قابل بازپس‌گیری};
+  \draw[arr] (c) -- (d) node[midway, right, fa node, font=\scriptsize] {قابل بازپس‌گیری};
 
-  \node[below=1cm of b, align=center, font=\footnotesize\color{TextMid}]
+  \node[below=1cm of b, align=center, fa node, text=TextMid, font=\footnotesize]
   {در دولت یکپارچه‌ی غیرمتمرکز، جریان اختیار از مرکز به پایین است و منشأ ذاتیِ محلی ندارد.};
 \end{tikzpicture}
 \caption{منطق تفویض در دولت یکپارچه‌ی غیرمتمرکز}
@@ -390,7 +390,7 @@ X
 \centering
 \caption{مزایا و محدودیت‌های دولت منطقه‌ای‌شده}
 \label{tab:regionalized-pros-cons}
-\rowcolors{2}{BgLightBlue!30}{white}
+\rowcolors{2}{BgLightBlueX30}{white}
 \begin{tabularx}{\textwidth}{
 >{\bfseries\color{PrimaryDark}}r
 X
@@ -436,7 +436,7 @@ X
 \centering
 \caption{تمایز دولت یکپارچه‌ی غیرمتمرکز و فدراسیون}
 \label{tab:unitary-vs-federal}
-\rowcolors{2}{BgLightGold!40}{white}
+\rowcolors{2}{BgLightGoldX40}{white}
 \begin{tabularx}{\textwidth}{
 >{\bfseries\color{PrimaryDark}}r
 >{\raggedright\arraybackslash}X
@@ -475,13 +475,13 @@ X
   type/.style={
     draw=PrimaryMid, fill=BgLightBlue, rounded corners=8pt,
     minimum width=4.5cm, minimum height=2.2cm, align=center,
-    font=\small\bfseries, text=PrimaryDark,
+    fa node, font=\small\bfseries, text=PrimaryDark,
     drop shadow={opacity=0.1}
   },
   header/.style={
     fill=PrimaryDark, text=white, rounded corners=4pt,
     minimum width=10cm, minimum height=1cm, align=center,
-    font=\large\bfseries
+    fa node, font=\large\bfseries
   }
 ]
   \node[header] (h) at (0,4) {انواع فدرالیسم};
@@ -501,11 +501,11 @@ X
   \node[type] (f5) at (2.3,-1.2)
     {فدرالیسم\\رقابتی\\[3pt]\tiny آمریکا};
 
-  \draw[PrimaryMid, thick] (h.south -| f1) -- (f1.north);
-  \draw[PrimaryMid, thick] (h.south) -- (f2.north);
-  \draw[PrimaryMid, thick] (h.south -| f3) -- (f3.north);
-  \draw[PrimaryMid, dashed] (f2.south) -- ++(0,-0.5) -| (f4.north);
-  \draw[PrimaryMid, dashed] (f2.south) -- ++(0,-0.5) -| (f5.north);
+  \draw[draw=PrimaryMid, thick] (h.south -| f1) -- (f1.north);
+  \draw[draw=PrimaryMid, thick] (h.south) -- (f2.north);
+  \draw[draw=PrimaryMid, thick] (h.south -| f3) -- (f3.north);
+  \draw[draw=PrimaryMid, dashed] (f2.south) -- ++(0,-0.5) -| (f4.north);
+  \draw[draw=PrimaryMid, dashed] (f2.south) -- ++(0,-0.5) -| (f5.north);
 \end{tikzpicture}
 \caption{انواع اصلی فدرالیسم}
 \label{fig:federalism-types}
@@ -518,7 +518,7 @@ X
 \caption{مقایسه‌ی فدراسیون‌های عمده}
 \label{tab:federations-compare}
 \small
-\rowcolors{2}{BgLightGold!40}{white}
+\rowcolors{2}{BgLightGoldX40}{white}
 \begin{tabularx}{\linewidth}{
   >{\bfseries\color{PrimaryDark}}r
   c c c
@@ -619,7 +619,7 @@ X
 \centering
 \caption{نمونه‌های کنفدراسیون و شبه‌کنفدراسیون}
 \label{tab:confederations}
-\rowcolors{2}{BgLightBlue!30}{white}
+\rowcolors{2}{BgLightBlueX30}{white}
 \begin{tabularx}{\textwidth}{
 >{\bfseries\color{PrimaryDark}}r
 >{\small}X
@@ -658,16 +658,16 @@ c
 \centering
 \begin{tikzpicture}[
   box/.style={
-    draw=#1, fill=#1!10, rounded corners=8pt,
+    draw=#1, fill=#1, fill opacity=0.10, rounded corners=8pt,
     minimum width=5.2cm, minimum height=2cm,
-    align=center, font=\small\bfseries, text=TextDark
+    align=center, fa node, font=\small\bfseries, text=TextDark
   }
 ]
   \node[box=PrimaryMid] (a) at (-3.5,0) {تقارن\\[4pt]\footnotesize همه‌ی واحدها از اختیارات تقریباً مشابه برخوردارند};
   \node[box=AccentGold] (b) at (3.5,0) {عدم تقارن\\[4pt]\footnotesize برخی واحدها بنا بر هویت، تاریخ یا شرایط خاص، اختیارات بیشتری دارند};
 
-  \node[below=1.2cm of a, font=\scriptsize\color{TextMid}] {نمونه: آمریکا، استرالیا};
-  \node[below=1.2cm of b, font=\scriptsize\color{TextMid}] {نمونه: کانادا، هند، اسپانیا};
+  \node[below=1.2cm of a, fa node, text=TextMid, font=\scriptsize] {نمونه: آمریکا، استرالیا};
+  \node[below=1.2cm of b, fa node, text=TextMid, font=\scriptsize] {نمونه: کانادا، هند، اسپانیا};
 \end{tikzpicture}
 \caption{تقارن و عدم تقارن در توزیع سرزمینی قدرت}
 \label{fig:symmetry-asymmetry}
@@ -687,7 +687,7 @@ c
 \centering
 \caption{ماتریس تقریبی تناسب مدل‌های سرزمینی با شرایط مختلف}
 \label{tab:fit-matrix}
-\rowcolors{2}{BgLightGold!40}{white}
+\rowcolors{2}{BgLightGoldX40}{white}
 \begin{tabularx}{\textwidth}{
 >{\bfseries\color{PrimaryDark}}r
 c c c c c
@@ -779,19 +779,19 @@ c c c c c
   axis line style={PrimaryDark},
   tick label style={color=TextDark}
 ]
-  \addplot[fill=DangerRed!60] coordinates {
+  \addplot[fill=DangerRedX60] coordinates {
     ({ثبات},7) ({دموکراسی},4) ({حقوق مناطق},2) ({کارآمدی اداری},8) ({انعطاف‌پذیری},2)
   };
-  \addplot[fill=WarningOrange!60] coordinates {
+  \addplot[fill=WarningOrangeX60] coordinates {
     ({ثبات},7) ({دموکراسی},6) ({حقوق مناطق},5) ({کارآمدی اداری},7) ({انعطاف‌پذیری},5)
   };
-  \addplot[fill=AccentGold!80] coordinates {
+  \addplot[fill=AccentGoldX80] coordinates {
     ({ثبات},6) ({دموکراسی},7) ({حقوق مناطق},7) ({کارآمدی اداری},6) ({انعطاف‌پذیری},7)
   };
-  \addplot[fill=SuccessGreen!60] coordinates {
+  \addplot[fill=SuccessGreenX60] coordinates {
     ({ثبات},8) ({دموکراسی},8) ({حقوق مناطق},8) ({کارآمدی اداری},6) ({انعطاف‌پذیری},8)
   };
-  \addplot[fill=PrimaryMid!50] coordinates {
+  \addplot[fill=PrimaryMidX50] coordinates {
     ({ثبات},4) ({دموکراسی},7) ({حقوق مناطق},9) ({کارآمدی اداری},3) ({انعطاف‌پذیری},9)
   };
   \legend{متمرکز, غیرمتمرکز, منطقه‌ای, فدرال, کنفدرال}
@@ -825,12 +825,12 @@ c c c c c
 \begin{tikzpicture}[
   center/.style={
     circle, draw=PrimaryDark, fill=PrimaryDark, text=white,
-    minimum size=3cm, align=center, font=\bfseries
+    minimum size=3cm, align=center, fa node, font=\bfseries
   },
   side/.style={
     draw=AccentGold, fill=BgLightGold, rounded corners=8pt,
     minimum width=4.2cm, minimum height=1.5cm, align=center,
-    font=\small\bfseries, text=PrimaryDark
+    fa node, font=\small\bfseries, text=PrimaryDark
   },
   arrow/.style={-{Stealth[length=5pt]}, thick, AccentCopper}
 ]
@@ -848,7 +848,7 @@ c c c c c
   \draw[arrow] (e) -- (c);
   \draw[arrow] (f) -- (c);
 
-  \node[below=1.8cm of c, align=center, font=\footnotesize\color{TextMid}, text width=10cm]
+  \node[below=1.8cm of c, align=center, fa node, text=TextMid, font=\footnotesize, text width=10cm]
   {خروجی‌های ممکن: دولت متمرکز، یکپارچه‌ی غیرمتمرکز، منطقه‌ای‌شده، فدرال یا کنفدرال};
 \end{tikzpicture}
 \caption{چارچوب نظری تکمیل‌شده برای انتخاب معماری سرزمینی دولت}

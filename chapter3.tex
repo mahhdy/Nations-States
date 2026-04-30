@@ -1,4 +1,4 @@
-﻿% chapter3.tex
+% chapter3.tex
 % ============================================================
 % فصل ۳: الگوهای نهادی مدیریت تنوع در سیاست تطبیقی
 % ============================================================
@@ -31,16 +31,16 @@
 \begin{tikzpicture}[
   scale=0.85, transform shape,
   box/.style={
-    draw=#1, fill=#1!8, rounded corners=6pt,
+    draw=#1, fill=#1, fill opacity=0.08, rounded corners=6pt,
     minimum width=3cm, minimum height=2cm,
-    align=center, font=\small\bfseries, text=#1!80!black
+    align=center, fa node, font=\small\bfseries, text=#1
   }
 ]
-  \draw[-{Stealth[length=8pt]}, line width=3pt, PrimaryMid!50]
+  \draw[-{Stealth[length=8pt]}, line width=3pt, draw=PrimaryMidX50]
     (-7,-4.5) -- (7,-4.5)
-    node[above, font=\footnotesize\color{PrimaryDark}] {افزایش شناسایی و توزیع قدرت};
+    node[above, fa node, text=PrimaryDark, font=\footnotesize] {افزایش شناسایی و توزیع قدرت};
 
-  \node[font=\footnotesize\color{DangerRed}, above] at (-7,-4.5)
+  \node[fa node, text=DangerRed, font=\footnotesize, above] at (-7,-4.5)
     {کمترین شناسایی};
 
   \node[box=WarningOrange] at (-5.2,0)
@@ -122,17 +122,17 @@
   pillar/.style={
     draw=PrimaryMid, fill=BgLightBlue, rounded corners=4pt,
     minimum width=3cm, minimum height=1.8cm, align=center,
-    font=\small\bfseries, text=PrimaryDark
+    fa node, font=\small\bfseries, text=PrimaryDark
   },
   roof/.style={
     draw=AccentGold, fill=BgLightGold, rounded corners=4pt,
     minimum width=14cm, minimum height=1.2cm, align=center,
-    font=\large\bfseries, text=PrimaryDark
+    fa node, font=\large\bfseries, text=PrimaryDark
   },
   base/.style={
-    draw=PrimaryDark, fill=PrimaryDark!10, rounded corners=4pt,
+    draw=PrimaryDark, fill=PrimaryDarkX10, rounded corners=4pt,
     minimum width=14cm, minimum height=0.8cm, align=center,
-    font=\small\bfseries, text=PrimaryDark
+    fa node, font=\small\bfseries, text=PrimaryDark
   }
 ]
   \node[roof] (roof) at (0,4) {دموکراسی توافقی};
@@ -142,14 +142,14 @@
   \node[pillar] (p4) at (5,2) {خودمختاری\\بخش‌ها};
   \node[base] (base) at (0,0.3) {جامعه‌ی عمیقاً چندپاره};
 
-  \draw[PrimaryMid, thick] (p1.north) -- ([yshift=-2pt]roof.south -| p1);
-  \draw[PrimaryMid, thick] (p2.north) -- ([yshift=-2pt]roof.south -| p2);
-  \draw[PrimaryMid, thick] (p3.north) -- ([yshift=-2pt]roof.south -| p3);
-  \draw[PrimaryMid, thick] (p4.north) -- ([yshift=-2pt]roof.south -| p4);
-  \draw[PrimaryDark, thick] (p1.south) -- ([yshift=2pt]base.north -| p1);
-  \draw[PrimaryDark, thick] (p2.south) -- ([yshift=2pt]base.north -| p2);
-  \draw[PrimaryDark, thick] (p3.south) -- ([yshift=2pt]base.north -| p3);
-  \draw[PrimaryDark, thick] (p4.south) -- ([yshift=2pt]base.north -| p4);
+  \draw[draw=PrimaryMid, thick] (p1.north) -- ([yshift=-2pt]roof.south -| p1);
+  \draw[draw=PrimaryMid, thick] (p2.north) -- ([yshift=-2pt]roof.south -| p2);
+  \draw[draw=PrimaryMid, thick] (p3.north) -- ([yshift=-2pt]roof.south -| p3);
+  \draw[draw=PrimaryMid, thick] (p4.north) -- ([yshift=-2pt]roof.south -| p4);
+  \draw[draw=PrimaryDark, thick] (p1.south) -- ([yshift=2pt]base.north -| p1);
+  \draw[draw=PrimaryDark, thick] (p2.south) -- ([yshift=2pt]base.north -| p2);
+  \draw[draw=PrimaryDark, thick] (p3.south) -- ([yshift=2pt]base.north -| p3);
+  \draw[draw=PrimaryDark, thick] (p4.south) -- ([yshift=2pt]base.north -| p4);
 \end{tikzpicture}
 \caption{چهار ستون دموکراسی توافقی}
 \label{fig:lijphart-pillars}
@@ -191,7 +191,7 @@
 \centering
 \caption{فدرالیسم متقارن و نامتقارن}
 \label{tab:sym-asym-federalism}
-\rowcolors{2}{BgLightBlue!30}{white}
+\rowcolors{2}{BgLightBlueX30}{white}
 \begin{tabularx}{\textwidth}{
 >{\bfseries\color{PrimaryDark}}r
 >{\raggedright\arraybackslash}X
@@ -243,7 +243,7 @@
 \caption{ارزیابی تطبیقی الگوهای نهادی مدیریت تنوع}
 \label{tab:models-eval}
 \small
-\rowcolors{2}{BgLightBlue!30}{white}
+\rowcolors{2}{BgLightBlueX30}{white}
 \begin{tabularx}{\linewidth}{
   >{\bfseries\color{PrimaryDark}}r
   >{\raggedright\arraybackslash}X
@@ -323,15 +323,15 @@
   criterion/.style={
     draw=PrimaryMid, fill=BgLightBlue, rounded corners=6pt,
     minimum width=4cm, minimum height=1.2cm, align=center,
-    font=\small\bfseries, text=PrimaryDark,
+    fa node, font=\small\bfseries, text=PrimaryDark,
     drop shadow={opacity=0.12}
   },
   center/.style={
     circle, draw=AccentGold, fill=BgLightGold, line width=2.5pt,
-    minimum size=3cm, align=center, font=\bfseries,
+    minimum size=3cm, align=center, fa node, font=\bfseries,
     text=PrimaryDark
   },
-  conn/.style={-{Stealth[length=5pt]}, thick, PrimaryMid!70}
+  conn/.style={-{Stealth[length=5pt]}, thick, PrimaryMidX70}
 ]
   \node[center] (c) {معیارهای\\ارزیابی};
 
@@ -370,9 +370,9 @@
 \begin{tikzpicture}[
   node distance=0.8cm and 1.5cm,
   phase/.style={
-    draw=#1, fill=#1!10, rounded corners=8pt, line width=1pt,
+    draw=#1, fill=#1, fill opacity=0.10, rounded corners=8pt, line width=1pt,
     minimum width=3.5cm, minimum height=1.5cm, align=center,
-    font=\small\bfseries, text=#1!80!black
+    fa node, font=\small\bfseries, text=#1
   },
   arr/.style={-{Stealth[length=6pt]}, thick, #1}
 ]
@@ -389,7 +389,7 @@
   \draw[arr=PrimaryMid] (p4) -- (p5);
   \draw[arr=PrimaryDark] (p5) -- (p6);
   \draw[arr=DangerRed, dashed] (p6) -- (p1)
-    node[midway, left, font=\footnotesize\color{DangerRed}] {بازخورد};
+    node[midway, left, fa node, text=DangerRed, font=\footnotesize] {بازخورد};
 \end{tikzpicture}
 \caption{الگوی فرایندی مدیریت نهادی تنوع}
 \label{fig:process-model}

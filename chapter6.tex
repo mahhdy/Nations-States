@@ -38,14 +38,14 @@
   every node/.style={fanode},
   arr/.style={-{Stealth[length=5pt]}, thick, PrimaryMid}
 ]
-\node[draw=PrimaryDark, fill=PrimaryDark!10, minimum width=3.7cm, minimum height=1.4cm] (unitary) at (0,0) {دولت واحدِ متمرکز};
-\node[draw=AccentGold, fill=AccentGold!12, minimum width=4.3cm, minimum height=1.4cm] (asym) at (5.3,0) {دولت واحدِ نامتقارن / واگذاری قدرت};
-\node[draw=SuccessGreen, fill=SuccessGreen!10, minimum width=3.7cm, minimum height=1.4cm] (federal) at (10.5,0) {فدراسیون};
+\node[draw=PrimaryDark, fill=PrimaryDarkX10, minimum width=3.7cm, minimum height=1.4cm] (unitary) at (0,0) {دولت واحدِ متمرکز};
+\node[draw=AccentGold, fill=AccentGoldX12, minimum width=4.3cm, minimum height=1.4cm] (asym) at (5.3,0) {دولت واحدِ نامتقارن / واگذاری قدرت};
+\node[draw=SuccessGreen, fill=SuccessGreenX10, minimum width=3.7cm, minimum height=1.4cm] (federal) at (10.5,0) {فدراسیون};
 
 \draw[arr] (unitary) -- (asym);
 \draw[arr] (asym) -- (federal);
 
-\node[font=\small\color{TextMid}, align=center] at (5.3,-1.4)
+\node[fa node, text=TextMid, font=\small, align=center] at (5.3,-1.4)
 {بریتانیا، اسپانیا و ایتالیا\\در این ناحیه‌ی میانی قرار می‌گیرند};
 \end{tikzpicture}
 \caption{جایگاه دولت‌های واحدِ نامتقارن در طیف معماری سرزمینی}
@@ -86,7 +86,7 @@
 \centering
 \caption{سه تمایز مفهومی راهنمای این فصل}
 \label{tab:chapter6-framework}
-\rowcolors{2}{BgLightBlue!30}{white}
+\rowcolors{2}{BgLightBlueX30}{white}
 \begin{tabularx}{\textwidth}{
 >{\bfseries\color{PrimaryDark}}r
 X
@@ -181,9 +181,9 @@ X
 \centering
 \begin{tikzpicture}[
   box/.style={
-    draw=#1, fill=#1!10, rounded corners=7pt,
+    draw=#1, fill=#1, fill opacity=0.10, rounded corners=7pt,
     minimum width=4.1cm, minimum height=1.5cm,
-    align=center, font=\small\bfseries, text=TextDark
+    align=center, fa node, font=\small\bfseries, text=TextDark
   },
   arr/.style={-{Stealth[length=5pt]}, thick, PrimaryMid}
 ]
@@ -213,7 +213,7 @@ X
 \centering
 \caption{مقایسه‌ی مختصر واگذاری قدرت در واحدهای اصلی بریتانیا}
 \label{tab:uk-devolution-comparison}
-\rowcolors{2}{BgLightGold!40}{white}
+\rowcolors{2}{BgLightGoldX40}{white}
 \begin{tabularx}{\textwidth}{
 >{\bfseries\color{PrimaryDark}}r
 >{\raggedright\arraybackslash}X
@@ -334,9 +334,9 @@ X
 \centering
 \begin{tikzpicture}[
   box/.style={
-    draw=#1, fill=#1!10, rounded corners=8pt,
+    draw=#1, fill=#1, fill opacity=0.10, rounded corners=8pt,
     minimum width=4.2cm, minimum height=1.5cm,
-    align=center, font=\small\bfseries, text=TextDark
+    align=center, fa node, font=\small\bfseries, text=TextDark
   },
   arr/.style={-{Stealth[length=5pt]}, thick, PrimaryMid}
 ]
@@ -368,7 +368,7 @@ X
 \centering
 \caption{ابزارهای کلیدی مدیریت تنوع در اسپانیا}
 \label{tab:spain-tools}
-\rowcolors{2}{BgLightBlue!30}{white}
+\rowcolors{2}{BgLightBlueX30}{white}
 \begin{tabularx}{\textwidth}{
 >{\bfseries\color{PrimaryDark}}r
 X
@@ -471,9 +471,9 @@ l
 \centering
 \begin{tikzpicture}[
   box/.style={
-    draw=#1, fill=#1!10, rounded corners=8pt,
+    draw=#1, fill=#1, fill opacity=0.10, rounded corners=8pt,
     minimum width=4.1cm, minimum height=1.5cm,
-    align=center, font=\small\bfseries, text=TextDark
+    align=center, fa node, font=\small\bfseries, text=TextDark
   },
   arr/.style={-{Stealth[length=5pt]}, thick, PrimaryMid}
 ]
@@ -503,7 +503,7 @@ l
 \centering
 \caption{مناطق دارای وضعیت ویژه در ایتالیا و منطق آن‌ها}
 \label{tab:italy-special-regions}
-\rowcolors{2}{BgLightGold!40}{white}
+\rowcolors{2}{BgLightGoldX40}{white}
 \begin{tabularx}{\textwidth}{
 >{\bfseries\color{PrimaryDark}}r
 X
@@ -578,7 +578,7 @@ X
 \centering
 \caption{مقایسه‌ی تطبیقی بریتانیا، اسپانیا و ایتالیا}
 \label{tab:compare-uk-spain-italy}
-\rowcolors{2}{BgLightBlue!30}{white}
+\rowcolors{2}{BgLightBlueX30}{white}
 \begin{tabularx}{\textwidth}{
 >{\bfseries\color{PrimaryDark}}r
 >{\raggedright\arraybackslash}X
@@ -647,21 +647,21 @@ X
   axis line style={PrimaryDark},
   tick label style={color=TextDark}
 ]
-\addplot[fill=PrimaryMid!60] coordinates {
+\addplot[fill=PrimaryMidX60] coordinates {
   ({عمق واگذاری},8)
   ({نامتقارنی},9)
   ({مدیریت هویت},7)
   ({ثبات نهادی},6)
   ({قابلیت انتقال},8)
 };
-\addplot[fill=AccentGold!80] coordinates {
+\addplot[fill=AccentGoldX80] coordinates {
   ({عمق واگذاری},8)
   ({نامتقارنی},8)
   ({مدیریت هویت},7)
   ({ثبات نهادی},6)
   ({قابلیت انتقال},7)
 };
-\addplot[fill=SuccessGreen!60] coordinates {
+\addplot[fill=SuccessGreenX60] coordinates {
   ({عمق واگذاری},6)
   ({نامتقارنی},5)
   ({مدیریت هویت},6)
