@@ -61,30 +61,30 @@
 ]
   \node[fill=PrimaryDark, text=white, rounded corners=4pt,
         minimum width=14cm, minimum height=1cm, fa node, font=\large\bfseries]
-    (flabel) at (0,8) {سطح فدرال};
+    (flabel) at (0,8) {\fa{سطح فدرال}};
 
-  \node[inst] (exec) at (-5,6) {قوه‌ی مجریه‌ی\\فدرال};
-  \node[inst] (melli) at (0,6) {مجلس ملّی};
-  \node[inst] (regions) at (5,6) {مجلس مناطق};
-  \node[inst] (court) at (0,3.8) {دادگاه قانون\\اساسی};
-  \node[inst] (cabinet) at (-5,3.8) {هیئت دولت\\فدرال};
+  \node[inst] (exec) at (-5,6) {\fa{قوه‌ی مجریه‌ی}\\\fa{فدرال}};
+  \node[inst] (melli) at (0,6) {\fa{مجلس ملّی}};
+  \node[inst] (regions) at (5,6) {\fa{مجلس مناطق}};
+  \node[inst] (court) at (0,3.8) {\fa{دادگاه قانون}\\\fa{اساسی}};
+  \node[inst] (cabinet) at (-5,3.8) {\fa{هیئت دولت}\\\fa{فدرال}};
 
   \node[fill=AccentGold, text=PrimaryDark, rounded corners=4pt,
         minimum width=14cm, minimum height=1cm, fa node, font=\large\bfseries]
-    (rlabel) at (0,1.8) {سطح منطقه‌ای};
+    (rlabel) at (0,1.8) {\fa{سطح منطقه‌ای}};
 
-  \node[sub] (rgov) at (-4,0) {دولت\\منطقه‌ای};
-  \node[sub] (rparl) at (0,0) {مجلس\\منطقه‌ای};
-  \node[sub] (rjud) at (4,0) {دادگستری\\منطقه‌ای};
+  \node[sub] (rgov) at (-4,0) {\fa{دولت}\\\fa{منطقه‌ای}};
+  \node[sub] (rparl) at (0,0) {\fa{مجلس}\\\fa{منطقه‌ای}};
+  \node[sub] (rjud) at (4,0) {\fa{دادگستری}\\\fa{منطقه‌ای}};
 
   \node[fill=SuccessGreen, text=white, rounded corners=4pt,
         minimum width=14cm, minimum height=1cm, fa node, font=\large\bfseries]
-    (llabel) at (0,-1.5) {سطح محلی};
+    (llabel) at (0,-1.5) {\fa{سطح محلی}};
 
   \node[sub, draw=SuccessGreen, fill=green!5] (city) at (-3,-3)
-    {شوراها و\\شهرداری‌ها};
+    {\fa{شوراها و}\\\fa{شهرداری‌ها}};
   \node[sub, draw=SuccessGreen, fill=green!5] (rural) at (3,-3)
-    {دهیاری‌ها و\\شوراهای روستا};
+    {\fa{دهیاری‌ها و}\\\fa{شوراهای روستا}};
 
   \draw[arr] (exec) -- (cabinet);
   \draw[arr] (melli) -- (court);
@@ -187,18 +187,18 @@
   }
 ]
   \node[chamber] (m1) at (-4,0) {
-    \textbf{\textcolor{PrimaryDark}{\large مجلس ملّی}}\\[6pt]
-    نمایندگی بر اساس جمعیت\\
-    قانون‌گذاری عمومی و بودجه
+    \fa{\textbf{\textcolor{PrimaryDark}{\large مجلس ملّی}}}\\\fa{[6pt]
+    نمایندگی بر اساس جمعیت}\\
+    \fa{قانون‌گذاری عمومی و بودجه}
   };
 
   \node[chamber] (m2) at (4,0) {
-    \textbf{\textcolor{AccentCopper}{\large مجلس مناطق}}\\[6pt]
-    نمایندگی برابر یا شبه‌برابر مناطق\\
-    صیانت از حقوق و صلاحیت‌های منطقه‌ای
+    \fa{\textbf{\textcolor{AccentCopper}{\large مجلس مناطق}}}\\\fa{[6pt]
+    نمایندگی برابر یا شبه‌برابر مناطق}\\
+    \fa{صیانت از حقوق و صلاحیت‌های منطقه‌ای}
   };
 
-  \node[joint] (jc) at (0,-3.5) {نشست مشترک\\حل اختلاف};
+  \node[joint] (jc) at (0,-3.5) {\fa{نشست مشترک}\\\fa{حل اختلاف}};
 
   \draw[draw=PrimaryMid, thick, -{Stealth[length=5pt]}] (m1.south) -- ++(0,-0.8) -| (jc);
   \draw[draw=AccentCopper, thick, -{Stealth[length=5pt]}] (m2.south) -- ++(0,-0.8) -| (jc);
@@ -206,7 +206,7 @@
   \node[draw=SuccessGreen, fill=green!5, rounded corners=6pt,
         minimum width=3cm, minimum height=1cm, align=center,
         fa node, font=\small\bfseries, text=SuccessGreen] (law) at (0,-5.5)
-    {قانون نهایی};
+    {\fa{قانون نهایی}};
   \draw[draw=SuccessGreen, thick, -{Stealth[length=5pt]}] (jc) -- (law);
 \end{tikzpicture}
 \caption{الگوی دومجلسی پیشنهادی}
@@ -254,17 +254,17 @@
   },
   flow/.style={-{Stealth[length=6pt]}, thick, #1}
 ]
-  \node[fund] (natrev) at (0,5) {درآمدهای ملی\\(نفت، گمرک، مالیات فدرال)};
-  \node[fund, fill=BgLightGold, draw=AccentGold] (pool) at (0,2) {صندوق توزیع ملی};
+  \node[fund] (natrev) at (0,5) {\fa{درآمدهای ملی}\\\fa{(نفت، گمرک، مالیات فدرال)}};
+  \node[fund, fill=BgLightGold, draw=AccentGold] (pool) at (0,2) {\fa{صندوق توزیع ملی}};
 
-  \node[fund] (fed) at (-5,-1) {سطح فدرال};
-  \node[fund] (reg) at (0,-1) {واحدهای منطقه‌ای};
-  \node[fund] (eq) at (5,-1) {صندوق تعدیل};
+  \node[fund] (fed) at (-5,-1) {\fa{سطح فدرال}};
+  \node[fund] (reg) at (0,-1) {\fa{واحدهای منطقه‌ای}};
+  \node[fund] (eq) at (5,-1) {\fa{صندوق تعدیل}};
 
   \node[draw=AccentGold, fill=BgLightGold, rounded corners=4pt,
         minimum width=5.5cm, align=center, fa node, font=\footnotesize, text=TextDark,
         below=0.5cm of reg]
-    (formula) {فرمول تخصیص:\\ جمعیت + محرومیت + وسعت + هزینه‌ی خدمات};
+    (formula) {\fa{فرمول تخصیص:}\\ \fa{جمعیت + محرومیت + وسعت + هزینه‌ی خدمات}};
 
   \draw[flow=PrimaryMid] (natrev) -- (pool);
   \draw[flow=PrimaryDark] (pool) -- (fed);

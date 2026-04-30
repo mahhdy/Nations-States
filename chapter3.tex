@@ -31,38 +31,38 @@
 \begin{tikzpicture}[
   scale=0.85, transform shape,
   box/.style={
-    draw=#1, fill=#1, fill opacity=0.08, rounded corners=6pt,
+    draw=#1, fill=#1!8, text opacity=1, rounded corners=6pt,
     minimum width=3cm, minimum height=2cm,
     align=center, fa node, font=\small\bfseries, text=#1
   }
 ]
   \draw[-{Stealth[length=8pt]}, line width=3pt, draw=PrimaryMidX50]
     (-7,-4.5) -- (7,-4.5)
-    node[above, fa node, text=PrimaryDark, font=\footnotesize] {افزایش شناسایی و توزیع قدرت};
+    node[above, fa node, text=PrimaryDark, font=\footnotesize] {\fa{افزایش شناسایی و توزیع قدرت}};
 
   \node[fa node, text=DangerRed, font=\footnotesize, above] at (-7,-4.5)
-    {کمترین شناسایی};
+    {\fa{کمترین شناسایی}};
 
   \node[box=WarningOrange] at (-5.2,0)
-    {همسان‌سازی\\اجباری};
+    {\fa{همسان‌سازی}\\\fa{اجباری}};
 
   \node[box=AccentGold] at (-1.8,0)
-    {ادغام\\مدنی};
+    {\fa{ادغام}\\\fa{مدنی}};
 
   \node[box=SuccessGreen] at (1.6,0)
-    {چندفرهنگ‌گرایی};
+    {\fa{چندفرهنگ‌گرایی}};
 
   \node[box=PrimaryMid] at (5,0)
-    {دموکراسی\\توافقی};
+    {\fa{دموکراسی}\\\fa{توافقی}};
 
   \node[box=PrimaryLight] at (-1.8,-2.6)
-    {خودمختاری\\سرزمینی};
+    {\fa{خودمختاری}\\\fa{سرزمینی}};
 
   \node[box=PrimaryDark] at (1.8,-2.6)
-    {فدرالیسم\\چندملیتی};
+    {\fa{فدرالیسم}\\\fa{چندملیتی}};
 
   \node[box=AccentCopper] at (5,-2.6)
-    {ترتیبات\\نامتقارن};
+    {\fa{ترتیبات}\\\fa{نامتقارن}};
 \end{tikzpicture}
 \caption{طیف نهادی مدیریت تنوع}
 \label{fig:institutional-spectrum}
@@ -135,12 +135,12 @@
     fa node, font=\small\bfseries, text=PrimaryDark
   }
 ]
-  \node[roof] (roof) at (0,4) {دموکراسی توافقی};
-  \node[pillar] (p1) at (-5,2) {ائتلاف\\بزرگ};
-  \node[pillar] (p2) at (-1.7,2) {حق وتو\\متقابل};
-  \node[pillar] (p3) at (1.7,2) {تناسب در\\نمایندگی};
-  \node[pillar] (p4) at (5,2) {خودمختاری\\بخش‌ها};
-  \node[base] (base) at (0,0.3) {جامعه‌ی عمیقاً چندپاره};
+  \node[roof] (roof) at (0,4) {\fa{دموکراسی توافقی}};
+  \node[pillar] (p1) at (-5,2) {\fa{ائتلاف}\\\fa{بزرگ}};
+  \node[pillar] (p2) at (-1.7,2) {\fa{حق وتو}\\\fa{متقابل}};
+  \node[pillar] (p3) at (1.7,2) {\fa{تناسب در}\\\fa{نمایندگی}};
+  \node[pillar] (p4) at (5,2) {\fa{خودمختاری}\\\fa{بخش‌ها}};
+  \node[base] (base) at (0,0.3) {\fa{جامعه‌ی عمیقاً چندپاره}};
 
   \draw[draw=PrimaryMid, thick] (p1.north) -- ([yshift=-2pt]roof.south -| p1);
   \draw[draw=PrimaryMid, thick] (p2.north) -- ([yshift=-2pt]roof.south -| p2);
@@ -333,16 +333,16 @@
   },
   conn/.style={-{Stealth[length=5pt]}, thick, PrimaryMidX70}
 ]
-  \node[center] (c) {معیارهای\\ارزیابی};
+  \node[center] (c) {\fa{معیارهای}\\\fa{ارزیابی}};
 
-  \node[criterion, above=2cm of c] (m1) {ثبات سیاسی};
-  \node[criterion, above right=1.2cm and 2.8cm of c] (m2) {رضایت اقلیت‌ها};
-  \node[criterion, right=3cm of c] (m3) {دموکراسی و مشارکت};
-  \node[criterion, below right=1.2cm and 2.8cm of c] (m4) {عدالت توزیعی};
-  \node[criterion, below=2cm of c] (m5) {یکپارچگی سرزمینی};
-  \node[criterion, below left=1.2cm and 2.8cm of c] (m6) {حاکمیت قانون};
-  \node[criterion, left=3cm of c] (m7) {کارآمدی اداری};
-  \node[criterion, above left=1.2cm and 2.8cm of c] (m8) {به‌رسمیت‌شناسی هویت‌ها};
+  \node[criterion, above=2cm of c] (m1) {\fa{ثبات سیاسی}};
+  \node[criterion, above right=1.2cm and 2.8cm of c] (m2) {\fa{رضایت اقلیت‌ها}};
+  \node[criterion, right=3cm of c] (m3) {\fa{دموکراسی و مشارکت}};
+  \node[criterion, below right=1.2cm and 2.8cm of c] (m4) {\fa{عدالت توزیعی}};
+  \node[criterion, below=2cm of c] (m5) {\fa{یکپارچگی سرزمینی}};
+  \node[criterion, below left=1.2cm and 2.8cm of c] (m6) {\fa{حاکمیت قانون}};
+  \node[criterion, left=3cm of c] (m7) {\fa{کارآمدی اداری}};
+  \node[criterion, above left=1.2cm and 2.8cm of c] (m8) {\fa{به‌رسمیت‌شناسی هویت‌ها}};
 
   \foreach \n in {m1,m2,m3,m4,m5,m6,m7,m8}
     \draw[conn] (c) -- (\n);
@@ -370,18 +370,18 @@
 \begin{tikzpicture}[
   node distance=0.8cm and 1.5cm,
   phase/.style={
-    draw=#1, fill=#1, fill opacity=0.10, rounded corners=8pt, line width=1pt,
+    draw=#1, fill=#1!12, text opacity=1, rounded corners=8pt, line width=1pt,
     minimum width=3.5cm, minimum height=1.5cm, align=center,
-    fa node, font=\small\bfseries, text=#1
+    fa node, font=\small\bfseries, text=PrimaryDark, text opacity=1
   },
   arr/.style={-{Stealth[length=6pt]}, thick, #1}
 ]
-  \node[phase=DangerRed] (p1) {تنوع\\و مطالبات};
-  \node[phase=WarningOrange, right=2cm of p1] (p2) {شناسایی\\مسئله};
-  \node[phase=AccentGold, right=2cm of p2] (p3) {طراحی\\نهادی};
-  \node[phase=SuccessGreen, below=2cm of p3] (p4) {اجرا\\و توزیع منابع};
-  \node[phase=PrimaryMid, below=2cm of p2] (p5) {پایش\\و اصلاح};
-  \node[phase=PrimaryDark, below=2cm of p1] (p6) {ثبات\\و توسعه};
+  \node[phase=DangerRed] (p1) {\fa{تنوع}\\\fa{و مطالبات}};
+  \node[phase=WarningOrange, right=2cm of p1] (p2) {\fa{شناسایی}\\\fa{مسئله}};
+  \node[phase=AccentGold, right=2cm of p2] (p3) {\fa{طراحی}\\\fa{نهادی}};
+  \node[phase=SuccessGreen, below=2cm of p3] (p4) {\fa{اجرا}\\\fa{و توزیع منابع}};
+  \node[phase=PrimaryMid, below=2cm of p2] (p5) {\fa{پایش}\\\fa{و اصلاح}};
+  \node[phase=PrimaryDark, below=2cm of p1] (p6) {\fa{ثبات}\\\fa{و توسعه}};
 
   \draw[arr=WarningOrange] (p1) -- (p2);
   \draw[arr=AccentGold] (p2) -- (p3);
@@ -389,7 +389,7 @@
   \draw[arr=PrimaryMid] (p4) -- (p5);
   \draw[arr=PrimaryDark] (p5) -- (p6);
   \draw[arr=DangerRed, dashed] (p6) -- (p1)
-    node[midway, left, fa node, text=DangerRed, font=\footnotesize] {بازخورد};
+    node[midway, left, fa node, text=DangerRed, font=\footnotesize] {\fa{بازخورد}};
 \end{tikzpicture}
 \caption{الگوی فرایندی مدیریت نهادی تنوع}
 \label{fig:process-model}

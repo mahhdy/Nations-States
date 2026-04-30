@@ -52,21 +52,21 @@
 \centering
 \begin{tikzpicture}[
   box/.style={
-    draw=#1, fill=#1, fill opacity=0.10, rounded corners=8pt,
+    draw=#1, fill=#1!10, text opacity=1, rounded corners=8pt,
     minimum width=3.6cm, minimum height=1.5cm,
     align=center, fa node, font=\small\bfseries, text=TextDark
   },
   arr/.style={-{Stealth[length=5pt]}, thick, PrimaryMid}
 ]
-\node[box=DangerRed] (crisis) at (0,3.8) {بحران عمیق\\بی‌اعتمادی و تعارض};
-\node[box=AccentGold] (design) at (0,1.5) {طراحی تقسیم قدرت\\فدرالیسم / توافق‌گرایی / خودگردانی};
-\node[box=SuccessGreen] (outcome) at (0,-0.8) {کاهش خشونت / همزیستی\\یا بن‌بست و دولت کم‌کارکرد};
+\node[box=DangerRed] (crisis) at (0,3.8) {\fa{بحران عمیق}\\\fa{بی‌اعتمادی و تعارض}};
+\node[box=AccentGold] (design) at (0,1.5) {\fa{طراحی تقسیم قدرت}\\\fa{فدرالیسم / توافق‌گرایی / خودگردانی}};
+\node[box=SuccessGreen] (outcome) at (0,-0.8) {\fa{کاهش خشونت / همزیستی}\\\fa{یا بن‌بست و دولت کم‌کارکرد}};
 
 \draw[arr] (crisis) -- (design);
 \draw[arr] (design) -- (outcome);
 
 \node[fa node, text=TextMid, font=\small, align=center] at (5.1,1.5)
-{در شرایط بحران، طراحی نهادی\\هم‌زمان \textbf{ضروری} و \textbf{پرخطر} است};
+{\fa{در شرایط بحران، طراحی نهادی}\\\fa{هم‌زمان \textbf{ضروری} و \textbf{پرخطر} است}};
 \end{tikzpicture}
 \caption{منطق کلیِ تقسیم قدرت در شرایط بحران}
 \label{fig:power-sharing-crisis-logic}
@@ -212,19 +212,19 @@ X
 \centering
 \begin{tikzpicture}[
   box/.style={
-    draw=#1, fill=#1, fill opacity=0.10, rounded corners=8pt,
+    draw=#1, fill=#1!10, text opacity=1, rounded corners=8pt,
     minimum width=3.8cm, minimum height=1.4cm,
     align=center, fa node, font=\small\bfseries, text=TextDark
   },
   arr/.style={-{Stealth[length=5pt]}, thick, PrimaryMid}
 ]
-\node[box=PrimaryDark] (fed) at (0,4) {فدراسیون بلژیک};
+\node[box=PrimaryDark] (fed) at (0,4) {\fa{فدراسیون بلژیک}};
 
-\node[box=PrimaryMid] (regions) at (-3.5,1.6) {مناطق\\فلاندر، والونیا، بروکسل};
-\node[box=AccentGold] (communities) at (3.5,1.6) {جوامع\\فلاندری، فرانسوی، آلمانی‌زبان};
+\node[box=PrimaryMid] (regions) at (-3.5,1.6) {\fa{مناطق}\\\fa{فلاندر، والونیا، بروکسل}};
+\node[box=AccentGold] (communities) at (3.5,1.6) {\fa{جوامع}\\\fa{فلاندری، فرانسوی، آلمانی‌زبان}};
 
-\node[box=SuccessGreen] (territorial) at (-3.5,-0.8) {صلاحیت‌های سرزمینی\\اقتصاد، توسعه، حمل‌ونقل...};
-\node[box=AccentCopper] (cultural) at (3.5,-0.8) {صلاحیت‌های فرهنگی/آموزشی\\زبان، آموزش، فرهنگ...};
+\node[box=SuccessGreen] (territorial) at (-3.5,-0.8) {\fa{صلاحیت‌های سرزمینی}\\\fa{اقتصاد، توسعه، حمل‌ونقل...}};
+\node[box=AccentCopper] (cultural) at (3.5,-0.8) {\fa{صلاحیت‌های فرهنگی/آموزشی}\\\fa{زبان، آموزش، فرهنگ...}};
 
 \draw[arr] (fed) -- (regions);
 \draw[arr] (fed) -- (communities);
@@ -377,17 +377,17 @@ X
 \centering
 \begin{tikzpicture}[
   box/.style={
-    draw=#1, fill=#1, fill opacity=0.10, rounded corners=8pt,
+    draw=#1, fill=#1!10, text opacity=1, rounded corners=8pt,
     minimum width=3.9cm, minimum height=1.45cm,
     align=center, fa node, font=\small\bfseries, text=TextDark
   },
   arr/.style={-{Stealth[length=5pt]}, thick, PrimaryMid}
 ]
-\node[box=PrimaryDark] (iraq) at (0,4) {عراقِ فدرال\\قانون اساسی ۲۰۰۵};
-\node[box=PrimaryMid] (center) at (-4,1.5) {نهادهای فدرال\\دولت، پارلمان، قوه‌ی قضاییه};
-\node[box=AccentGold] (krg) at (4,1.5) {اقلیم کردستان\\خودگردانی نهادینه‌شده};
-\node[box=SuccessGreen] (quota) at (-4,-1) {عرف‌های سهمیه‌ای\\در مناصب کلان};
-\node[box=AccentCopper] (disputes) at (4,-1) {مناقشات بر سر\\نفت، بودجه، سرزمین‌های مورد اختلاف};
+\node[box=PrimaryDark] (iraq) at (0,4) {\fa{عراقِ فدرال}\\\fa{قانون اساسی ۲۰۰۵}};
+\node[box=PrimaryMid] (center) at (-4,1.5) {\fa{نهادهای فدرال}\\\fa{دولت، پارلمان، قوه‌ی قضاییه}};
+\node[box=AccentGold] (krg) at (4,1.5) {\fa{اقلیم کردستان}\\\fa{خودگردانی نهادینه‌شده}};
+\node[box=SuccessGreen] (quota) at (-4,-1) {\fa{عرف‌های سهمیه‌ای}\\\fa{در مناصب کلان}};
+\node[box=AccentCopper] (disputes) at (4,-1) {\fa{مناقشات بر سر}\\\fa{نفت، بودجه، سرزمین‌های مورد اختلاف}};
 
 \draw[arr] (iraq) -- (center);
 \draw[arr] (iraq) -- (krg);
@@ -519,17 +519,17 @@ X
 \centering
 \begin{tikzpicture}[
   box/.style={
-    draw=#1, fill=#1, fill opacity=0.10, rounded corners=8pt,
+    draw=#1, fill=#1!10, text opacity=1, rounded corners=8pt,
     minimum width=4.1cm, minimum height=1.5cm,
     align=center, fa node, font=\small\bfseries, text=TextDark
   },
   arr/.style={-{Stealth[length=5pt]}, thick, PrimaryMid}
 ]
-\node[box=PrimaryDark] (eth) at (0,4) {جمهوری فدرال دموکراتیک اتیوپی};
-\node[box=PrimaryMid] (nations) at (0,1.7) {ملت‌ها، ملیت‌ها و خلق‌ها\\به‌عنوان مبنای نظم};
-\node[box=AccentGold] (regions) at (-4,0) {ایالت‌های منطقه‌ای\\عمدتاً هویت‌مبنا};
-\node[box=SuccessGreen] (rights) at (0,0) {حق خودگردانی\\و در نظریه، حق جدایی};
-\node[box=AccentCopper] (party) at (4,0) {حزب مسلط و کنترل مرکزی\\در عمل};
+\node[box=PrimaryDark] (eth) at (0,4) {\fa{جمهوری فدرال دموکراتیک اتیوپی}};
+\node[box=PrimaryMid] (nations) at (0,1.7) {\fa{ملت‌ها، ملیت‌ها و خلق‌ها}\\\fa{به‌عنوان مبنای نظم}};
+\node[box=AccentGold] (regions) at (-4,0) {\fa{ایالت‌های منطقه‌ای}\\\fa{عمدتاً هویت‌مبنا}};
+\node[box=SuccessGreen] (rights) at (0,0) {\fa{حق خودگردانی}\\\fa{و در نظریه، حق جدایی}};
+\node[box=AccentCopper] (party) at (4,0) {\fa{حزب مسلط و کنترل مرکزی}\\\fa{در عمل}};
 
 \draw[arr] (eth) -- (nations);
 \draw[arr] (nations) -- (regions);
@@ -648,17 +648,17 @@ X
 \centering
 \begin{tikzpicture}[
   box/.style={
-    draw=#1, fill=#1, fill opacity=0.10, rounded corners=8pt,
+    draw=#1, fill=#1!10, text opacity=1, rounded corners=8pt,
     minimum width=4cm, minimum height=1.45cm,
     align=center, fa node, font=\small\bfseries, text=TextDark
   },
   arr/.style={-{Stealth[length=5pt]}, thick, PrimaryMid}
 ]
-\node[box=PrimaryDark] (bih) at (0,4) {بوسنی و هرزگوین\\نظم دیتون};
-\node[box=PrimaryMid] (fbih) at (-4,1.5) {فدراسیون بوسنی و هرزگوین};
-\node[box=AccentGold] (rs) at (4,1.5) {جمهوری صربسکا};
-\node[box=SuccessGreen] (shared) at (0,-0.7) {نهادهای مرکزی مشترک\\ریاست جمعی، وتو، سهمیه‌بندی};
-\node[box=AccentCopper] (ohr) at (0,-3) {نظارت و مداخله‌ی بین‌المللی\\نماینده‌ی عالی};
+\node[box=PrimaryDark] (bih) at (0,4) {\fa{بوسنی و هرزگوین}\\\fa{نظم دیتون}};
+\node[box=PrimaryMid] (fbih) at (-4,1.5) {\fa{فدراسیون بوسنی و هرزگوین}};
+\node[box=AccentGold] (rs) at (4,1.5) {\fa{جمهوری صربسکا}};
+\node[box=SuccessGreen] (shared) at (0,-0.7) {\fa{نهادهای مرکزی مشترک}\\\fa{ریاست جمعی، وتو، سهمیه‌بندی}};
+\node[box=AccentCopper] (ohr) at (0,-3) {\fa{نظارت و مداخله‌ی بین‌المللی}\\\fa{نماینده‌ی عالی}};
 
 \draw[arr] (bih) -- (fbih);
 \draw[arr] (bih) -- (rs);
@@ -804,7 +804,7 @@ X
   height=8.8cm,
   ybar,
   bar width=8pt,
-  ylabel={امتیاز تقریبی از ۱۰},
+  ylabel={\fa{امتیاز تقریبی از ۱۰}},
   symbolic x coords={
     {کاهش خشونت},
     {کارآمدی دولت},

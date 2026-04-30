@@ -83,11 +83,11 @@
   },
   arrow/.style={-{Stealth[length=6pt]}, line width=1.2pt, PrimaryMid}
 ]
-  \node[center] (state) {دولت\\\en{\footnotesize State}};
-  \node[element, above=1.8cm of state] (territory) {قلمرو\\\en{\footnotesize Territory}};
-  \node[element, below=1.8cm of state] (pop) {جمعیت\\\en{\footnotesize Population}};
-  \node[element, left=2.2cm of state] (gov) {حکومت\\\en{\footnotesize Government}};
-  \node[element, right=2.2cm of state] (sov) {حاکمیت\\\en{\footnotesize Sovereignty}};
+  \node[center] (state) {\fa{دولت}\\\en{\footnotesize State}};
+  \node[element, above=1.8cm of state] (territory) {\fa{قلمرو}\\\en{\footnotesize Territory}};
+  \node[element, below=1.8cm of state] (pop) {\fa{جمعیت}\\\en{\footnotesize Population}};
+  \node[element, left=2.2cm of state] (gov) {\fa{حکومت}\\\en{\footnotesize Government}};
+  \node[element, right=2.2cm of state] (sov) {\fa{حاکمیت}\\\en{\footnotesize Sovereignty}};
 
   \draw[arrow] (state) -- (territory);
   \draw[arrow] (state) -- (pop);
@@ -140,22 +140,22 @@
 \begin{figure}[htbp]
 \centering
 \begin{tikzpicture}[
-  venn/.style={draw=#1, fill=#1, fill opacity=0.15, line width=1pt},
+  venn/.style={draw=#1, fill=#1!15, text opacity=1, line width=1pt},
   label/.style={fa node, font=\small\bfseries}
 ]
   \begin{scope}[shift={(0,0)}]
     \filldraw[venn=PrimaryMid] (-1.2,0) circle (2.1cm);
     \filldraw[venn=AccentGold] (1.2,0) circle (2.1cm);
 
-    \node[label, text=PrimaryDark] at (-2.2,1.8) {ملت مدنی};
-    \node[label, text=AccentCopper] at (2.2,1.8) {ملت قومی};
+    \node[label, text=PrimaryDark] at (-2.2,1.8) {\fa{ملت مدنی}};
+    \node[label, text=AccentCopper] at (2.2,1.8) {\fa{ملت قومی}};
 
     \node[align=center, fa node, font=\footnotesize, text width=2.6cm] at (-2.0,-0.1)
-      {شهروندی\\قانون\\اراده‌ی سیاسی};
+      {\fa{شهروندی}\\\fa{قانون}\\\fa{اراده‌ی سیاسی}};
     \node[align=center, fa node, font=\footnotesize, text width=2.6cm] at (2.0,-0.1)
-      {زبان\\تبار\\حافظه‌ی تاریخی};
+      {\fa{زبان}\\\fa{تبار}\\\fa{حافظه‌ی تاریخی}};
     \node[align=center, fa node, font=\footnotesize\bfseries, text=PrimaryDark] at (0,0)
-      {بیشتر ملت‌های\\واقعی، ترکیبی‌اند};
+      {\fa{بیشتر ملت‌های}\\\fa{واقعی، ترکیبی‌اند}};
   \end{scope}
 \end{tikzpicture}
 \caption{دو قطب مفهومی ملت: مدنی و قومی}
@@ -256,26 +256,80 @@
 \begin{figure}[htbp]
 \centering
 \begin{tikzpicture}[
-  axis/.style={->, thick, PrimaryDark},
-  labelstyle/.style={fa node, text=PrimaryDark, font=\small\bfseries},
-  quad/.style={rounded corners=6pt, minimum width=5.2cm, minimum height=2.5cm, align=center, fa node, font=\small}
+  axis/.style={
+    ->,
+    thick,
+    draw=PrimaryDark
+  },
+  labelstyle/.style={
+    text=PrimaryDark,
+    font=\small\bfseries
+  },
+  quad/.style={
+    rounded corners=6pt,
+    minimum width=4.5cm,
+    minimum height=2.5cm,
+    align=center,
+    font=\small
+  }
 ]
-  \draw[axis] (0,0) -- (10,0) node[below left=2pt and 6pt, labelstyle] {ظرفیت};
-  \draw[axis] (0,0) -- (0,8) node[above right=2pt and 2pt, labelstyle] {مشروعیت};
+  \draw[axis]
+    (0,0) -- (10,0)
+    node[below left=2pt and 6pt, labelstyle]
+    {\fa{\faTikZ{ظرفیت}}};
 
-  \node[quad, draw=DangerRed, fill=red!5] at (2.5,2)
-    {ظرفیت پایین\\مشروعیت پایین\\\textcolor{DangerRed}{دولت شکننده}};
-  \node[quad, draw=WarningOrange, fill=WarningOrangeX10] at (7.5,2)
-    {ظرفیت بالا\\مشروعیت پایین\\\textcolor{WarningOrange}{دولت اقتدارگرا}};
-  \node[quad, draw=AccentGold, fill=BgLightGold] at (2.5,6)
-    {ظرفیت پایین\\مشروعیت بالا\\\textcolor{AccentCopper}{دولت محبوب اما ناتوان}};
-  \node[quad, draw=SuccessGreen, fill=green!5] at (7.5,6)
-    {ظرفیت بالا\\مشروعیت بالا\\\textcolor{SuccessGreen}{دولت پایدار}};
+  \draw[axis]
+    (0,0) -- (0,8)
+    node[above right=2pt and 2pt, labelstyle]
+    {\fa{\faTikZ{مشروعیت}}};
+
+  \node[
+    quad,
+    draw=DangerRed,
+    fill=DangerRedX5
+  ] at (2.5,2)
+  {
+    \fa{\faTikZ{ظرفیت پایین}}\\
+    \fa{\faTikZ{مشروعیت پایین}}\\
+    \fa{\textcolor{DangerRed}{\faTikZ{دولت شکننده}}}
+  };
+
+  \node[
+    quad,
+    draw=WarningOrange,
+    fill=WarningOrangeX10
+  ] at (7.5,2)
+  {
+    \fa{\faTikZ{ظرفیت بالا}}\\
+    \fa{\faTikZ{مشروعیت پایین}}\\
+    \fa{\textcolor{WarningOrange}{\faTikZ{دولت اقتدارگرا}}}
+  };
+
+  \node[
+    quad,
+    draw=AccentGold,
+    fill=BgLightGold
+  ] at (2.5,6)
+  {
+    \fa{\faTikZ{ظرفیت پایین}}\\
+    \fa{\faTikZ{مشروعیت بالا}}\\
+    \fa{\textcolor{AccentCopper}{\faTikZ{دولت محبوب اما ناتوان}}}
+  };
+
+  \node[
+    quad,
+    draw=SuccessGreen,
+    fill=SuccessGreenX5
+  ] at (7.5,6)
+  {
+    \fa{\faTikZ{ظرفیت بالا}}\\
+    \fa{\faTikZ{مشروعیت بالا}}\\
+    \fa{\textcolor{SuccessGreen}{\faTikZ{دولت پایدار}}}
+  };
 \end{tikzpicture}
 \caption{چهار وضعیت ایده‌آلی بر پایه‌ی ظرفیت و مشروعیت}
 \label{fig:capacity-legitimacy}
 \end{figure}
-
 % ============================================================
 \section{دولت‌سازی، ملت‌سازی و رژیم‌سازی}
 % ============================================================
@@ -327,13 +381,13 @@
   },
   arrow/.style={-{Stealth[length=5pt]}, thick, AccentGold}
 ]
-  \node[box] (s) at (0,0) {دولت‌سازی};
-  \node[box, right=2.5cm of s] (n) {ملت‌سازی};
-  \node[box, right=2.5cm of n] (r) {رژیم‌سازی};
+  \node[box] (s) at (0,0) {\fa{دولت‌سازی}};
+  \node[box, right=2.5cm of s] (n) {\fa{ملت‌سازی}};
+  \node[box, right=2.5cm of n] (r) {\fa{رژیم‌سازی}};
 
   \draw[arrow] (s) -- (n);
   \draw[arrow] (n) -- (r);
-  \draw[draw=PrimaryDark, dashed, thick, -{Stealth[length=4pt]}] (r.south) to[bend right=20] node[below, fa node, font=\scriptsize] {بازخورد} (s.south);
+  \draw[draw=PrimaryDark, dashed, thick, -{Stealth[length=4pt]}] (r.south) to[bend right=20] node[below, fa node, font=\scriptsize] {\fa{بازخورد}} (s.south);
 \end{tikzpicture}
 \caption{رابطه‌ی تحلیلی میان دولت‌سازی، ملت‌سازی و رژیم‌سازی}
 \label{fig:state-nation-regime-cycle}
@@ -432,18 +486,18 @@
   },
   arrow/.style={-{Stealth[length=5pt]}, thick, PrimaryDark}
 ]
-  \node[block] (war) {جنگ و رقابت\\نظامی};
-  \node[block, right=of war] (extract) {استخراج\\منابع};
-  \node[block, right=of extract] (bureau) {بوروکراسی\\و مالیات};
-  \node[block, below=of bureau] (army) {ارتش دائمی};
-  \node[block, below=of war] (state) {دولت مدرن};
+  \node[block] (war) {\fa{جنگ و رقابت}\\\fa{نظامی}};
+  \node[block, right=of war] (extract) {\fa{استخراج}\\\fa{منابع}};
+  \node[block, right=of extract] (bureau) {\fa{بوروکراسی}\\\fa{و مالیات}};
+  \node[block, below=of bureau] (army) {\fa{ارتش دائمی}};
+  \node[block, below=of war] (state) {\fa{دولت مدرن}};
 
   \draw[arrow] (war) -- (extract);
   \draw[arrow] (extract) -- (bureau);
   \draw[arrow] (bureau) -- (army);
   \draw[arrow] (army) -- (state);
   \draw[arrow, dashed, draw=AccentCopper] (state) -- (war)
-    node[midway, left, fa node, text=AccentCopper, font=\footnotesize] {بازخورد};
+    node[midway, left, fa node, text=AccentCopper, font=\footnotesize] {\fa{بازخورد}};
 \end{tikzpicture}
 \caption{چرخه‌ی تیلی: جنگ، استخراج و دولت‌سازی}
 \label{fig:tilly-cycle}
@@ -518,22 +572,22 @@
 \centering
 \begin{tikzpicture}[
   typebox/.style={
-    draw=#1, fill=#1, fill opacity=0.10, rounded corners=7pt,
-    minimum width=4.1cm, minimum height=1.4cm,
-    align=center, fa node, font=\footnotesize\bfseries, text=TextDark
+    draw=#1, fill=#1!10, text opacity=1, rounded corners=7pt,
+    minimum width=3.5cm, minimum height=1.4cm,
+    align=center, fa node, font=\footnotesize\bfseries, text=PrimaryDark
   }
 ]
-\node[typebox=PrimaryMid] at (0,4) {دولت متمرکز};
-\node[typebox=AccentGold] at (5,4) {دولت فدرال};
-\node[typebox=AccentCopper] at (10,4) {دولت چندملیتی};
+\node[typebox=PrimaryMid] at (0,4) {\fa{دولت متمرکز}};
+\node[typebox=AccentGold] at (5,4) {\fa{دولت فدرال}};
+\node[typebox=AccentCopper] at (10,4) {\fa{دولت چندملیتی}};
 
-\node[typebox=WarningOrange] at (0,1.8) {دولت پسااستعماری};
-\node[typebox=DangerRed] at (5,1.8) {دولت شکننده};
-\node[typebox=SuccessGreen] at (10,1.8) {دولت توسعه‌گرا};
+\node[typebox=WarningOrange] at (0,1.8) {\fa{دولت پسااستعماری}};
+\node[typebox=DangerRed] at (5,1.8) {\fa{دولت شکننده}};
+\node[typebox=SuccessGreen] at (10,1.8) {\fa{دولت توسعه‌گرا}};
 
-\draw[draw=PrimaryDark, dashed, rounded corners=10pt] (-2,0.7) rectangle (12,5);
+\draw[draw=PrimaryDark, dashed, rounded corners=10pt] (-2.5,0.7) rectangle (12.5,5);
 \node[above right, fa node, text=PrimaryDark, font=\small\bfseries] at (-2,5)
-{سنخ‌های تحلیلی دولت};
+{\fa{سنخ‌های تحلیلی دولت}};
 \end{tikzpicture}
 \caption{سنخ‌های تحلیلی دولت در سیاست تطبیقی}
 \label{fig:state-types-map}
@@ -682,23 +736,23 @@
 \centering
 \begin{tikzpicture}[
   statebox/.style={
-    draw=#1, fill=#1, fill opacity=0.10, rounded corners=8pt,
+    draw=#1, fill=#1!12, rounded corners=8pt,
     minimum width=3.2cm, minimum height=1.4cm, align=center,
-    fa node, font=\footnotesize\bfseries, text=TextDark
+    fa node, font=\footnotesize\bfseries, text=TextDark, text opacity=1
   },
   flow/.style={-{Stealth[length=5pt]}, thick, PrimaryMid}
 ]
-  \node[statebox=DangerRed] (a) at (0,0) {دولت انکارگر};
-  \node[statebox=WarningOrange] (b) at (4.2,0) {دولت همگون‌ساز};
-  \node[statebox=AccentGold] (c) at (8.4,0) {دولت توافقی};
-  \node[statebox=SuccessGreen] (d) at (12.6,0) {دولت چندسطحی};
+  \node[statebox=DangerRed] (a) at (0,0) {\fa{دولت انکارگر}};
+  \node[statebox=WarningOrange] (b) at (4.2,0) {\fa{دولت همگون‌ساز}};
+  \node[statebox=AccentGold] (c) at (8.4,0) {\fa{دولت توافقی}};
+  \node[statebox=SuccessGreen] (d) at (12.6,0) {\fa{دولت چندسطحی}};
 
   \draw[flow] (a) -- (b);
   \draw[flow] (b) -- (c);
   \draw[flow] (c) -- (d);
 
-  \node[below=0.6cm of a, fa node, text=TextMid, font=\scriptsize] {پذیرش کمِ تنوع};
-  \node[below=0.6cm of d, fa node, text=TextMid, font=\scriptsize] {پذیرش بیشترِ تنوع};
+  \node[below=0.6cm of a, fa node, text=TextMid, font=\scriptsize] {\fa{پذیرش کمِ تنوع}};
+  \node[below=0.6cm of d, fa node, text=TextMid, font=\scriptsize] {\fa{پذیرش بیشترِ تنوع}};
 \end{tikzpicture}
 \caption{طیف واکنش دولت‌ها به تنوع اجتماعی}
 \label{fig:diversity-spectrum}
@@ -733,12 +787,12 @@
   },
   arrow/.style={-{Stealth[length=5pt]}, thick, AccentCopper}
 ]
-  \node[main] (iran) at (0,0) {ایران};
+  \node[main] (iran) at (0,0) {\fa{ایران}};
 
-  \node[side] (a) at (0,3.2) {سنت تاریخی\\دولت‌داری};
-  \node[side] (b) at (-4.5,0) {تنوع قومی، زبانی\\و منطقه‌ای};
-  \node[side] (c) at (4.5,0) {تمرکزگرایی\\مدرن};
-  \node[side] (d) at (0,-3.2) {مسئله‌ی پیوند\\وحدت و تنوع};
+  \node[side] (a) at (0,3.2) {\fa{سنت تاریخی}\\\fa{دولت‌داری}};
+  \node[side] (b) at (-4.5,0) {\fa{تنوع قومی، زبانی}\\\fa{و منطقه‌ای}};
+  \node[side] (c) at (4.5,0) {\fa{تمرکزگرایی}\\\fa{مدرن}};
+  \node[side] (d) at (0,-3.2) {\fa{مسئله‌ی پیوند}\\\fa{وحدت و تنوع}};
 
   \draw[arrow] (iran) -- (a);
   \draw[arrow] (iran) -- (b);

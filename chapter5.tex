@@ -37,19 +37,19 @@
 \centering
 \begin{tikzpicture}[
   casebox/.style={
-    draw=#1, fill=#1, fill opacity=0.10, rounded corners=8pt,
+    draw=#1, fill=#1!10, text opacity=1, rounded corners=8pt,
     minimum width=4cm, minimum height=2cm, align=center,
     fa node, font=\small\bfseries, text=TextDark,
     drop shadow={opacity=0.1}
   }
 ]
-  \node[casebox=PrimaryMid] (india) at (0,0) {هند\\[4pt]\footnotesize فدرالیسم زبانی--نامتقارن\\دموکراسی توده‌ای};
-  \node[casebox=SuccessGreen] (swiss) at (5.2,0) {سوئیس\\[4pt]\footnotesize فدرالیسم تاریخی\\اجماع و دموکراسی مستقیم};
-  \node[casebox=AccentGold] (canada) at (10.4,0) {کانادا\\[4pt]\footnotesize فدرالیسم چندملیتی\\دوزبانگی و کبک};
+  \node[casebox=PrimaryMid] (india) at (0,0) {\fa{هند}\\\fa{[4pt]\footnotesize فدرالیسم زبانی--نامتقارن}\\\fa{دموکراسی توده‌ای}};
+  \node[casebox=SuccessGreen] (swiss) at (5.2,0) {\fa{سوئیس}\\\fa{[4pt]\footnotesize فدرالیسم تاریخی}\\\fa{اجماع و دموکراسی مستقیم}};
+  \node[casebox=AccentGold] (canada) at (10.4,0) {\fa{کانادا}\\\fa{[4pt]\footnotesize فدرالیسم چندملیتی}\\\fa{دوزبانگی و کبک}};
 
   \draw[draw=PrimaryDark, dashed, rounded corners=8pt] (-2,-1.6) rectangle (12.4,1.6);
   \node[above right, fa node, text=PrimaryDark, font=\small\bfseries] at (-2,1.6)
-  {سه مسیر متفاوتِ فدرالیسمِ نسبتاً موفق};
+  {\fa{سه مسیر متفاوتِ فدرالیسمِ نسبتاً موفق}};
 \end{tikzpicture}
 \caption{سه مسیر متفاوتِ فدرالیسم در جوامع متنوع}
 \label{fig:three-federal-paths}
@@ -166,18 +166,18 @@
   },
   arr/.style={-{Stealth[length=5pt]}, thick, PrimaryMid}
 ]
-  \node[level] (fed) {حکومت اتحادی\\(دهلی نو)};
-  \node[level, below=1.5cm of fed] (state) {ایالت‌ها و قلمروهای اتحادی};
-  \node[level, below=1.5cm of state] (local) {حکومت‌های محلی\\(پنچایات و شهرداری‌ها)};
+  \node[level] (fed) {\fa{حکومت اتحادی}\\\fa{(دهلی نو)}};
+  \node[level, below=1.5cm of fed] (state) {\fa{ایالت‌ها و قلمروهای اتحادی}};
+  \node[level, below=1.5cm of state] (local) {\fa{حکومت‌های محلی}\\\fa{(پنچایات و شهرداری‌ها)}};
 
   \draw[arr] (fed) -- (state)
-    node[midway, right, fa node, text=TextMid, font=\footnotesize] {فهرست اتحادی، ایالتی و مشترک};
+    node[midway, right, fa node, text=TextMid, font=\footnotesize] {\fa{فهرست اتحادی، ایالتی و مشترک}};
   \draw[arr] (state) -- (local)
-    node[midway, right, fa node, text=TextMid, font=\footnotesize] {اصلاحیه‌های ۷۳ و ۷۴};
+    node[midway, right, fa node, text=TextMid, font=\footnotesize] {\fa{اصلاحیه‌های ۷۳ و ۷۴}};
 
-  \node[sublevel, right=2.7cm of fed] (supreme) {دادگاه عالی};
-  \node[sublevel, right=2.7cm of state] (comm) {کمیسیون‌های\\زبانی/اجتماعی};
-  \node[sublevel, left=2.7cm of state] (gov) {فرمانداران\\(منصوب مرکز)};
+  \node[sublevel, right=2.7cm of fed] (supreme) {\fa{دادگاه عالی}};
+  \node[sublevel, right=2.7cm of state] (comm) {\fa{کمیسیون‌های}\\\fa{زبانی/اجتماعی}};
+  \node[sublevel, left=2.7cm of state] (gov) {\fa{فرمانداران}\\\fa{(منصوب مرکز)}};
 
   \draw[draw=AccentGold, thick, dashed] (fed) -- (supreme);
   \draw[draw=AccentGold, thick, dashed] (state) -- (comm);
@@ -336,17 +336,17 @@
 \centering
 \begin{tikzpicture}[
   box/.style={
-    draw=#1, fill=#1, fill opacity=0.10, rounded corners=8pt,
+    draw=#1, fill=#1!10, text opacity=1, rounded corners=8pt,
     minimum width=4cm, minimum height=1.5cm, align=center,
     fa node, font=\small\bfseries, text=TextDark
   },
   arr/.style={-{Stealth[length=5pt]}, thick, PrimaryMid}
 ]
-  \node[box=PrimaryDark] (federal) at (0,4) {فدراسیون سوئیس};
-  \node[box=PrimaryMid] (cantons) at (-4,1.5) {۲۶ کانتون\\خودمختاری بالا};
-  \node[box=AccentGold] (langs) at (0,1.5) {چهار زبان رسمی};
-  \node[box=SuccessGreen] (direct) at (4,1.5) {دموکراسی مستقیم\\و همه‌پرسی};
-  \node[box=AccentCopper] (consensus) at (0,-1) {فرهنگ اجماع، ائتلاف و سازش};
+  \node[box=PrimaryDark] (federal) at (0,4) {\fa{فدراسیون سوئیس}};
+  \node[box=PrimaryMid] (cantons) at (-4,1.5) {\fa{۲۶ کانتون}\\\fa{خودمختاری بالا}};
+  \node[box=AccentGold] (langs) at (0,1.5) {\fa{چهار زبان رسمی}};
+  \node[box=SuccessGreen] (direct) at (4,1.5) {\fa{دموکراسی مستقیم}\\\fa{و همه‌پرسی}};
+  \node[box=AccentCopper] (consensus) at (0,-1) {\fa{فرهنگ اجماع، ائتلاف و سازش}};
 
   \draw[arr] (federal) -- (cantons);
   \draw[arr] (federal) -- (langs);
@@ -460,17 +460,17 @@
 \centering
 \begin{tikzpicture}[
   box/.style={
-    draw=#1, fill=#1, fill opacity=0.10, rounded corners=8pt,
+    draw=#1, fill=#1!10, text opacity=1, rounded corners=8pt,
     minimum width=4cm, minimum height=1.5cm, align=center,
     fa node, font=\small\bfseries, text=TextDark
   },
   arr/.style={-{Stealth[length=5pt]}, thick, PrimaryMid}
 ]
-  \node[box=PrimaryDark] (can) at (0,4) {فدراسیون کانادا};
-  \node[box=PrimaryMid] (prov) at (-4.5,1.4) {استان‌ها\\اختیارات قابل‌توجه};
-  \node[box=AccentGold] (lang) at (0,1.4) {دوزبانگی رسمی\\انگلیسی/فرانسوی};
-  \node[box=SuccessGreen] (multi) at (4.5,1.4) {چندفرهنگ‌گرایی\\در سطح ملی};
-  \node[box=AccentCopper] (quebec) at (0,-1.2) {کبک به‌عنوان\\جامعه‌ای متمایز};
+  \node[box=PrimaryDark] (can) at (0,4) {\fa{فدراسیون کانادا}};
+  \node[box=PrimaryMid] (prov) at (-4.5,1.4) {\fa{استان‌ها}\\\fa{اختیارات قابل‌توجه}};
+  \node[box=AccentGold] (lang) at (0,1.4) {\fa{دوزبانگی رسمی}\\\fa{انگلیسی/فرانسوی}};
+  \node[box=SuccessGreen] (multi) at (4.5,1.4) {\fa{چندفرهنگ‌گرایی}\\\fa{در سطح ملی}};
+  \node[box=AccentCopper] (quebec) at (0,-1.2) {\fa{کبک به‌عنوان}\\\fa{جامعه‌ای متمایز}};
 
   \draw[arr] (can) -- (prov);
   \draw[arr] (can) -- (lang);
@@ -598,7 +598,7 @@
   width=14cm, height=9cm,
   ybar,
   bar width=10pt,
-  ylabel={امتیاز تقریبی از ۱۰},
+  ylabel={\fa{امتیاز تقریبی از ۱۰}},
   symbolic x coords={
     {ثبات},
     {شناسایی تنوع},

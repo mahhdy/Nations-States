@@ -1,32 +1,26 @@
 % colophon.tex
-% ============================================================
-%  صفحه‌ی پایانی (شناسنامه‌ی فنی)
-% ============================================================
-
-\clearpage
 \thispagestyle{empty}
-
 \begin{tikzpicture}[remember picture, overlay]
-  \fill[fill=PrimaryDark] (current page.south west) rectangle (current page.north east);
+  \node[at=(current page.center), fill=PrimaryDark, minimum width=\paperwidth, minimum height=\paperheight] {};
+  \node[at=(current page.center), 
+        draw=AccentGold, line width=3pt,
+        minimum width=0.8\paperwidth, minimum height=0.8\paperheight,
+        rounded corners=20pt] (border) {};
   
-  % Content
-  \node[text width=12cm, align=center, text=white]
-    at (current page.center) {
-      {\color{AccentGold}\rule{8cm}{0.5pt}}\\[20pt]
-      {\Large\bfseries\color{AccentGold} شناسنامه‌ی فنّی کتاب}\\[20pt]
-      {\color{AccentGold}\rule{8cm}{0.5pt}}\\[30pt]
-      {\small
-        \begin{tabular}{rl}
-          \textcolor{AccentGold}{\bfseries عنوان:} &
-            دولت، ملت و تنوع قومی \\[6pt]
-          \textcolor{AccentGold}{\bfseries زیرعنوان:} &
-            مبانی نظری، الگوهای تطبیقی و راهنمای اجرایی برای ایران \\[6pt]
-          \textcolor{AccentGold}{\bfseries تألیف:} &
-           مهدی سالم \\[6pt]
-          \textcolor{AccentGold}{\bfseries حروف‌چینی:} &
-            \en{\XeLaTeX{} + TikZ + tcolorbox} \\[6pt]
+  \node[anchor=center, text=white, align=center] at (current page.center) {
+    \begin{minipage}{15cm}
+      \setRTL \centering
+      {\Huge\bfseries دولت، ملت و تنوع قومی}\\[1.5cm]
+      {\Large مدل‌هایی برای ایرانِ دموکراتیکِ آینده}\\[2cm]
+      
+      \centering
+      \begin{tabular}{r l}
+          \textcolor{AccentGold}{\bfseries نویسنده:} &
+            مهدی سالم \\[10pt]
+          \textcolor{AccentGold}{\bfseries طراحی و صفحه‌آرایی:} &
+            آنتی‌گراویتی \\[6pt]
           \textcolor{AccentGold}{\bfseries قلم فارسی:} &
-            \en{XB Niloofar / IRanSans} \\[6pt]
+            وزیرمتن / ساحل \\[6pt]
           \textcolor{AccentGold}{\bfseries قلم لاتین:} &
             \en{Libertinus Serif / Sans} \\[6pt]
           \textcolor{AccentGold}{\bfseries ویرایش:} &
@@ -37,15 +31,16 @@
             وزیری (\en{A4}) \\[6pt]
           \textcolor{AccentGold}{\bfseries شابک:} &
             \en{978-600-XXX-XXX-X}
-        \end{tabular}
-      }\\[30pt]
+        \end{tabular}\\[30pt]
+      
       {\color{AccentGold}\rule{8cm}{0.5pt}}\\[15pt]
       {\footnotesize\color{white!70}
         این کتاب با نرم‌افزارهای آزاد حروف‌چینی شده\\
         و تمامی نمودارها و تصاویر با \en{TikZ/PGF} تولید شده‌اند.\\[8pt]
         بازنشر با ذکر منبع بلامانع است.
       }
-    };
+    \end{minipage}
+  };
 \end{tikzpicture}
 
 \clearpage

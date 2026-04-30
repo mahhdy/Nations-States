@@ -72,6 +72,8 @@ footskip=1.2cm
 \colorlet{BgLightGoldX50}{BgLightGold!50}
 \colorlet{DangerRedX55}{DangerRed!55}
 \colorlet{DangerRedX60}{DangerRed!60}
+\colorlet{DangerRedX5}{DangerRed!5}
+\colorlet{SuccessGreenX5}{SuccessGreen!5}
 \colorlet{PrimaryDarkX10}{PrimaryDark!10}
 \colorlet{PrimaryLightX12}{PrimaryLight!12}
 \colorlet{PrimaryLightX15}{PrimaryLight!15}
@@ -127,9 +129,9 @@ footskip=1.2cm
 \pgfplotsset{
   compat=1.18,
   fa axis/.style={
-    tick label style={fa node, font=\small},
-    label style={fa node, font=\small},
-    legend style={fa node, font=\footnotesize},
+    tick label style={font=\small},
+    label style={font=\small},
+    legend style={font=\footnotesize},
   }
 }
 
@@ -144,7 +146,17 @@ footskip=1.2cm
 \usepackage{colortbl}
 \usepackage{rotating}
 \usepackage{adjustbox}
+\usepackage{placeins} % جلوگیری از فرار جدول‌ها و شکل‌ها از بخش خود
 \usepackage{siunitx}
+
+% تنظیمات قرارگیری floatها برای جلوگیری از سفیدی بیش از حد و جابجایی زیاد
+\renewcommand{\topfraction}{.85}
+\renewcommand{\bottomfraction}{.7}
+\renewcommand{\textfraction}{.15}
+\renewcommand{\floatpagefraction}{.66}
+\setcounter{topnumber}{3}
+\setcounter{bottomnumber}{3}
+\setcounter{totalnumber}{4}
 
 \sisetup{
   group-separator = {٬},
@@ -277,7 +289,7 @@ bibencoding=utf8
   unicode=true,
   pdfencoding=auto,
   pdfauthor={مهدی سالم},
-  pdftitle={دولت، ملت و تنوع قومی},
+  pdftitle={\fa{دولت، ملت و تنوع قومی}},
   pdfsubject={سیاست تطبیقی و مدیریت تنوع},
 }
 
@@ -335,11 +347,10 @@ bibencoding=utf8
 % تنظیم جهت RTL برای نودهای tikz
 \tikzset{
   fa node/.style={
-    execute at begin node=\setRTL,
     align=center
   },
   en node/.style={
-    execute at begin node=\setLTR
+    align=center
   },
   fanode/.style={
     fa node,
@@ -375,6 +386,8 @@ bibencoding=utf8
 \renewcommand{\contentsname}{\rl{فهرست مطالب}}
 \renewcommand{\listfigurename}{\rl{فهرست شکل‌ها}}
 \renewcommand{\listtablename}{\rl{فهرست جدول‌ها}}
+
+\newcommand{\faTikZ}[1]{\rl{#1}}
 
 \newcommand{\important}[1]{%
   \tikz[baseline=(X.base)]
@@ -504,7 +517,7 @@ bibencoding=utf8
       fa node, font=\bfseries\large,
       inner sep=0pt
     ] at ([xshift=-1.5cm,yshift=-1.2cm]current page.north east)
-      {فصل};
+      {\fa{فصل}};
     %%% دایره‌ی شماره‌ی فصل — سمت راست پایین‌تر
     \node[
       circle,

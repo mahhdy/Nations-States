@@ -40,22 +40,22 @@
 \centering
 \begin{tikzpicture}[
   levelbox/.style={
-    draw=#1, fill=#1, fill opacity=0.10, rounded corners=8pt,
+    draw=#1, fill=#1!10, text opacity=1, rounded corners=8pt,
     minimum width=4cm, minimum height=1.7cm, align=center,
     fa node, font=\small\bfseries, text=TextDark,
     drop shadow={opacity=0.1}
   },
   arr/.style={-{Stealth[length=5pt]}, thick, PrimaryMid}
 ]
-  \node[levelbox=PrimaryDark] (a) at (0,0) {سطح هویتی\\تعریف ملت و عضویت};
-  \node[levelbox=AccentGold] (b) at (5.2,0) {سطح سیاسی\\ادغام، حذف یا شراکت};
-  \node[levelbox=SuccessGreen] (c) at (10.4,0) {سطح نهادی\\توزیع قدرت و حقوق};
+  \node[levelbox=PrimaryDark] (a) at (0,0) {\fa{سطح هویتی}\\\fa{تعریف ملت و عضویت}};
+  \node[levelbox=AccentGold] (b) at (5.2,0) {\fa{سطح سیاسی}\\\fa{ادغام، حذف یا شراکت}};
+  \node[levelbox=SuccessGreen] (c) at (10.4,0) {\fa{سطح نهادی}\\\fa{توزیع قدرت و حقوق}};
 
   \draw[arr] (a) -- (b);
   \draw[arr] (b) -- (c);
 
   \node[below=0.8cm of b, align=center, fa node, text=TextMid, font=\footnotesize, text width=11cm]
-  {تحلیل رابطه‌ی دولت، ملت و قومیت تنها زمانی کامل است که این سه سطح به‌صورت هم‌زمان دیده شوند.};
+  {\fa{تحلیل رابطه‌ی دولت، ملت و قومیت تنها زمانی کامل است که این سه سطح به‌صورت هم‌زمان دیده شوند.}};
 \end{tikzpicture}
 \caption{سه سطح تحلیل در رابطه‌ی دولت، ملت و قومیت}
 \label{fig:three-level-analysis}
@@ -141,17 +141,17 @@
 \centering
 \begin{tikzpicture}[
   box/.style={
-    draw=#1, fill=#1, fill opacity=0.10, rounded corners=8pt,
+    draw=#1, fill=#1!10, text opacity=1, rounded corners=8pt,
     minimum width=3.4cm, minimum height=1.6cm,
     align=center, fa node, font=\small\bfseries, text=TextDark
   }
 ]
-  \node[box=PrimaryDark] at (0,3) {دولت-ملت\\\footnotesize (هم‌پوشانی نسبی)};
-  \node[box=AccentGold] at (5,3) {دولت چندملیتی\\\footnotesize (بیش از یک ملت)};
-  \node[box=WarningOrange] at (10,3) {دولت چندقومی\\\footnotesize (تنوع قومی بدون لزوماً چندملیتی‌بودن)};
+  \node[box=PrimaryDark] at (0,3) {\fa{دولت-ملت}\\\fa{\footnotesize (هم‌پوشانی نسبی)}};
+  \node[box=AccentGold] at (5,3) {\fa{دولت چندملیتی}\\\fa{\footnotesize (بیش از یک ملت)}};
+  \node[box=WarningOrange] at (10,3) {\fa{دولت چندقومی}\\\fa{\footnotesize (تنوع قومی بدون لزوماً چندملیتی‌بودن)}};
 
-  \node[box=PrimaryMid] at (2.5,0) {ملت بدون دولت\\\footnotesize (Stateless Nation)};
-  \node[box=DangerRed] at (7.5,0) {قومیت فرامرزی\\\footnotesize (Cross-border Ethnicity)};
+  \node[box=PrimaryMid] at (2.5,0) {\fa{ملت بدون دولت}\\\footnotesize (Stateless Nation)};
+  \node[box=DangerRed] at (7.5,0) {\fa{قومیت فرامرزی}\\\footnotesize (Cross-border Ethnicity)};
 \end{tikzpicture}
 \caption{سنخ‌های کلان رابطه‌ی دولت، ملت و قومیت}
 \label{fig:macro-types-state-nation}
@@ -177,32 +177,32 @@
 \begin{tikzpicture}[
   scale=0.9, transform shape,
   box/.style={
-    draw=#1, fill=#1, fill opacity=0.08, rounded corners=6pt,
+    draw=#1, fill=#1!8, text opacity=1, rounded corners=6pt,
     minimum width=3cm, minimum height=1.8cm,
     align=center, fa node, font=\small\bfseries, text=#1
   }
 ]
   \draw[-{Stealth[length=8pt]}, line width=3pt, draw=PrimaryMidX50]
     (-7,-3.8) -- (7,-3.8)
-    node[above, fa node, text=PrimaryDark, font=\footnotesize] {پذیرش بیشترِ تنوع};
+    node[above, fa node, text=PrimaryDark, font=\footnotesize] {\fa{پذیرش بیشترِ تنوع}};
 
   \node[fa node, text=DangerRed, font=\footnotesize, above] at (-7,-3.8)
-    {حذف/انکار};
+    {\fa{حذف/انکار}};
 
   \node[box=DangerRed] at (-5.5,0)
-    {سرکوب\\و حذف\\[3pt]\footnotesize (نامشروع/خشونت‌زا)};
+    {\fa{سرکوب}\\\fa{و حذف}\\\fa{[3pt]\footnotesize (نامشروع/خشونت‌زا)}};
 
   \node[box=WarningOrange] at (-2.2,0)
-    {همسان‌سازی\\اجباری};
+    {\fa{همسان‌سازی}\\\fa{اجباری}};
 
   \node[box=AccentGold] at (1,0)
-    {ادغام\\مدنی};
+    {\fa{ادغام}\\\fa{مدنی}};
 
   \node[box=SuccessGreen] at (4.2,0)
-    {شناسایی\\چندفرهنگی};
+    {\fa{شناسایی}\\\fa{چندفرهنگی}};
 
   \node[box=PrimaryDark] at (0,-2.2)
-    {شناسایی نهادی\\و توزیع قدرت};
+    {\fa{شناسایی نهادی}\\\fa{و توزیع قدرت}};
 \end{tikzpicture}
 \caption{طیف واکنش دولت‌ها به تنوع قومی و ملی}
 \label{fig:diversity-response-spectrum}
@@ -277,12 +277,12 @@
   },
   arrow/.style={-{Stealth[length=5pt]}, thick, AccentCopper}
 ]
-  \node[center] (c) at (0,0) {پیامد\\نهایی};
+  \node[center] (c) at (0,0) {\fa{پیامد}\\\fa{نهایی}};
 
-  \node[side] (a) at (0,4) {تعریف ملت\\مدنی / قومی / ترکیبی};
-  \node[side] (b) at (-5,0) {مواجهه با تنوع\\انکار / همسان‌سازی / شناسایی};
-  \node[side] (d) at (5,0) {ساختار قدرت\\متمرکز / توافقی / فدرال};
-  \node[side] (e) at (0,-4) {عدالت\\توزیعی و منزلتی};
+  \node[side] (a) at (0,4) {\fa{تعریف ملت}\\\fa{مدنی / قومی / ترکیبی}};
+  \node[side] (b) at (-5,0) {\fa{مواجهه با تنوع}\\\fa{انکار / همسان‌سازی / شناسایی}};
+  \node[side] (d) at (5,0) {\fa{ساختار قدرت}\\\fa{متمرکز / توافقی / فدرال}};
+  \node[side] (e) at (0,-4) {\fa{عدالت}\\\fa{توزیعی و منزلتی}};
 
   \draw[arrow] (a) -- (c);
   \draw[arrow] (b) -- (c);
@@ -290,7 +290,7 @@
   \draw[arrow] (e) -- (c);
 
   \node[below=0.2cm of c, fa node, text=TextMid, font=\scriptsize, yshift=-1.4cm]
-  {ثبات یا تعارض، مشروعیت یا بحران، هم‌بستگی یا واگرایی};
+  {\fa{ثبات یا تعارض، مشروعیت یا بحران، هم‌بستگی یا واگرایی}};
 \end{tikzpicture}
 \caption{چارچوب نظری تلفیقی کتاب برای تحلیل رابطه‌ی دولت، ملت و قومیت}
 \label{fig:integrated-framework}
