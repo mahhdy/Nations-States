@@ -1,4 +1,4 @@
-﻿% chapter6_revised.tex
+% chapter6_revised.tex
 % ============================================================
 % فصل ۶: راهنمای اجرایی برای ایران ـ نسخه‌ی بازبینی و غنی‌سازی‌شده
 % ============================================================
@@ -105,10 +105,11 @@
 \caption{معیارهای ارزیابی مدل نهادی مناسب برای ایران}
 \label{tab:model-criteria}
 \rowcolors{2}{BgLightBlueX30}{white}
+
 \begin{tabularx}{\textwidth}{
 >{\bfseries\color{PrimaryDark}}r
->{\raggedright\arraybackslash}X
->{\raggedright\arraybackslash}X
+X
+X
 }
 \toprule
 \rowcolor{PrimaryDark}
@@ -136,6 +137,7 @@
 اولویت با گذار مرحله‌ای، نه جهش انقلابی نهادی \\
 \bottomrule
 \end{tabularx}
+
 \end{table}
 
 % ============================================================
@@ -156,11 +158,12 @@
 \caption{مقایسه‌ی سناریوهای بدیل برای آینده‌ی رابطه‌ی مرکز و مناطق در ایران}
 \label{tab:scenarios}
 \rowcolors{2}{BgLightGoldX40}{white}
+
 \begin{tabularx}{\textwidth}{
 >{\bfseries\color{PrimaryDark}}r
->{\raggedright\arraybackslash}X
->{\raggedright\arraybackslash}X
->{\raggedright\arraybackslash}X
+X
+R
+X
 }
 \toprule
 \rowcolor{PrimaryDark}
@@ -187,6 +190,7 @@
 مطلوب در افق بلندمدت \\
 \bottomrule
 \end{tabularx}
+
 \end{table}
 
 جمع‌بندی آن است که \keyword{مدل پیشنهادی این فصل}، از نظر زمانی و اجرایی، یک \concept{گذار سه‌مرحله‌ای}
@@ -202,10 +206,10 @@
 \begin{figure}[htbp]
 \centering
 \begin{tikzpicture}[
-  node distance=0.6cm,
+  node distance=0.8cm,
   action/.style={
     draw=PrimaryMid, fill=BgLightBlue, rounded corners=6pt,
-    minimum width=12cm, minimum height=1.2cm, align=right,
+    minimum width=12cm, minimum height=1.4cm, align=right,
     fa node, font=\small, text=TextDark,
     text width=11.5cm
   },
@@ -259,10 +263,10 @@
 \begin{figure}[htbp]
 \centering
 \begin{tikzpicture}[
-  node distance=0.6cm,
+  node distance=0.8cm,
   action/.style={
     draw=AccentGold, fill=BgLightGold, rounded corners=6pt,
-    minimum width=12cm, minimum height=1.2cm, align=right,
+    minimum width=12cm, minimum height=1.4cm, align=right,
     fa node, font=\small, text=TextDark,
     text width=11.5cm
   },
@@ -306,10 +310,10 @@
 \begin{figure}[htbp]
 \centering
 \begin{tikzpicture}[
-  node distance=0.6cm,
+  node distance=0.8cm,
   action/.style={
     draw=SuccessGreen, fill=green!4, rounded corners=6pt,
-    minimum width=12cm, minimum height=1.2cm, align=right,
+    minimum width=12cm, minimum height=1.4cm, align=right,
     fa node, font=\small, text=TextDark,
     text width=11.5cm
   },
@@ -363,13 +367,13 @@
   scale=0.85, transform shape,
   inst/.style={
     draw=PrimaryMid, fill=BgLightBlue, rounded corners=8pt,
-    minimum width=4cm, minimum height=1.8cm, align=center,
+    minimum width=4cm, minimum height=1.4cm, align=center,
     fa node, font=\small\bfseries, text=PrimaryDark,
     drop shadow={opacity=0.12}
   },
   sub/.style={
     draw=AccentGold, fill=BgLightGold, rounded corners=6pt,
-    minimum width=3.2cm, minimum height=1.2cm, align=center,
+    minimum width=3.2cm, minimum height=1.4cm, align=center,
     fa node, font=\footnotesize, text=PrimaryDark
   },
   arr/.style={-{Stealth[length=5pt]}, thick, PrimaryMid},
@@ -422,16 +426,17 @@
 اصل کلیدی در هر نظم فدرال یا شبه‌فدرال آن است که \keyword{چه کسی در چه حوزه‌ای تصمیم نهایی می‌گیرد}.
 ابهام در تقسیم صلاحیت‌ها، یکی از اصلی‌ترین منابع تعارض نهادی است.
 
-\begin{sidewaystable}
+\begin{table}[htbp]
 \centering
 \caption{پیشنهاد تقسیم صلاحیت‌ها در نظام پیشنهادی ایران}
 \label{tab:competence-division-revised}
 \small
 \rowcolors{2}{BgLightBlueX30}{white}
+
 \begin{tabularx}{\linewidth}{
-  >{\raggedright\arraybackslash}X
-  >{\raggedright\arraybackslash}X
-  >{\raggedright\arraybackslash}X
+  X
+  X
+  X
 }
 \toprule
 \rowcolor{PrimaryDark}
@@ -465,7 +470,8 @@
 پلیس محلی و خدمات انتظامی محلی \\
 \bottomrule
 \end{tabularx}
-\end{sidewaystable}
+
+\end{table}
 
 \subsection{اصل تفسیر در موارد اختلاف}
 
@@ -500,9 +506,9 @@
   \node[fund, fill=BgLightGold, draw=AccentGold] (pool) at (0,2)
     {\fa{صندوق توزیع}\\\fa{ملّی}};
 
-  \node[fund] (fed) at (-5,-1) {\fa{بودجه‌ی}\\\fa{سطح فدرال}\\\fa{(مثلاً ۵۰\%)}};
-  \node[fund] (reg) at (0,-1) {\fa{سهم مناطق}\\\fa{(مثلاً ۳۵\%)}};
-  \node[fund] (eq) at (5,-1) {\fa{صندوق}\\\fa{تعدیل و هم‌بستگی}\\\fa{(مثلاً ۱۵\%)}};
+  \node[fund] (fed) at (-5,-1) {\fa{بودجه‌ی}\\\fa{سطح فدرال}\\\fa{(مثلاً ۵۰٪)}};
+  \node[fund] (reg) at (0,-1) {\fa{سهم مناطق}\\\fa{(مثلاً ۳۵٪)}};
+  \node[fund] (eq) at (5,-1) {\fa{صندوق}\\\fa{تعدیل و هم‌بستگی}\\\fa{(مثلاً ۱۵٪)}};
 
   \node[draw=AccentGold, fill=BgLightGold, rounded corners=4pt,
         minimum width=5.5cm, align=center, fa node, font=\footnotesize, text=TextDark,
@@ -633,10 +639,11 @@
 \caption{معیارهای واحدبندی منطقه‌ای/فدرال}
 \label{tab:unit-criteria-revised}
 \rowcolors{2}{BgLightBlueX30}{white}
+
 \begin{tabularx}{\textwidth}{
   >{\bfseries\color{PrimaryDark}}r
   c
-  >{\raggedright\arraybackslash}X
+  X
 }
 \toprule
 \rowcolor{PrimaryDark}
@@ -645,22 +652,23 @@
 \textcolor{white}{توضیح} \\
 \midrule
 هویت فرهنگی--زبانی &
-۳۰\% &
+۳۰٪ &
 زبان و فرهنگ غالب منطقه، بدون تقلیل کامل مرزبندی به قومیت \\
 جغرافیا و پیوستگی سرزمینی &
-۲۵\% &
+۲۵٪ &
 پیوستگی طبیعی، دسترسی و ارتباطات فضایی \\
 جمعیت و ظرفیت اقتصادی &
-۲۰\% &
+۲۰٪ &
 پرهیز از واحدهای بسیار ضعیف یا بسیار نامتوازن \\
 تاریخ اداری و نهادی &
-۱۵\% &
+۱۵٪ &
 استفاده از ظرفیت ساختارهای موجود برای کاهش هزینه‌ی گذار \\
 ترجیحات مردم &
-۱۰\% &
+۱۰٪ &
 نظرسنجی‌ها، مشورت عمومی و در صورت لزوم همه‌پرسی محلی \\
 \bottomrule
 \end{tabularx}
+
 \end{table}
 
 % ============================================================
@@ -715,12 +723,12 @@
     node[pos=0.25, below, fa node, text=DangerRed, font=\scriptsize] {\fa{بازخورد و بازتنظیم}};
 
   \node[draw=SuccessGreen, fill=green!5, rounded corners=4pt,
-        minimum width=15cm, minimum height=0.8cm, align=center,
+        minimum width=15cm, minimum height=1.1cm, align=center,
         fa node, font=\footnotesize\bfseries, text=SuccessGreen]
     at (7.5,4) {\fa{خط موازی: توسعه‌ی اقتصادی و کاهش شکاف‌های منطقه‌ای}};
 
   \node[draw=PrimaryMid, fill=BgLightBlue, rounded corners=4pt,
-        minimum width=15cm, minimum height=0.8cm, align=center,
+        minimum width=15cm, minimum height=1.1cm, align=center,
         fa node, font=\footnotesize\bfseries, text=PrimaryMid]
     at (7.5,5) {\fa{خط موازی: آموزش شهروندی، رسانه‌ی مسئول و فرهنگ گفت‌وگو}};
 \end{tikzpicture}
@@ -785,17 +793,18 @@
 \section{ریسک‌ها و راهبردهای مهار}
 % ============================================================
 
-\begin{sidewaystable}
+\begin{table}[htbp]
 \centering
 \caption{ماتریس ریسک در گذار نهادی ایران}
 \label{tab:risk-matrix-revised}
 \small
 \rowcolors{2}{BgLightBlueX30}{white}
+
 \begin{tabularx}{\linewidth}{
   >{\bfseries\color{PrimaryDark}\raggedright\arraybackslash}p{3cm}
   c c
-  >{\raggedright\arraybackslash}X
-  >{\raggedright\arraybackslash}X
+  X
+  X
 }
 \toprule
 \rowcolor{PrimaryDark}
@@ -842,7 +851,8 @@
 آموزش کارکنان، انتقال تدریجی صلاحیت، دولت الکترونیک، حسابرسی مستمر \\
 \bottomrule
 \end{tabularx}
-\end{sidewaystable}
+
+\end{table}
 
 % ============================================================
 \section{اقدامات نمونه‌ی عملی}
@@ -893,9 +903,10 @@
 \caption{شاخص‌های کلیدی پایش اصلاحات}
 \label{tab:kpis-revised}
 \rowcolors{2}{BgLightGoldX40}{white}
+
 \begin{tabularx}{\textwidth}{
   >{\bfseries\color{PrimaryDark}}r
-  >{\raggedright\arraybackslash}X
+  X
   c
   c
 }
@@ -912,8 +923,8 @@
 هم‌گرایی پایدار \\
 دسترسی به آموزش دوزبانه &
 درصد دانش‌آموزان واجد شرایط تحت پوشش &
-۵۰\% &
-۹۰\%+ \\
+۵۰٪ &
+۹۰٪+ \\
 شاخص رضایت از عدالت منطقه‌ای &
 نتیجه‌ی پیمایش‌های ملی و منطقه‌ای &
 > ۶ از ۱۰ &
@@ -936,6 +947,7 @@
 تثبیت هم‌بستگی \\
 \bottomrule
 \end{tabularx}
+
 \end{table}
 
 % ============================================================
@@ -946,35 +958,35 @@
 \centering
 \begin{tikzpicture}[
   commandment/.style={
-    draw=AccentGold, fill=BgLightGold, rounded corners=6pt,
-    minimum width=6cm, minimum height=0.9cm, align=right,
-    fa node, font=\small, text=TextDark, text width=5.5cm
+    draw=AccentGold, fill=BgLightGold, rounded corners=8pt,
+    minimum width=7.5cm, minimum height=1.4cm, align=right,
+    fa node, font=\small, text=TextDark, text width=7.0cm
   },
   number/.style={
-    circle, fill=PrimaryDark, text=white, minimum size=0.7cm,
+    circle, fill=PrimaryDark, text=white, minimum size=0.8cm,
     fa node, font=\bfseries\small, inner sep=0pt
   }
 ]
   \foreach \i/\txt [count=\n] in {
-    {وحدت سیاسی باید با به‌رسمیت‌شناسی تنوع همراه شود},
-    {حقوق شهروندی فردی مبنای هر ترتیبات جمعی است},
-    {رفع تبعیض از اصلاح قانون اساسی فوری‌تر است},
-    {عدالت اقتصادی شرط امکان‌پذیری صلح قومی است},
-    {تمرکززدایی باید با پاسخ‌گویی و شفافیت همراه باشد},
-    {واحدبندی صرفاً قومی برای ایران پرخطر است},
-    {مجلس مناطق برای توازن سیاسی ضروری است},
-    {زبان مادری حق آموزشی و منزلتی است},
-    {گذار موفق نیازمند توالی درست اصلاحات است},
-    {هر اصلاحی بدون اجماع‌سازی اجتماعی شکننده خواهد بود}
+    {\rl{وحدت سیاسی باید با به‌رسمیت‌شناسی تنوع همراه شود}},
+    {\rl{حقوق شهروندی فردی مبنای هر ترتیبات جمعی است}},
+    {\rl{رفع تبعیض از اصلاح قانون اساسی فوری‌تر است}},
+    {\rl{عدالت اقتصادی شرط امکان‌پذیری صلح قومی است}},
+    {\rl{تمرکززدایی باید با پاسخ‌گویی و شفافیت همراه باشد}},
+    {\rl{واحدبندی صرفاً قومی برای ایران پرخطر است}},
+    {\rl{مجلس مناطق برای توازن سیاسی ضروری است}},
+    {\rl{زبان مادری حق آموزشی و منزلتی است}},
+    {\rl{گذار موفق نیازمند توالی درست اصلاحات است}},
+    {\rl{هر اصلاحی بدون اجماع‌سازی اجتماعی شکننده خواهد بود}}
   }{
-    \pgfmathsetmacro{\ypos}{5.5 - (\n-1)*1.1}
-    \node[number] at (-4, \ypos) {\n};
+    \pgfmathsetmacro{\ypos}{6.5 - (\n-1)*1.5}
+    \node[number] at (-5.2, \ypos) {\n};
     \node[commandment] at (0, \ypos) {\txt};
   }
 
-  \draw[draw=AccentGold, thick, rounded corners=12pt]
-    (-5.5, -5.8) rectangle (3.5, 6.5);
-  \node[above, fa node, text=PrimaryDark, font=\large\bfseries] at (-1, 6.5)
+  \draw[draw=AccentGold, thick, rounded corners=15pt]
+    (-6.5, -8.5) rectangle (4.5, 7.8);
+  \node[above, fa node, text=PrimaryDark, font=\large\bfseries] at (-1, 7.8)
     {\fa{ده اصل عملی اصلاحات ساختاری}};
 \end{tikzpicture}
 \caption{ده اصل عملی برای طراحی نهادی ایران}

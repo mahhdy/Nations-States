@@ -272,10 +272,11 @@ coordinates {(0,5) (45,5) (90,5) (135,4.5) (180,5) (225,4.8) (270,5) (315,4.5)} 
 \caption{مقایسه‌ی سناریوهای نهادیِ ممکن برای ایران}
 \label{tab:institutional-scenarios-advanced}
 \rowcolors{2}{BgLightBlueX35}{white}
+
 \begin{tabularx}{\textwidth}{
->{\bfseries\color{PrimaryDark}\raggedleft\arraybackslash}p{3.1cm}
->{\raggedright\arraybackslash}X
->{\raggedright\arraybackslash}X
+>{\bfseries\color{PrimaryDark}\raggedright\arraybackslash}p{3.1cm}
+X
+R
 >{\centering\arraybackslash}p{1.8cm}
 }
 \toprule
@@ -311,6 +312,7 @@ coordinates {(0,5) (45,5) (90,5) (135,4.5) (180,5) (225,4.8) (270,5) (315,4.5)} 
 بالا، اگر جغرافیایی--فرهنگی و مرحله‌ای باشد \\
 \bottomrule
 \end{tabularx}
+
 \end{table}
 
 \begin{figure}[p]
@@ -400,7 +402,7 @@ coordinates {(0,5) (45,5) (90,5) (135,4.5) (180,5) (225,4.8) (270,5) (315,4.5)} 
   box/.style={
     rounded corners=7pt,
     minimum width=4.5cm,
-    minimum height=1.25cm,
+    minimum height=1.4cm,
     align=center,
     fa node, font=\small,
     text=TextDark
@@ -450,15 +452,15 @@ coordinates {(0,5) (45,5) (90,5) (135,4.5) (180,5) (225,4.8) (270,5) (315,4.5)} 
 \begin{figure}[p]
 \centering
 \begin{tikzpicture}[
-  node distance=0.55cm,
+  node distance=0.8cm,
   action/.style={
     draw=PrimaryMid, fill=BgLightBlue, rounded corners=6pt,
-    minimum width=12.8cm, minimum height=1.15cm, align=right,
+    minimum width=12.8cm, minimum height=1.4cm, align=right,
     fa node, font=\small, text=TextDark, text width=12.1cm
   },
   phase/.style={
     fill=WarningOrange, text=white, rounded corners=5pt,
-    minimum width=13.4cm, minimum height=1.0cm,
+    minimum width=13.4cm, minimum height=1.4cm,
     fa node, font=\bfseries\large, align=center
   }
 ]
@@ -497,10 +499,11 @@ coordinates {(0,5) (45,5) (90,5) (135,4.5) (180,5) (225,4.8) (270,5) (315,4.5)} 
 \caption{هدف‌ها و خروجی‌های مورد انتظارِ مرحله‌ی اول}
 \label{tab:phase1-output}
 \rowcolors{2}{BgLightGoldX40}{white}
+
 \begin{tabularx}{\textwidth}{
->{\bfseries\color{PrimaryDark}\raggedleft\arraybackslash}p{3cm}
->{\raggedright\arraybackslash}X
->{\raggedright\arraybackslash}X
+>{\bfseries\color{PrimaryDark}\raggedright\arraybackslash}p{3cm}
+X
+X
 }
 \toprule
 \rowcolor{PrimaryDark}
@@ -529,6 +532,7 @@ coordinates {(0,5) (45,5) (90,5) (135,4.5) (180,5) (225,4.8) (270,5) (315,4.5)} 
 تمرینِ دموکراسیِ محلی و شروعِ غیرمتمرکزسازیِ واقعی \\
 \bottomrule
 \end{tabularx}
+
 \end{table}
 
 % ------------------------------------------------------------
@@ -543,15 +547,15 @@ coordinates {(0,5) (45,5) (90,5) (135,4.5) (180,5) (225,4.8) (270,5) (315,4.5)} 
 \begin{figure}[p]
 \centering
 \begin{tikzpicture}[
-  node distance=0.55cm,
+  node distance=0.8cm,
   action/.style={
     draw=AccentGold, fill=BgLightGold, rounded corners=6pt,
-    minimum width=12.8cm, minimum height=1.15cm, align=right,
+    minimum width=12.8cm, minimum height=1.4cm, align=right,
     fa node, font=\small, text=TextDark, text width=12.1cm
   },
   phase/.style={
     fill=AccentGold, text=white, rounded corners=5pt,
-    minimum width=13.4cm, minimum height=1.0cm,
+    minimum width=13.4cm, minimum height=1.4cm,
     fa node, font=\bfseries\large, align=center
   }
 ]
@@ -604,15 +608,15 @@ coordinates {(0,5) (45,5) (90,5) (135,4.5) (180,5) (225,4.8) (270,5) (315,4.5)} 
 \begin{figure}[p]
 \centering
 \begin{tikzpicture}[
-  node distance=0.55cm,
+  node distance=0.8cm,
   action/.style={
     draw=SuccessGreen, fill=green!4, rounded corners=6pt,
-    minimum width=12.8cm, minimum height=1.15cm, align=right,
+    minimum width=12.8cm, minimum height=1.4cm, align=right,
     fa node, font=\small, text=TextDark, text width=12.1cm
   },
   phase/.style={
     fill=SuccessGreen, text=white, rounded corners=5pt,
-    minimum width=13.4cm, minimum height=1.0cm,
+    minimum width=13.4cm, minimum height=1.4cm,
     fa node, font=\bfseries\large, align=center
   }
 ]
@@ -711,12 +715,12 @@ coordinates {(0,5) (45,5) (90,5) (135,4.5) (180,5) (225,4.8) (270,5) (315,4.5)} 
   scale=0.84, transform shape,
   inst/.style={
     draw=PrimaryMid, fill=BgLightBlue, rounded corners=8pt,
-    minimum width=4.2cm, minimum height=1.85cm, align=center,
+    minimum width=4.2cm, minimum height=1.4cm, align=center,
     fa node, font=\small\bfseries, text=PrimaryDark
   },
   sub/.style={
     draw=AccentGold, fill=BgLightGold, rounded corners=6pt,
-    minimum width=3.25cm, minimum height=1.15cm, align=center,
+    minimum width=3.25cm, minimum height=1.4cm, align=center,
     fa node, font=\footnotesize, text=PrimaryDark
   },
   arr/.style={-{Stealth[length=5pt]}, thick, PrimaryMid},
@@ -769,10 +773,11 @@ minimum width=14cm, minimum height=1cm, fa node, font=\large\bfseries]
 \caption{کارویژه‌های اصلیِ سه سطحِ حکمرانی}
 \label{tab:three-level-governance}
 \rowcolors{2}{BgLightBlueX30}{white}
+
 \begin{tabularx}{\textwidth}{
->{\bfseries\color{PrimaryDark}\raggedleft\arraybackslash}p{2.8cm}
->{\raggedright\arraybackslash}X
->{\raggedright\arraybackslash}X
+>{\bfseries\color{PrimaryDark}\raggedright\arraybackslash}p{2.8cm}
+X
+X
 }
 \toprule
 \rowcolor{PrimaryDark}
@@ -793,6 +798,7 @@ minimum width=14cm, minimum height=1cm, fa node, font=\large\bfseries]
 تعمیق دموکراسیِ عملی و مشارکت شهروندی \\
 \bottomrule
 \end{tabularx}
+
 \end{table}
 
 \simplesep
@@ -805,16 +811,17 @@ minimum width=14cm, minimum height=1cm, fa node, font=\large\bfseries]
 و منطبق با ظرفیت‌ها نباشد، نظامِ جدید یا به هرج‌ومرجِ صلاحیتی دچار می‌شود
 یا مرکز به‌تدریج اختیارات را بازپس می‌گیرد.
 
-\begin{sidewaystable}
+\begin{table}[htbp]
 \centering
 \caption{پیشنهادِ تفصیلی برای تقسیمِ صلاحیت‌ها در نظامِ آینده‌ی ایران}
 \label{tab:competence-division-rebuilt}
 \small
 \rowcolors{2}{BgLightBlueX30}{white}
+
 \begin{tabularx}{\linewidth}{
->{\raggedright\arraybackslash}X
->{\raggedright\arraybackslash}X
->{\raggedright\arraybackslash}X
+X
+X
+X
 }
 \toprule
 \rowcolor{PrimaryDark}
@@ -851,7 +858,8 @@ minimum width=14cm, minimum height=1cm, fa node, font=\large\bfseries]
 پلیس محلی / منطقه‌ای در چارچوب قانون ملی \\
 \bottomrule
 \end{tabularx}
-\end{sidewaystable}
+
+\end{table}
 
 \begin{challengebox}[اصلِ ضدبازتمرکز]
 صلاحیت‌های واگذارشده به مناطق باید در قانون اساسی و قوانین بنیادی به‌گونه‌ای
@@ -887,9 +895,9 @@ minimum width=14cm, minimum height=1cm, fa node, font=\large\bfseries]
 \node[fund, fill=BgLightGold, draw=AccentGold] (pool) at (0,2)
 {\fa{صندوق توزیع و}\\\fa{همبستگیِ ملی}};
 
-\node[fund] (fed) at (-5,-1) {\fa{بودجه‌ی ملی / فدرال}\\\fa{(مثلاً ۵۰\%)}};
-\node[fund] (reg) at (0,-1) {\fa{سهمِ مناطق}\\\fa{(مثلاً ۳۵\%)}};
-\node[fund] (eq) at (5,-1) {\fa{صندوق عدالت سرزمینی}\\\fa{(مثلاً ۱۵\%)}};
+\node[fund] (fed) at (-5,-1) {\fa{بودجه‌ی ملی / فدرال}\\\fa{(مثلاً ۵۰٪)}};
+\node[fund] (reg) at (0,-1) {\fa{سهمِ مناطق}\\\fa{(مثلاً ۳۵٪)}};
+\node[fund] (eq) at (5,-1) {\fa{صندوق عدالت سرزمینی}\\\fa{(مثلاً ۱۵٪)}};
 
 \node[draw=AccentGold, fill=BgLightGold, rounded corners=4pt,
 minimum width=5.5cm, align=center, fa node, font=\footnotesize, text=TextDark,
@@ -924,9 +932,10 @@ node[above, midway, fa node, text=WarningOrange, font=\scriptsize] {\fa{مکمل
 \caption{اصول پیشنهادیِ فدرالیسم مالی / نظام مالیِ غیرمتمرکز}
 \label{tab:fiscal-principles}
 \rowcolors{2}{BgLightGoldX40}{white}
+
 \begin{tabularx}{\textwidth}{
->{\bfseries\color{PrimaryDark}\raggedleft\arraybackslash}p{3.1cm}
->{\raggedright\arraybackslash}X
+>{\bfseries\color{PrimaryDark}\raggedright\arraybackslash}p{3.1cm}
+X
 }
 \toprule
 \rowcolor{PrimaryDark}
@@ -949,6 +958,7 @@ node[above, midway, fa node, text=WarningOrange, font=\scriptsize] {\fa{مکمل
 نهادهای منطقه‌ای باید در برابر مردمِ خود درباره‌ی هزینه‌کرد و اولویت‌ها پاسخ‌گو باشند. \\
 \bottomrule
 \end{tabularx}
+
 \end{table}
 
 \subsection{صندوق عدالت سرزمینی}
@@ -1035,10 +1045,11 @@ node[midway, right, fa node, text=PrimaryMid, font=\footnotesize] {\fa{تکمی�
 \caption{مقایسه‌ی سیاست زبانی: وضعیتِ فعلی و مدل پیشنهادی}
 \label{tab:language-compare-rebuilt}
 \rowcolors{2}{BgLightBlueX30}{white}
+
 \begin{tabularx}{\textwidth}{
->{\bfseries\color{PrimaryDark}\raggedleft\arraybackslash}p{2.7cm}
->{\raggedright\arraybackslash}X
->{\raggedright\arraybackslash}X
+>{\bfseries\color{PrimaryDark}\raggedright\arraybackslash}p{2.7cm}
+X
+X
 }
 \toprule
 \rowcolor{PrimaryDark}
@@ -1067,6 +1078,7 @@ node[midway, right, fa node, text=PrimaryMid, font=\footnotesize] {\fa{تکمی�
 سیاستِ فعالِ حفظ و بازتولیدِ زبان‌های در معرضِ فرسایش \\
 \bottomrule
 \end{tabularx}
+
 \end{table}
 
 \begin{challengebox}[اصلِ تعادل زبانی]
@@ -1112,7 +1124,7 @@ node[midway, right, fa node, text=PrimaryMid, font=\footnotesize] {\fa{تکمی�
   },
   joint/.style={
     draw=AccentGold, fill=BgLightGold, rounded corners=8pt,
-    minimum width=4.1cm, minimum height=1.55cm, align=center,
+    minimum width=4.1cm, minimum height=1.4cm, align=center,
     fa node, font=\small\bfseries, text=PrimaryDark
   }
 ]
@@ -1136,7 +1148,7 @@ node[midway, right, fa node, text=PrimaryMid, font=\footnotesize] {\fa{تکمی�
 \draw[draw=AccentCopper, thick, -{Stealth[length=5pt]}] (m2.south) -- ++(0,-0.8) -| (jc);
 
 \node[draw=SuccessGreen, fill=green!5, rounded corners=6pt,
-minimum width=3.0cm, minimum height=1.0cm, align=center,
+minimum width=3.0cm, minimum height=1.4cm, align=center,
 fa node, font=\small\bfseries, text=SuccessGreen] (law) at (0,-5.5)
 {\fa{قانون / تصمیمِ نهایی}};
 \draw[draw=SuccessGreen, thick, -{Stealth[length=5pt]}] (jc) -- (law);
@@ -1165,10 +1177,11 @@ fa node, font=\small\bfseries, text=SuccessGreen] (law) at (0,-5.5)
 \caption{مکانیسم‌های قابل‌استفاده برای تضمینِ نمایندگی}
 \label{tab:representation-mechanisms-rebuilt}
 \rowcolors{2}{BgLightGoldX40}{white}
+
 \begin{tabularx}{\textwidth}{
->{\bfseries\color{PrimaryDark}\raggedleft\arraybackslash}p{3.0cm}
->{\raggedright\arraybackslash}X
->{\raggedright\arraybackslash}X
+>{\bfseries\color{PrimaryDark}\raggedright\arraybackslash}p{3.0cm}
+X
+X
 }
 \toprule
 \rowcolor{PrimaryDark}
@@ -1197,6 +1210,7 @@ fa node, font=\small\bfseries, text=SuccessGreen] (law) at (0,-5.5)
 باید با شایسته‌سالاری و شفافیت جمع شود \\
 \bottomrule
 \end{tabularx}
+
 \end{table}
 
 \simplesep

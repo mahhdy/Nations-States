@@ -121,17 +121,17 @@
 \begin{tikzpicture}[
   pillar/.style={
     draw=PrimaryMid, fill=BgLightBlue, rounded corners=4pt,
-    minimum width=3cm, minimum height=1.8cm, align=center,
+    minimum width=3cm, minimum height=1.4cm, align=center,
     fa node, font=\small\bfseries, text=PrimaryDark
   },
   roof/.style={
     draw=AccentGold, fill=BgLightGold, rounded corners=4pt,
-    minimum width=14cm, minimum height=1.2cm, align=center,
+    minimum width=14cm, minimum height=1.4cm, align=center,
     fa node, font=\large\bfseries, text=PrimaryDark
   },
   base/.style={
     draw=PrimaryDark, fill=PrimaryDarkX10, rounded corners=4pt,
-    minimum width=14cm, minimum height=0.8cm, align=center,
+    minimum width=14cm, minimum height=1.1cm, align=center,
     fa node, font=\small\bfseries, text=PrimaryDark
   }
 ]
@@ -192,10 +192,11 @@
 \caption{فدرالیسم متقارن و نامتقارن}
 \label{tab:sym-asym-federalism}
 \rowcolors{2}{BgLightBlueX30}{white}
+
 \begin{tabularx}{\textwidth}{
 >{\bfseries\color{PrimaryDark}}r
->{\raggedright\arraybackslash}X
->{\raggedright\arraybackslash}X
+X
+X
 }
 \toprule
 \rowcolor{PrimaryDark}
@@ -211,6 +212,7 @@
 کانادا، هند، اسپانیا (شبه‌فدرال) \\
 \bottomrule
 \end{tabularx}
+
 \end{table}
 
 \subsection{فدرالیسم قومی یا جغرافیایی؟}
@@ -238,17 +240,18 @@
 \section{ارزیابی تطبیقی الگوها}
 % ============================================================
 
-\begin{sidewaystable}
+\begin{table}[htbp]
 \centering
 \caption{ارزیابی تطبیقی الگوهای نهادی مدیریت تنوع}
 \label{tab:models-eval}
 \small
 \rowcolors{2}{BgLightBlueX30}{white}
+
 \begin{tabularx}{\linewidth}{
   >{\bfseries\color{PrimaryDark}}r
-  >{\raggedright\arraybackslash}X
-  >{\raggedright\arraybackslash}X
-  >{\raggedright\arraybackslash}X
+  X
+  X
+  X
   c c
 }
 \toprule
@@ -310,7 +313,8 @@
 بالا \\
 \bottomrule
 \end{tabularx}
-\end{sidewaystable}
+
+\end{table}
 
 % ============================================================
 \section{معیارهای ارزیابی موفقیت}
@@ -322,7 +326,7 @@
   scale=0.9, transform shape,
   criterion/.style={
     draw=PrimaryMid, fill=BgLightBlue, rounded corners=6pt,
-    minimum width=4cm, minimum height=1.2cm, align=center,
+    minimum width=4cm, minimum height=1.4cm, align=center,
     fa node, font=\small\bfseries, text=PrimaryDark,
     drop shadow={opacity=0.12}
   },
@@ -371,7 +375,7 @@
   node distance=0.8cm and 1.5cm,
   phase/.style={
     draw=#1, fill=#1!12, text opacity=1, rounded corners=8pt, line width=1pt,
-    minimum width=3.5cm, minimum height=1.5cm, align=center,
+    minimum width=3.5cm, minimum height=1.4cm, align=center,
     fa node, font=\small\bfseries, text=PrimaryDark, text opacity=1
   },
   arr/.style={-{Stealth[length=6pt]}, thick, #1}

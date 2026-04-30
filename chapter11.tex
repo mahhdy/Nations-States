@@ -43,10 +43,10 @@
 \begin{figure}[htbp]
 \centering
 \begin{tikzpicture}[
-  node distance=0.6cm,
+  node distance=0.8cm,
   action/.style={
     draw=PrimaryMid, fill=BgLightBlue, rounded corners=6pt,
-    minimum width=12cm, minimum height=1.2cm, align=right,
+    minimum width=12cm, minimum height=1.4cm, align=right,
     fa node, font=\small, text=TextDark,
     text width=11.5cm
   },
@@ -87,10 +87,10 @@
 \begin{figure}[htbp]
 \centering
 \begin{tikzpicture}[
-  node distance=0.6cm,
+  node distance=0.8cm,
   action/.style={
     draw=AccentGold, fill=BgLightGold, rounded corners=6pt,
-    minimum width=12cm, minimum height=1.2cm, align=right,
+    minimum width=12cm, minimum height=1.4cm, align=right,
     fa node, font=\small, text=TextDark,
     text width=11.5cm
   },
@@ -132,10 +132,10 @@
 \begin{figure}[htbp]
 \centering
 \begin{tikzpicture}[
-  node distance=0.6cm,
+  node distance=0.8cm,
   action/.style={
     draw=SuccessGreen, fill=green!4, rounded corners=6pt,
-    minimum width=12cm, minimum height=1.2cm, align=right,
+    minimum width=12cm, minimum height=1.4cm, align=right,
     fa node, font=\small, text=TextDark,
     text width=11.5cm
   },
@@ -179,13 +179,13 @@
   scale=0.85, transform shape,
   inst/.style={
     draw=PrimaryMid, fill=BgLightBlue, rounded corners=8pt,
-    minimum width=4cm, minimum height=1.8cm, align=center,
+    minimum width=4cm, minimum height=1.4cm, align=center,
     fa node, font=\small\bfseries, text=PrimaryDark,
     drop shadow={opacity=0.12}
   },
   sub/.style={
     draw=AccentGold, fill=BgLightGold, rounded corners=6pt,
-    minimum width=3.2cm, minimum height=1.2cm, align=center,
+    minimum width=3.2cm, minimum height=1.4cm, align=center,
     fa node, font=\footnotesize, text=PrimaryDark
   },
   arr/.style={-{Stealth[length=5pt]}, thick, PrimaryMid},
@@ -245,16 +245,17 @@
 \section{تقسیم صلاحیت‌ها}
 % ============================================================
 
-\begin{sidewaystable}
+\begin{table}[htbp]
 \centering
 \caption{پیشنهاد تقسیم صلاحیت‌ها در نظام فدرال ایران}
 \label{tab:competence-division}
 \small
 \rowcolors{2}{BgLightBlueX30}{white}
+
 \begin{tabularx}{\linewidth}{
-  >{\raggedright\arraybackslash}X
-  >{\raggedright\arraybackslash}X
-  >{\raggedright\arraybackslash}X
+  X
+  X
+  X
 }
 \toprule
 \rowcolor{PrimaryDark}
@@ -288,7 +289,8 @@
 پلیس محلی \\
 \bottomrule
 \end{tabularx}
-\end{sidewaystable}
+
+\end{table}
 
 % ============================================================
 \section{فدرالیسم مالی: مدل پیشنهادی}
@@ -313,9 +315,9 @@
     {\fa{صندوق توزیع}\\\fa{ملّی}};
 
   % Destinations
-  \node[fund] (fed) at (-5,-1) {\fa{بودجه‌ی}\\\fa{فدرال}\\\fa{(۵۰\%)}};
-  \node[fund] (reg) at (0,-1) {\fa{سهم مناطق}\\\fa{بر اساس فرمول}\\\fa{(۳۵\%)}};
-  \node[fund] (eq) at (5,-1) {\fa{صندوق}\\\fa{تعدیل}\\\fa{(۱۵\%)}};
+  \node[fund] (fed) at (-5,-1) {\fa{بودجه‌ی}\\\fa{فدرال}\\\fa{(۵۰٪)}};
+  \node[fund] (reg) at (0,-1) {\fa{سهم مناطق}\\\fa{بر اساس فرمول}\\\fa{(۳۵٪)}};
+  \node[fund] (eq) at (5,-1) {\fa{صندوق}\\\fa{تعدیل}\\\fa{(۱۵٪)}};
 
   % Formula detail
   \node[draw=AccentGold, fill=BgLightGold, rounded corners=4pt,
@@ -406,11 +408,12 @@
 \caption{مقایسه‌ی سیاست‌های زبانی: ایران فعلی، هند و مدل پیشنهادی}
 \label{tab:language-compare}
 \rowcolors{2}{BgLightBlueX30}{white}
+
 \begin{tabularx}{\textwidth}{
   >{\bfseries\color{PrimaryDark}}r
-  >{\raggedright\arraybackslash}X
-  >{\raggedright\arraybackslash}X
-  >{\raggedright\arraybackslash}X
+  X
+  X
+  X
 }
 \toprule
 \rowcolor{PrimaryDark}
@@ -441,6 +444,7 @@
 شبکه‌های منطقه‌ای تمام‌عیار \\
 \bottomrule
 \end{tabularx}
+
 \end{table}
 
 % ============================================================
@@ -468,7 +472,7 @@
   },
   joint/.style={
     draw=AccentGold, fill=BgLightGold, rounded corners=8pt,
-    minimum width=4cm, minimum height=1.5cm, align=center,
+    minimum width=4cm, minimum height=1.4cm, align=center,
     fa node, font=\small\bfseries, text=PrimaryDark
   }
 ]
@@ -511,9 +515,10 @@
 \caption{مکانیسم‌های تضمین نمایندگی}
 \label{tab:representation-mechanisms}
 \rowcolors{2}{BgLightGoldX40}{white}
+
 \begin{tabularx}{\textwidth}{
   >{\bfseries\color{PrimaryDark}}r
-  >{\raggedright\arraybackslash}X
+  X
   >{\small\color{TextMid}\raggedright\arraybackslash}X
 }
 \toprule
@@ -539,6 +544,7 @@
 سوئیس (شورای فدرال)، بوسنی \\
 \bottomrule
 \end{tabularx}
+
 \end{table}
 
 % ============================================================
@@ -554,10 +560,11 @@
 \caption{معیارهای واحدبندی فدرال}
 \label{tab:unit-criteria}
 \rowcolors{2}{BgLightBlueX30}{white}
+
 \begin{tabularx}{\textwidth}{
   >{\bfseries\color{PrimaryDark}}r
   c
-  >{\raggedright\arraybackslash}X
+  X
 }
 \toprule
 \rowcolor{PrimaryDark}
@@ -566,22 +573,23 @@
 \textcolor{white}{توضیح} \\
 \midrule
 هویت فرهنگی–زبانی &
-۳۰\% &
+۳۰٪ &
 زبان غالب و فرهنگ منطقه‌ای \\
 جغرافیا و پیوستگی سرزمینی &
-۲۵\% &
+۲۵٪ &
 طبیعی‌بودن مرزها، ارتباط جغرافیایی \\
 جمعیت و اقتصاد &
-۲۰\% &
+۲۰٪ &
 تعادل جمعیتی و خودکفایی اقتصادی نسبی \\
 تاریخ اداری موجود &
-۱۵\% &
+۱۵٪ &
 ساختارهای استانی فعلی (برای سهولت گذار) \\
 ترجیح مردم &
-۱۰\% &
+۱۰٪ &
 نظرسنجی و همه‌پرسی محلی \\
 \bottomrule
 \end{tabularx}
+
 \end{table}
 
 \subsection{پیشنهاد اولیه: ۸ تا ۱۲ واحد فدرال}
@@ -591,7 +599,7 @@
 \begin{tikzpicture}[
   region/.style={
     draw=#1, fill=#1!12, text opacity=1, rounded corners=6pt,
-    minimum width=3.5cm, minimum height=1.6cm, align=center,
+    minimum width=3.5cm, minimum height=1.4cm, align=center,
     fa node, font=\footnotesize\bfseries, text=#1,
     drop shadow={opacity=0.08}
   }
@@ -686,12 +694,12 @@
 
   % Parallel tracks
   \node[draw=SuccessGreen, fill=green!5, rounded corners=4pt,
-        minimum width=15cm, minimum height=0.8cm, align=center,
+        minimum width=15cm, minimum height=1.1cm, align=center,
         fa node, font=\footnotesize\bfseries, text=SuccessGreen]
     at (7.5,4) {\fa{خط موازی: توسعه‌ی اقتصادی مناطق محروم (در تمام مراحل)}};
 
   \node[draw=PrimaryMid, fill=BgLightBlue, rounded corners=4pt,
-        minimum width=15cm, minimum height=0.8cm, align=center,
+        minimum width=15cm, minimum height=1.1cm, align=center,
         fa node, font=\footnotesize\bfseries, text=PrimaryMid]
     at (7.5,5) {\fa{خط موازی: آموزش شهروندی و فرهنگ دموکراتیک (در تمام مراحل)}};
 \end{tikzpicture}
@@ -756,17 +764,18 @@
 \section{ریسک‌ها و راه‌های مهار آن‌ها}
 % ============================================================
 
-\begin{sidewaystable}
+\begin{table}[htbp]
 \centering
 \caption{ماتریس ریسک و راهکارهای مهار}
 \label{tab:risk-matrix}
 \small
 \rowcolors{2}{BgLightBlueX30}{white}
+
 \begin{tabularx}{\linewidth}{
   >{\bfseries\color{PrimaryDark}\raggedright\arraybackslash}p{3cm}
   c c
-  >{\raggedright\arraybackslash}X
-  >{\raggedright\arraybackslash}X
+  X
+  X
 }
 \toprule
 \rowcolor{PrimaryDark}
@@ -813,7 +822,8 @@
 صندوق انتقالی قوی (مدل آلمان)؛ فرمول توزیع عادلانه‌ی بودجه \\
 \bottomrule
 \end{tabularx}
-\end{sidewaystable}
+
+\end{table}
 
 % ============================================================
 \section{مطالعات موردی: اقدامات عملی}
@@ -844,7 +854,7 @@
   \item[\textcolor{PrimaryDark}{الگوی مشابه}]
     \en{Länderfinanzausgleich} (آلمان) — نظام انتقال بودجه بین ایالت‌ها
   \item[\textcolor{PrimaryDark}{مکانیسم}]
-    ۱۵\% درآمد ملّی → صندوق → تخصیص بر اساس شاخص محرومیت
+    ۱۵٪ درآمد ملّی → صندوق → تخصیص بر اساس شاخص محرومیت
   \item[\textcolor{PrimaryDark}{اولویت‌ها}]
     سیستان‌وبلوچستان، کردستان، خوزستان، ایلام، کهگیلویه
   \item[\textcolor{PrimaryDark}{حوزه‌های سرمایه‌گذاری}]
@@ -863,9 +873,10 @@
 \caption{شاخص‌های کلیدی عملکرد (\en{KPIs}) برای پایش اصلاحات}
 \label{tab:kpis}
 \rowcolors{2}{BgLightGoldX40}{white}
+
 \begin{tabularx}{\textwidth}{
   >{\bfseries\color{PrimaryDark}}r
-  >{\raggedright\arraybackslash}X
+  X
   c
   c
 }
@@ -882,15 +893,15 @@
 < ۰.۰۸ \\
 نرخ آموزش به زبان مادری &
 درصد دانش‌آموزان اقلیت با دسترسی &
-۵۰\% &
-۹۵\% \\
+۵۰٪ &
+۹۵٪ \\
 شاخص رضایت‌مندی قومی &
 پیمایش سالانه (۱ تا ۱۰) &
 > ۶ &
 > ۸ \\
 نمایندگی اقلیت‌ها &
 درصد اقلیت‌ها در مناصب کلیدی &
-۲۰\% &
+۲۰٪ &
 متناسب \\
 شاخص شفافیت بودجه‌ی منطقه‌ای &
 امتیاز شفافیت (۱ تا ۱۰۰) &
@@ -898,14 +909,15 @@
 > ۸۵ \\
 نرخ مهاجرت معکوس &
 درصد بازگشت به مناطق اقلیت‌نشین &
-+ ۱۰\% &
-+ ۲۵\% \\
++ ۱۰٪ &
++ ۲۵٪ \\
 شاخص ثبات سیاسی &
 \en{Fragile States Index} (بهبود رتبه) &
 +۱۰ رتبه &
 +۳۰ رتبه \\
 \bottomrule
 \end{tabularx}
+
 \end{table}
 
 % ============================================================
@@ -917,7 +929,7 @@
 \begin{tikzpicture}[
   commandment/.style={
     draw=AccentGold, fill=BgLightGold, rounded corners=6pt,
-    minimum width=6cm, minimum height=0.9cm, align=right,
+    minimum width=6cm, minimum height=1.1cm, align=right,
     fa node, font=\small, text=TextDark, text width=5.5cm
   },
   number/.style={
