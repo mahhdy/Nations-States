@@ -175,7 +175,7 @@ footskip=1.2cm
 % =============================================================
 \usepackage[
 backend=biber,
-style=authoryear, % تغییر از verbose-note به authoryear برای ارجاعات کوتاه
+style=authoryear,
 sorting=nyt,
 maxcitenames=2,
 maxbibnames=99,
@@ -185,8 +185,17 @@ bibencoding=utf8
 ]{biblatex}
 \addbibresource{references.bib}
 
-% تنظیم جهت و فونت فهرست منابع (کتابنامه) به چپ‌چین و لاتین
-\renewcommand*{\bibfont}{\settextdir{LTR}\resetlatinfont}
+% تعریف چک برای جداسازی منابع فارسی و انگلیسی
+\defbibcheck{persian}{
+  \iffieldequalstr{langid}{persian}
+    {}
+    {\skipentry}
+}
+\defbibcheck{english}{
+  \iffieldequalstr{langid}{persian}
+    {\skipentry}
+    {}
+}
 
 % کوتاه‌کردن استناد تکراری
 \renewbibmacro{in:}{}
@@ -535,6 +544,11 @@ bibencoding=utf8
   {\contentslabel{3em}}
   {\hspace*{-3em}}
   {\;\titlerule*[3pt]{.}\;\contentspage}
+	
+  % ترجمه عناوین در صورتی که افزونه‌ها نام انگلیسی گذاشته باشند
+	\renewcommand{\contentsname}{\rl{فهرست مطالب}}
+	\renewcommand{\listfigurename}{\rl{فهرست تصاویر}}
+	\renewcommand{\listtablename}{\rl{فهرست جداول}}
 
 % =============================================================
 %  ۲۸. جعبه‌ها

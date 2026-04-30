@@ -21,16 +21,16 @@
 
   % --- Decorative pattern on dark strip ---
   \foreach \i in {0,1,...,25}{
-    \node[opacity=0.04, text=white,
-          diamond, fill=white, minimum size=16pt, inner sep=0pt]
+    \node[opacity=0.04, text=white, font=\fontsize{40}{40}\selectfont,
+          rotate=30]
       at ([xshift=\i*1.2cm-3cm, yshift=-4cm]current page.north west)
-      {};
+      {◆};
   }
   \foreach \i in {0,1,...,25}{
-    \node[opacity=0.03, text=white,
-          diamond, draw=white, line width=0.5pt, minimum size=12pt, inner sep=0pt]
+    \node[opacity=0.03, text=white, font=\fontsize{30}{30}\selectfont,
+          rotate=-15]
       at ([xshift=\i*1.5cm-2cm, yshift=-7cm]current page.north west)
-      {};
+      {◇};
   }
 
   % --- Main Title ---
@@ -69,11 +69,11 @@
   \node[anchor=south east, text=TextMid, font=\small,
         text width=8cm, align=flush right]
     at ([yshift=3cm, xshift=-2cm]current page.south east)
-    {%
+    {\rl{%
       \textcolor{PrimaryDark}{\bfseries جمع‌آوری و تدوین:}\quad مهدی سالم\\[6pt]
       \textcolor{PrimaryDark}{\bfseries ناشر:}\quad {نشر آن‌لاین در وب سایت نویسنده}\\[6pt]
-      \textcolor{PrimaryDark}{\bfseries نوبت چاپ:}\quad ویرایش اول — ۱۴۰۴
-    };
+      \textcolor{PrimaryDark}{\bfseries نوبت چاپ:}\quad \rl{ویرایش اول — ۱۴۰۴}
+    }};
 
   % --- Bottom left decorative ---
   \fill[PrimaryDark, rounded corners=4pt]
@@ -96,17 +96,18 @@
 \end{tikzpicture}
 \end{titlepage}
 
+% --- Blank back of title page ---
 \clearpage
 \thispagestyle{empty}
 \begin{center}
 \vspace*{\fill}
-{\small\color{TextMid}
+{\rl{\small\color{TextMid}
 تمامی حقوق این اثر محفوظ است.\\[4pt]
 بازنشر با ذکر منبع بلامانع است.\\[12pt]
 \textcolor{PrimaryDark}{\bfseries شابک:}\quad
 \en{978-600-XXX-XXX-X}\\[4pt]
 \textcolor{PrimaryDark}{\bfseries نوبت چاپ:}\quad اول — بهار ۱۴۰۴
-}
+}}
 \vspace*{\fill}
 \end{center}
 \clearpage

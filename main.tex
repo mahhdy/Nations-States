@@ -18,10 +18,6 @@
 	\frontmatter
 	
 	\begingroup
-	% ترجمه عناوین در صورتی که افزونه‌ها نام انگلیسی گذاشته باشند
-	\renewcommand{\contentsname}{فهرست مطالب}
-	\renewcommand{\listfigurename}{فهرست تصاویر}
-	\renewcommand{\listtablename}{فهرست جداول}
 	% کاهش فاصله‌ی خطوط و پاراگراف‌ها در فهرست
 	\setlength{\parskip}{0pt}
 	\linespread{1.0}\selectfont
@@ -93,20 +89,30 @@
 	\input{chapter11}
 	\input{chapter12}
 	\input{chapter13}
-	\partpage{بخش پنجم}{تکراری.. برای مرور}
-	\input{chpt08}
-	\input{chpt09}
-	\input{chpt10}
+	% \partpage{بخش پنجم}{تکراری.. برای مرور}
+	% \input{chpt08}
+	% \input{chpt09}
+	% \input{chpt10}
 	% ===========================================================
 	\backmatter
 	% ===========================================================
 	
 	\input{appendix}
+	\begingroup
+	\setlength{\parskip}{0pt}
+	\linespread{1.0}\selectfont
 	
-	\printbibliography[heading=bibintoc, title={کتاب‌نامه}]
-	
-	\printindex
-	
+		\nocite{*} % درج تمام منابع موجود در فایل bib
+		
+		\printbibliography[heading=bibintoc, title={\rl{منابع فارسی}}, check=persian]
+		
+		\begin{latin}
+		\printbibliography[heading=bibintoc, title={English Bibliography}, check=english]
+		\end{latin}
+		
+		\printindex
+	\endgroup
+
 	\input{colophon}
 	
 \end{document}
